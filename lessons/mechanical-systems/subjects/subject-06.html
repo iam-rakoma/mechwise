@@ -1,1 +1,666 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MECHWISE | Subject 06 - Engineering Drawing and Design</title>
+<style>
+:root{
+--bg:#07111f;--panel:#101f32;--panel2:#172b42;
+--blue:#168cff;--cyan:#48d8ff;--text:#eaf3fc;
+--muted:#b2c3d5;--line:#29435e;--gold:#ffc66d;
+--green:#35d69a
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+font-family:Arial,sans-serif;line-height:1.7}
+header{padding:32px 20px;background:linear-gradient(120deg,#091b30,#07518a);
+border-bottom:3px solid var(--blue)}
+header .tag{font-size:12px;letter-spacing:2px;color:var(--cyan);font-weight:bold}
+header h1{font-size:30px;line-height:1.2;margin:10px 0}
+header p{max-width:850px;color:#d5e8f8}
+.container{max-width:1150px;margin:auto;padding:20px}
+nav{background:var(--panel);border:1px solid var(--line);
+border-radius:10px;padding:14px;margin-bottom:20px}
+nav a{color:var(--cyan);text-decoration:none;margin-right:15px;font-size:13px}
+section{background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:22px;margin:20px 0}
+h2{color:var(--cyan);font-size:22px;border-bottom:1px solid var(--line);padding-bottom:9px}
+h3{color:#91caff;margin-top:25px}
+p,li{color:var(--muted)}
+strong{color:var(--text)}
+.image-card{background:#071522;border:1px solid #34516d;
+border-radius:10px;padding:14px;margin:20px 0}
+.image-card img{display:block;width:100%;height:auto;max-height:680px;
+object-fit:contain;background:#fff;border-radius:5px}
+.image-card figcaption{font-size:13px;color:#bdcddd;margin-top:12px}
+.source{font-size:12px;color:#80c9ff}
+.source a{color:#80c9ff}
+.note{background:#172d43;border-left:4px solid var(--gold);
+padding:14px;border-radius:5px;margin:16px 0}
+.formula{background:#061522;border-left:4px solid var(--blue);
+padding:14px;font-family:monospace;overflow-x:auto;margin:14px 0}
+table{width:100%;border-collapse:collapse;margin:15px 0;font-size:14px}
+th,td{padding:10px;border:1px solid var(--line);text-align:left}
+th{background:#183650;color:var(--cyan)}
+tr:nth-child(even){background:#0c1b2b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tile{background:var(--panel2);padding:15px;border-radius:9px;border:1px solid var(--line)}
+.step{background:#0b1928;padding:15px;border:1px solid var(--line);
+border-radius:8px;margin:13px 0}
+button{background:var(--blue);color:white;border:0;border-radius:7px;
+padding:12px 18px;font-weight:bold;cursor:pointer;margin:5px}
+button:hover{background:#0871ce}
+.question{background:#0b1928;padding:15px;margin:14px 0;
+border:1px solid var(--line);border-radius:8px}
+.question label{display:block;color:var(--muted);padding:5px}
+.result{color:var(--green);font-weight:bold;margin-top:15px}
+footer{text-align:center;color:#8ba4bd;padding:30px;font-size:13px}
+@media(max-width:600px){
+header h1{font-size:24px}.container{padding:10px}section{padding:15px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="tag">MECHWISE ENGINEERING ACADEMY</div>
+<h1>06. Engineering Drawing and Design</h1>
+<p>From real engineering sketches to detailed manufacturing drawings, sectional views, machine assemblies and practical workshop interpretation.</p>
+<p><strong>Department:</strong> Mechanical Engineering Fundamentals</p>
+<p><strong>Learning level:</strong> Foundation to Intermediate</p>
+</header>
+
+<div class="container">
+
+<nav>
+<a href="../../index.html">MECHWISE HOME</a>
+<a href="subject-05.html">PREVIOUS SUBJECT</a>
+<a href="subject-07.html">NEXT SUBJECT</a>
+<a href="#assessment">ASSESSMENT</a>
+</nav>
+
+<section>
+<h2>Learning objectives</h2>
+<p>At the end of this subject, a learner should be able to:</p>
+<ul>
+<li>Recognise actual engineering drawings and technical sketches.</li>
+<li>Interpret front, top and side views.</li>
+<li>Understand first-angle and third-angle projection.</li>
+<li>Read dimensions, diameter symbols, radii and tolerances.</li>
+<li>Interpret sectional and exploded assembly drawings.</li>
+<li>Understand shaft, bearing, pump and gearbox drawings.</li>
+<li>Identify manufacturing and machining information.</li>
+<li>Produce basic freehand engineering sketches.</li>
+<li>Use drawings to support inspection, maintenance and overhauling.</li>
+</ul>
+<div class="note"><strong>How to study this subject:</strong> Do not just read the explanations. Open each drawing, zoom in, identify its features and try to explain what the component would look like in your hands.</div>
+</section>
+
+<section>
+<h2>01. What is an engineering drawing?</h2>
+<p>An engineering drawing is a technical document used to communicate the exact shape, dimensions, construction and requirements of a component or machine.</p>
+<p>It is the language used between designers, engineers, machinists, fabricators, mechanical fitters and maintenance teams.</p>
+<h3>Where drawings are used</h3>
+<div class="grid">
+<div class="tile"><strong>Manufacturing</strong><p>To manufacture shafts, brackets, housings, gears and other components.</p></div>
+<div class="tile"><strong>Maintenance</strong><p>To understand machine construction and identify replacement parts.</p></div>
+<div class="tile"><strong>Inspection</strong><p>To check actual component measurements against design requirements.</p></div>
+<div class="tile"><strong>Assembly</strong><p>To establish the correct position and relationship of machine components.</p></div>
+</div>
+<h3>Example from a mechanical fitter's workplace</h3>
+<p>A pump shaft breaks. A replacement must be manufactured. The fitter needs a drawing showing the overall length, bearing journals, impeller mounting, keyway, shoulders, threads and dimensional tolerances.</p>
+<p>A shaft that looks similar but has an incorrect bearing journal or impeller fit may cause serious operational problems.</p>
+</section>
+
+<section>
+<h2>02. Understand a real engineering drawing</h2>
+<p>Start with this published mechanical engineering drawing of a bracket. It contains actual dimension lines, hidden details, hole information and multiple orthographic views.</p>
+
+<figure class="image-card">
+<img src="https://www.waeconline.org.ng/e-learning/technical/frwe.png" alt="Published dimensioned mechanical bracket engineering drawing">
+<figcaption><strong>Real drawing example 01: Dimensioned mechanical bracket.</strong> This is a published technical drawing examination example. Notice the different views, dimensions, hole callouts and hidden lines.</figcaption>
+</figure>
+<p class="source">Original source: <a href="https://www.waeconline.org.ng/e-learning/technical/Td323mbq2.html" target="_blank" rel="noopener">West African Examinations Council - Technical Drawing Paper 3</a>.</p>
+
+<h3>Let's read the drawing</h3>
+<div class="step">
+<strong>Step 1: Identify the views.</strong>
+<p>The drawing contains separate views of the same bracket. Each view communicates a different part of its geometry.</p>
+</div>
+<div class="step">
+<strong>Step 2: Find the dimensions.</strong>
+<p>Look for the numerical measurements placed alongside dimension lines. These are the specified component measurements, not estimates from the picture.</p>
+</div>
+<div class="step">
+<strong>Step 3: Identify circular features.</strong>
+<p>The symbol Ø means diameter. For example, Ø20 means a diameter of 20 mm when the drawing specifies millimetres.</p>
+</div>
+<div class="step">
+<strong>Step 4: Identify hidden features.</strong>
+<p>Dashed lines show features that are not visible from the direction of that view.</p>
+</div>
+<div class="note"><strong>Your exercise:</strong> Open the original drawing. Find the Ø20 feature and explain why a second view is useful for understanding the bracket.</div>
+</section>
+
+<section>
+<h2>03. Engineering drawing instruments</h2>
+<table>
+<tr><th>Instrument</th><th>Purpose</th></tr>
+<tr><td>Drawing board</td><td>Flat drawing surface.</td></tr>
+<tr><td>T-square</td><td>Horizontal parallel lines.</td></tr>
+<tr><td>Set squares</td><td>Constructing accurate angles.</td></tr>
+<tr><td>Compass</td><td>Drawing circles and arcs.</td></tr>
+<tr><td>Divider</td><td>Transferring distances.</td></tr>
+<tr><td>Protractor</td><td>Measuring and constructing angles.</td></tr>
+<tr><td>Scale ruler</td><td>Drawing to a selected scale.</td></tr>
+<tr><td>Vernier caliper</td><td>Measuring physical components.</td></tr>
+<tr><td>Micrometer</td><td>Accurate dimensional measurement.</td></tr>
+</table>
+<p>Drawing instruments create the drawing. Measuring instruments inspect the physical component. Both are important in mechanical engineering.</p>
+</section>
+
+<section>
+<h2>04. Types of engineering lines</h2>
+<table>
+<tr><th>Line type</th><th>Appearance</th><th>Meaning</th></tr>
+<tr><td>Object line</td><td>Continuous thick</td><td>Visible edges.</td></tr>
+<tr><td>Hidden line</td><td>Dashed thin</td><td>Invisible edges and features.</td></tr>
+<tr><td>Centre line</td><td>Long and short dashes</td><td>Centre of holes, shafts and circles.</td></tr>
+<tr><td>Dimension line</td><td>Thin with arrows</td><td>Indicates a measurement.</td></tr>
+<tr><td>Extension line</td><td>Thin continuous</td><td>Extends from the feature being measured.</td></tr>
+<tr><td>Section line</td><td>Thin angled hatching</td><td>Shows material cut by a section plane.</td></tr>
+<tr><td>Cutting plane</td><td>Special chain line</td><td>Indicates where an object is sectioned.</td></tr>
+</table>
+<h3>Practical identification</h3>
+<p>Return to the bracket drawing in Section 02. Find:</p>
+<ol>
+<li>A visible outline.</li>
+<li>A hidden line.</li>
+<li>A centre line passing through a circular feature.</li>
+<li>A dimension line with an arrowhead.</li>
+</ol>
+</section>
+
+<section>
+<h2>05. Orthographic projection: front, top and side views</h2>
+<p>Orthographic projection represents a three-dimensional component using separate two-dimensional views.</p>
+<p>The three common views are:</p>
+<ul>
+<li>Front elevation.</li>
+<li>Plan or top view.</li>
+<li>End or side view.</li>
+</ul>
+
+<h3>Real drawing example: multi-view mechanical assembly</h3>
+<figure class="image-card">
+<img src="https://images.squarespace-cdn.com/content/v1/687a3c6b3278942938d30864/508cb453-8560-409f-892e-69ade5532eec/SHAFT%2BBEARING%2BASSEMBLY_SHEET%2BTHREE.JPG?format=2500w" alt="Shaft bearing assembly engineering drawing with multiple orthographic views and section">
+<figcaption><strong>Real drawing example 02: Shaft bearing assembly.</strong> Study the different orthographic views and the sectional view labelled A-A. This is a working drawing example showing reference dimensions for an assembly.</figcaption>
+</figure>
+<p class="source">Original source: <a href="https://www.sigmasixeds.com/work/working-drawings-assemblies" target="_blank" rel="noopener">Sigma Six Engineering Drawing Services - Working Drawings</a>.</p>
+
+<h3>How to read this drawing</h3>
+<ol>
+<li>Find the main front or elevation view.</li>
+<li>Find the top view and compare its position with the front view.</li>
+<li>Find the side view and observe the component depth.</li>
+<li>Look at the sectional view to understand the internal arrangement.</li>
+<li>Compare the dimensions across the different views.</li>
+</ol>
+<div class="note"><strong>Important:</strong> The views represent the same physical assembly. They are not different components.</div>
+</section>
+
+<section>
+<h2>06. First-angle and third-angle projection</h2>
+<p>These are two different systems for arranging orthographic views.</p>
+<table>
+<tr><th>View</th><th>First-angle</th><th>Third-angle</th></tr>
+<tr><td>Top view</td><td>Below front view</td><td>Above front view</td></tr>
+<tr><td>Right-side view</td><td>Left of front view</td><td>Right of front view</td></tr>
+<tr><td>Left-side view</td><td>Right of front view</td><td>Left of front view</td></tr>
+</table>
+<h3>How to avoid confusion</h3>
+<p>Never assume the projection system. Look for the projection symbol in the drawing's title block or notes.</p>
+<p>South African engineering learners commonly encounter first-angle projection in technical drawing education, but always follow the method specified on the actual drawing.</p>
+</section>
+
+<section>
+<h2>07. Dimensions, symbols and measurements</h2>
+<p>Dimensions tell the manufacturer or fitter the required size and location of component features.</p>
+<table>
+<tr><th>Symbol</th><th>Meaning</th><th>Example</th></tr>
+<tr><td>Ø</td><td>Diameter</td><td>Ø50 = 50 mm diameter</td></tr>
+<tr><td>R</td><td>Radius</td><td>R10 = 10 mm radius</td></tr>
+<tr><td>M</td><td>Metric thread</td><td>M12 = 12 mm nominal thread diameter</td></tr>
+<tr><td>±</td><td>Plus or minus tolerance</td><td>50 ± 0.02 mm</td></tr>
+<tr><td>PCD</td><td>Pitch circle diameter</td><td>Bolt-hole circle diameter</td></tr>
+<tr><td>°</td><td>Angle</td><td>45° chamfer</td></tr>
+</table>
+
+<h3>Worked tolerance example</h3>
+<div class="formula">
+Specified shaft diameter = 50.00 ± 0.02 mm
+<br><br>
+Maximum permitted size = 50.02 mm
+<br>
+Minimum permitted size = 49.98 mm
+</div>
+<p>A shaft measured at 50.01 mm falls within those dimensional limits. Other drawing requirements must also be satisfied.</p>
+</section>
+
+<section>
+<h2>08. Sectional drawings: looking inside machinery</h2>
+<p>A sectional drawing shows internal construction by representing an imaginary cut through a component or assembly.</p>
+<p>It is especially important when working with pumps, gearboxes, valves, bearing housings and hydraulic equipment.</p>
+
+<h3>Real drawing example: centrifugal pump cross-section</h3>
+<figure class="image-card">
+<img src="https://www.jeepumps.com/default/img/JCP-101-12-100B-PART-LIST-DRG.jpg" alt="Manufacturer centrifugal pump sectional technical drawing showing internal components">
+<figcaption><strong>Real drawing example 03: Horizontal centrifugal pump cross-section.</strong> This manufacturer drawing identifies internal pump components, including the bearing housing, shaft, impeller, casing, seals, oil plugs and fasteners.</figcaption>
+</figure>
+<p class="source">Original source: <a href="https://www.jeepumps.com/centrifugal-pumps-with-semi-open-impeller-jcp-series" target="_blank" rel="noopener">JEI Pumps - JCP Series Centrifugal Pump</a>.</p>
+
+<h3>Study the pump drawing</h3>
+<p>Find each of these components in the actual drawing:</p>
+<ul>
+<li>Volute casing.</li>
+<li>Impeller.</li>
+<li>Impeller lock nut and key.</li>
+<li>Shaft.</li>
+<li>Bearing housing.</li>
+<li>Bearings.</li>
+<li>Mechanical seal.</li>
+<li>Oil filling and drain plugs.</li>
+</ul>
+<h3>Questions to ask when reading a pump section</h3>
+<ol>
+<li>Where does the shaft pass through the casing?</li>
+<li>Where is the impeller mounted?</li>
+<li>Where are the bearings positioned?</li>
+<li>What prevents leakage along the shaft?</li>
+<li>How is the bearing housing lubricated?</li>
+</ol>
+
+<div class="note">A sectional drawing helps explain construction, but the correct manufacturer manual and model-specific parts list must be used before dismantling or assembling real equipment.</div>
+</section>
+
+<section>
+<h2>09. Understanding different pump construction drawings</h2>
+<p>Not all centrifugal pumps have the same internal arrangement. Compare these two manufacturer drawings.</p>
+
+<figure class="image-card">
+<img src="https://www.jeepumps.com/default/img/JPOP2.5x1.5x7-07-100B-PART-LIST-GLAND-TYPE.jpg" alt="Centrifugal pump sectional drawing with stuffing box and gland packing">
+<figcaption><strong>Real drawing example 04: Gland-packed centrifugal pump.</strong> Study the shaft, stuffing box, gland packing, impeller, casing and bearing arrangement.</figcaption>
+</figure>
+<p class="source">Original source: <a href="https://www.jeepumps.com/pulp-and-paper-mill-industrial-pump-jpop-series" target="_blank" rel="noopener">JEI Pumps - JPOP Series</a>.</p>
+
+<h3>Compare the two drawings</h3>
+<table>
+<tr><th>Feature</th><th>JCP drawing</th><th>JPOP drawing</th></tr>
+<tr><td>Impeller</td><td>Semi-open design shown</td><td>Semi-open design shown</td></tr>
+<tr><td>Shaft sealing</td><td>Mechanical seal arrangement</td><td>Gland packing arrangement</td></tr>
+<tr><td>Bearing housing</td><td>Shown</td><td>Shown</td></tr>
+<tr><td>Internal construction</td><td>Sectional detail</td><td>Sectional detail</td></tr>
+</table>
+<p>Use the drawings to identify the differences rather than assuming that all pumps use the same sealing arrangement.</p>
+</section>
+
+<section>
+<h2>10. Exploded drawings and assembly drawings</h2>
+<p>An exploded drawing separates components visually to show their relative positions and the way they fit together.</p>
+<p>It is useful during overhauling because it helps identify the sequence and arrangement of components.</p>
+
+<figure class="image-card">
+<img src="https://imgv2-1-f.scribdassets.com/img/document/187113789/original/e0af2e90af/1587420748?v=1" alt="Gearbox assembly engineering drawing with exploded view and sectional views">
+<figcaption><strong>Real drawing example 05: Gearbox assembly drawing.</strong> The published drawing combines assembly information, multiple views, sectional details and an exploded arrangement.</figcaption>
+</figure>
+<p class="source">Image source: <a href="https://www.scribd.com/document/187113789" target="_blank" rel="noopener">Scribd - Gearbox assembly drawing</a>. Access to the original document may require an account.</p>
+
+<h3>What to identify in an exploded gearbox drawing</h3>
+<ul>
+<li>Input shaft.</li>
+<li>Intermediate shaft.</li>
+<li>Output shaft.</li>
+<li>Gears and pinions.</li>
+<li>Bearings.</li>
+<li>Keys and sleeves.</li>
+<li>Gearbox casing.</li>
+<li>Gaskets, seals and fasteners.</li>
+</ul>
+
+<h3>Bill of materials</h3>
+<p>A bill of materials (BOM) is the list that identifies the parts used in an assembly.</p>
+<table>
+<tr><th>Item</th><th>Component</th><th>Purpose</th></tr>
+<tr><td>1</td><td>Gearbox casing</td><td>Supports and encloses components.</td></tr>
+<tr><td>2</td><td>Input shaft</td><td>Receives drive.</td></tr>
+<tr><td>3</td><td>Gears</td><td>Transmit motion and torque.</td></tr>
+<tr><td>4</td><td>Bearings</td><td>Support rotating shafts.</td></tr>
+<tr><td>5</td><td>Seals</td><td>Help prevent lubricant leakage.</td></tr>
+</table>
+<p>This table is a learning example. The actual drawing's numbered parts list is the authority for the specific gearbox.</p>
+</section>
+
+<section>
+<h2>11. Shaft and bearing engineering drawings</h2>
+<p>Shaft drawings are especially important to mechanical fitters because shafts have multiple diameters, shoulders, keyways, threads and bearing mounting surfaces.</p>
+
+<h3>Real drawing example: shaft and bearing detail</h3>
+<figure class="image-card">
+<img src="https://png.pngtree.com/png-clipart/20230804/original/pngtree-bearing-sketch-with-polishing-engineering-drawing-engineering-image-letters-vector-picture-image_9627125.png" alt="Dimensioned shaft and bearing engineering drawing with diameter and tolerance callouts">
+<figcaption><strong>Real drawing example 06: Dimensioned shaft and bearing features.</strong> Study the diameter callouts, threaded end, shoulders, chamfers and surface-finish information.</figcaption>
+</figure>
+
+<h3>What must be checked on a shaft drawing?</h3>
+<ul>
+<li>Overall shaft length.</li>
+<li>Diameter of every shaft section.</li>
+<li>Bearing journal dimensions.</li>
+<li>Shoulder positions.</li>
+<li>Keyway width, depth and length.</li>
+<li>Thread size and pitch.</li>
+<li>Chamfers and radii.</li>
+<li>Surface finish.</li>
+<li>Dimensional tolerances.</li>
+</ul>
+<div class="note"><strong>Workshop connection:</strong> When measuring a worn bearing journal, compare the measured diameter with the correct drawing specification. Do not select a replacement bearing based on appearance alone.</div>
+</section>
+
+<section>
+<h2>12. Freehand engineering sketches</h2>
+<p>A freehand engineering sketch is a technical drawing made without relying on a full drawing instrument setup. It is often used during inspection, maintenance planning and fault reporting.</p>
+
+<h3>Real sketch reference</h3>
+<figure class="image-card">
+<img src="https://hozodesign.com/cdn/shop/files/Design_Projects3.jpg?v=1777530021&width=800" alt="Hand-drawn dimensioned L-shaped metal bracket sketch">
+<figcaption><strong>Real drawing example 07: Hand-drawn dimensioned bracket sketch.</strong> Notice how the outline, holes and dimensions communicate the component's shape and approximate construction.</figcaption>
+</figure>
+
+<h3>How to produce a useful workshop sketch</h3>
+<ol>
+<li>Observe the component carefully.</li>
+<li>Choose the most useful front view.</li>
+<li>Draw the basic outline lightly.</li>
+<li>Add the top and side views if needed.</li>
+<li>Show holes, slots, shoulders and other features.</li>
+<li>Add centre lines.</li>
+<li>Add dimensions using a measuring instrument.</li>
+<li>Write the component name and units.</li>
+<li>Mark any unknown dimensions instead of guessing.</li>
+</ol>
+
+<h3>Mechanical fitter exercise</h3>
+<p>Sketch a coupling guard bracket from a safe, isolated sample. Show the mounting holes, bends, overall length, width and thickness. Measure the actual component before writing dimensions.</p>
+</section>
+
+<section>
+<h2>13. Tolerances and engineering fits</h2>
+<p>Manufacturing processes produce small variations in component dimensions. A tolerance defines the permitted variation.</p>
+<div class="formula">
+50.00 ± 0.02 mm
+<br><br>
+Maximum = 50.02 mm
+<br>
+Minimum = 49.98 mm
+</div>
+<h3>Common types of fits</h3>
+<div class="grid">
+<div class="tile"><strong>Clearance fit</strong><p>There is clearance between the shaft and hole.</p></div>
+<div class="tile"><strong>Transition fit</strong><p>Depending on actual sizes, the fit can have slight clearance or interference.</p></div>
+<div class="tile"><strong>Interference fit</strong><p>The shaft is larger than the hole and requires an appropriate fitting method.</p></div>
+</div>
+<h3>Examples in machinery</h3>
+<ul>
+<li>Bearing-to-shaft fit.</li>
+<li>Bearing-to-housing fit.</li>
+<li>Gear-to-shaft fit.</li>
+<li>Coupling-to-shaft fit.</li>
+<li>Bush-to-housing fit.</li>
+</ul>
+<p>Always consult the manufacturer's specifications for the correct fit and installation procedure.</p>
+</section>
+
+<section>
+<h2>14. Threads, fasteners and hole information</h2>
+<table>
+<tr><th>Notation</th><th>Meaning</th></tr>
+<tr><td>M12</td><td>Metric thread with 12 mm nominal diameter.</td></tr>
+<tr><td>M12 × 1.75</td><td>12 mm nominal diameter and 1.75 mm thread pitch.</td></tr>
+<tr><td>Ø20</td><td>20 mm diameter.</td></tr>
+<tr><td>R5</td><td>5 mm radius.</td></tr>
+<tr><td>4 × Ø12</td><td>Four holes, each 12 mm diameter.</td></tr>
+<tr><td>PCD 160</td><td>Pitch circle diameter of 160 mm.</td></tr>
+<tr><td>THRU</td><td>Hole passes through the component.</td></tr>
+</table>
+<p>These notations allow a machinist or fitter to understand the required geometry without lengthy written descriptions.</p>
+</section>
+
+<section>
+<h2>15. Surface finish and machining requirements</h2>
+<p>Surface finish describes the condition and texture of a machined surface.</p>
+<p>Some machine surfaces need a controlled finish to allow correct sealing, bearing operation or component fit.</p>
+<ul>
+<li>Bearing journals.</li>
+<li>Shaft seal running surfaces.</li>
+<li>Gasket seating faces.</li>
+<li>Coupling mating faces.</li>
+<li>Precision sliding surfaces.</li>
+</ul>
+<p>Ra is a common surface roughness parameter measured in micrometres (µm). A lower Ra generally represents a smoother surface.</p>
+<div class="note">A drawing may also specify machining direction, coating, hardness, heat treatment and other requirements. Do not treat the roughness value as the only surface specification.</div>
+</section>
+
+<section>
+<h2>16. CAD: Computer-Aided Design</h2>
+<p>CAD software is used to create accurate two-dimensional drawings and three-dimensional models.</p>
+<h3>Common applications</h3>
+<ul>
+<li>2D technical drawings.</li>
+<li>3D component modelling.</li>
+<li>Assembly modelling.</li>
+<li>Exploded views.</li>
+<li>Manufacturing drawings.</li>
+<li>Dimensioning and tolerancing.</li>
+</ul>
+<h3>Examples of software</h3>
+<ul>
+<li>AutoCAD.</li>
+<li>SolidWorks.</li>
+<li>Autodesk Inventor.</li>
+<li>Fusion.</li>
+<li>FreeCAD.</li>
+</ul>
+<p><a href="https://www.freecad.org/" target="_blank" rel="noopener">Explore FreeCAD</a> as an open-source CAD learning option.</p>
+</section>
+
+<section>
+<h2>17. How to read a manufacturer's drawing</h2>
+<p>When a drawing arrives in the workshop, follow this procedure:</p>
+<ol>
+<li>Check the component name.</li>
+<li>Check the drawing number.</li>
+<li>Check the revision number.</li>
+<li>Identify the units and scale.</li>
+<li>Identify the projection method.</li>
+<li>Study all orthographic views.</li>
+<li>Check sectional and detail views.</li>
+<li>Read every relevant dimension.</li>
+<li>Check tolerances and fits.</li>
+<li>Check material and surface finish requirements.</li>
+<li>Compare the drawing with the actual component.</li>
+</ol>
+<h3>Title block information</h3>
+<p>The title block commonly identifies the drawing title, drawing number, scale, units, material, revision, date and approval information.</p>
+<div class="note"><strong>Never manufacture from an outdated drawing revision.</strong> Confirm that the drawing is approved and applicable to the correct machine model.</div>
+</section>
+
+<section>
+<h2>18. Engineering drawings in mining, smelting and refinery</h2>
+<h3>Underground mining machinery</h3>
+<ul>
+<li>LHD loader hydraulic cylinders.</li>
+<li>Gearbox and transmission assemblies.</li>
+<li>Conveyor rollers and shafts.</li>
+<li>Underground pump assemblies.</li>
+<li>Ventilation fans.</li>
+<li>Drilling machine components.</li>
+</ul>
+<h3>Mineral processing</h3>
+<ul>
+<li>Ball mill trunnions and liners.</li>
+<li>Crusher assemblies.</li>
+<li>Slurry pump casings.</li>
+<li>Flotation cell mechanisms.</li>
+<li>Screen and feeder components.</li>
+</ul>
+<h3>Smelting</h3>
+<ul>
+<li>Furnace door mechanisms.</li>
+<li>Tilting furnace assemblies.</li>
+<li>Burner and blower arrangements.</li>
+<li>Charging and tapping mechanisms.</li>
+<li>Cooling-water components.</li>
+</ul>
+<h3>Refinery</h3>
+<ul>
+<li>Electrolytic cell mechanisms.</li>
+<li>Anode and cathode handling equipment.</li>
+<li>Electrolyte circulation systems.</li>
+<li>Industrial pump assemblies.</li>
+<li>Overhead crane mechanisms.</li>
+</ul>
+</section>
+
+<section>
+<h2>19. Practical drawing assignments</h2>
+<div class="step">
+<strong>Assignment A: Bracket drawing</strong>
+<p>Use the actual bracket drawing in Section 02. Identify its views, holes, dimensions, radii and hidden details. Then sketch a similar bracket by hand.</p>
+</div>
+<div class="step">
+<strong>Assignment B: Pump sectional drawing</strong>
+<p>Use the actual pump drawing in Section 08. Identify the shaft, impeller, bearings, casing and sealing arrangement. Explain how the components are positioned relative to each other.</p>
+</div>
+<div class="step">
+<strong>Assignment C: Shaft drawing</strong>
+<p>Sketch a stepped shaft. Show three diameters, two shoulders, one keyway, a threaded end and the overall length. Add measurements from a safe sample component.</p>
+</div>
+<div class="step">
+<strong>Assignment D: Gearbox assembly</strong>
+<p>Study the exploded gearbox drawing. Identify the shafts, gears, bearings, casing and seals. Explain why assembly order matters.</p>
+</div>
+<div class="step">
+<strong>Assignment E: Workshop inspection</strong>
+<p>Choose a safe, isolated component. Compare its dimensions with its drawing. Record the actual measurements and identify any differences.</p>
+</div>
+</section>
+
+<section>
+<h2>20. Assessment: Engineering Drawing</h2>
+<p>Complete the 20-question assessment.</p>
+<div id="quiz"></div>
+<button onclick="grade()">Submit assessment</button>
+<button onclick="resetQuiz()" style="background:#34516d">Reset</button>
+<div id="result" class="result"></div>
+</section>
+
+<section>
+<h2>Revision summary</h2>
+<ul>
+<li>Engineering drawings communicate component geometry and requirements.</li>
+<li>Orthographic views represent an object from different directions.</li>
+<li>First-angle and third-angle projection use different view arrangements.</li>
+<li>Dimension lines communicate measurements.</li>
+<li>Sectional drawings reveal internal construction.</li>
+<li>Exploded drawings help explain machine assembly.</li>
+<li>Tolerances define permitted dimensional variation.</li>
+<li>Surface finish and fits are important to component performance.</li>
+<li>Manufacturer drawings support correct maintenance and overhauling.</li>
+<li>Freehand sketches help communicate workshop findings.</li>
+</ul>
+</section>
+
+<section>
+<h2>External learning resources</h2>
+<ul>
+<li><a href="https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/" target="_blank" rel="noopener">MIT OpenCourseWare - Design and Manufacturing</a></li>
+<li><a href="https://www.freecad.org/" target="_blank" rel="noopener">FreeCAD</a></li>
+<li><a href="https://www.autodesk.com/learn" target="_blank" rel="noopener">Autodesk Learning</a></li>
+<li><a href="https://www.iso.org/" target="_blank" rel="noopener">ISO Standards</a></li>
+</ul>
+</section>
+
+<nav>
+<a href="../../index.html">HOME</a>
+<a href="subject-05.html">SUBJECT 05</a>
+<a href="subject-07.html">SUBJECT 07</a>
+</nav>
+</div>
+
+<footer>
+MECHWISE ENGINEERING ACADEMY<br>
+Practical engineering knowledge for workshops, mining, smelting and refinery operations.<br>
+Subject 06 - Engineering Drawing and Design
+</footer>
+
+<script>
+const questions=[
+{q:"What is the primary purpose of an engineering drawing?",a:["Decoration","Communicating technical information","Showing colour only","Replacing all inspection"],c:1},
+{q:"What does Ø50 mean?",a:["50 mm radius","50 mm diameter","50 mm length","50 degree angle"],c:1},
+{q:"What does R10 mean?",a:["10 mm diameter","10 mm radius","10 mm thread","10 mm depth"],c:1},
+{q:"What is orthographic projection?",a:["A 3D photograph","A method of representing an object in separate 2D views","A welding process","A measuring tool"],c:1},
+{q:"In first-angle projection, where is the top view placed?",a:["Above the front view","Below the front view","Right of the front view","Inside the front view"],c:1},
+{q:"In third-angle projection, where is the right-side view placed?",a:["Left of front view","Below front view","Right of front view","Above front view"],c:2},
+{q:"What do hidden lines represent?",a:["Visible outlines","Invisible edges or features","Dimensions","Surface finish"],c:1},
+{q:"What does a sectional drawing show?",a:["Only the outside","Internal construction after an imaginary cut","The machine colour","Only the title block"],c:1},
+{q:"What is an exploded drawing used for?",a:["Showing separated assembly components","Showing only electrical wiring","Showing material colour","Measuring vibration"],c:0},
+{q:"What does M12 indicate?",a:["12 mm radius","Metric thread with 12 mm nominal diameter","12 mm shaft length","12 teeth"],c:1},
+{q:"What does a tolerance specify?",a:["Permitted dimensional variation","Machine weight","Component colour","Operating temperature only"],c:0},
+{q:"Which instrument is commonly used to measure shaft diameter accurately?",a:["Compass","Outside micrometer","Protractor","T-square"],c:1},
+{q:"What does PCD mean?",a:["Pitch Circle Diameter","Power Control Device","Pressure Centre Distance","Pulley Contact Direction"],c:0},
+{q:"What is a bill of materials?",a:["A list of assembly parts","A safety sign","A drawing instrument","A maintenance schedule"],c:0},
+{q:"Why is a shaft bearing journal tolerance important?",a:["It determines colour","It affects the fit between shaft and bearing","It changes shaft weight only","It determines motor voltage"],c:1},
+{q:"What does CAD stand for?",a:["Computer-Aided Design","Central Assembly Data","Controlled Axis Direction","Component Alignment Drawing"],c:0},
+{q:"What is a freehand engineering sketch?",a:["A technical sketch drawn without a full instrument setup","A photograph","A machining operation","A welding procedure"],c:0},
+{q:"Why should drawing revisions be checked?",a:["To avoid outdated information","To identify the operator","To calculate speed","To find the machine colour"],c:0},
+{q:"What does a centre line normally indicate?",a:["Centre of a hole or shaft","A material crack","A cutting edge","A surface coating"],c:0},
+{q:"What is the best source for a pump's correct assembly dimensions?",a:["Guesswork","Manufacturer's approved drawing and manual","A similar-looking pump","An old unofficial sketch"],c:1}
+];
+
+function build(){
+const area=document.getElementById("quiz");
+area.innerHTML="";
+questions.forEach((q,i)=>{
+let html='<div class="question"><strong>'+ (i+1)+'. '+q.q+'</strong>';
+q.a.forEach((a,j)=>{
+html+='<label><input type="radio" name="q'+i+'" value="'+j+'"> '+String.fromCharCode(65+j)+'. '+a+'</label>';
+});
+html+='</div>';
+area.innerHTML+=html;
+});
+}
+function grade(){
+let score=0,missing=0;
+questions.forEach((q,i)=>{
+const selected=document.querySelector('input[name="q'+i+'"]:checked');
+if(!selected){missing++;return;}
+if(Number(selected.value)===q.c)score++;
+});
+let percent=Math.round(score/questions.length*100);
+let message='Score: '+score+'/'+questions.length+' ('+percent+'%). ';
+if(missing)message+=missing+' unanswered. ';
+if(percent>=80)message+='Excellent understanding.';
+else if(percent>=60)message+='Good effort. Review the drawings and try again.';
+else message+='Study the lesson and attempt the assessment again.';
+document.getElementById("result").textContent=message;
+}
+function resetQuiz(){
+document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);
+document.getElementById("result").textContent='';
+}
+build();
+</script>
+</body>
+</html>
+
