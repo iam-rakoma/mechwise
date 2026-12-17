@@ -1,1 +1,928 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subject 07 | Workshop Practice and Tools — MECHWISE</title>
+<style>
+:root{
+--bg:#07111f;--panel:#101e30;--panel2:#15263a;
+--blue:#168bff;--cyan:#36c5ef;--white:#eef5ff;
+--muted:#a6b6ca;--line:#29415d;--green:#42d6a4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);
+font-family:Arial,Helvetica,sans-serif;line-height:1.7}
+header{background:linear-gradient(120deg,#07111f,#102e50);
+padding:35px 20px;border-bottom:1px solid var(--line)}
+.header-inner{max-width:1150px;margin:auto}
+.brand{color:var(--cyan);font-weight:bold;letter-spacing:4px}
+header h1{font-size:clamp(27px,5vw,43px);line-height:1.2;margin:12px 0}
+header p{color:var(--muted);max-width:780px}
+nav{background:#0c1929;padding:12px 20px;border-bottom:1px solid var(--line)}
+nav a{color:var(--cyan);text-decoration:none;margin-right:18px;font-size:13px}
+.layout{max-width:1150px;margin:auto;padding:24px 18px;
+display:grid;grid-template-columns:240px minmax(0,1fr);gap:25px}
+.sidebar{align-self:start;position:sticky;top:15px;background:var(--panel);
+border:1px solid var(--line);border-radius:12px;padding:17px}
+.sidebar h3{color:var(--cyan);font-size:14px}
+.sidebar a{display:block;color:var(--muted);text-decoration:none;
+padding:7px 0;font-size:13px;border-bottom:1px solid #20334a}
+.sidebar a:hover{color:white}
+main{min-width:0}
+section{background:var(--panel);border:1px solid var(--line);
+border-radius:13px;padding:24px;margin-bottom:22px}
+h2{color:var(--cyan);font-size:23px;margin-top:0}
+h3{color:#d7eaff;margin-top:25px}
+h4{color:var(--cyan);margin-bottom:5px}
+p,li{color:#d1dceb}
+.muted,.caption{color:var(--muted)}
+.caption{font-size:12px;margin-top:7px}
+.photo{width:100%;height:auto;max-height:480px;object-fit:contain;
+background:#e8edf3;border-radius:9px;border:1px solid var(--line)}
+.figure{margin:20px 0;background:#0a1727;padding:13px;
+border:1px solid var(--line);border-radius:10px}
+.figure img{display:block;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:var(--panel2);border:1px solid var(--line);
+border-radius:10px;padding:15px}
+.card h3{margin-top:0}
+.callout{background:#102b42;border-left:4px solid var(--blue);
+padding:14px 17px;border-radius:6px;margin:18px 0}
+.warning{background:#38251b;border-left:4px solid #f0a34a;
+padding:14px 17px;border-radius:6px;margin:18px 0}
+.good{background:#102e2b;border-left:4px solid var(--green);
+padding:14px 17px;border-radius:6px;margin:18px 0}
+.formula{background:#071522;padding:15px;border-radius:8px;
+border:1px solid var(--line);font-family:monospace;color:#80d8ff;
+font-size:16px;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;margin:15px 0;font-size:14px}
+th,td{padding:11px;border:1px solid var(--line);text-align:left}
+th{background:#18324e;color:var(--cyan)}
+td{color:#d1dceb}
+.diagram{width:100%;height:auto;background:#f5f8fc;border-radius:8px}
+.diagram text{font-family:Arial,sans-serif;fill:#15283d}
+.diagram .line{stroke:#15283d;stroke-width:3;fill:none}
+.diagram .blue{stroke:#087bd4;stroke-width:4;fill:none}
+.diagram .part{fill:#d5e7f5;stroke:#15283d;stroke-width:2}
+.quiz-question{padding:13px;margin:12px 0;background:#0b1929;
+border-radius:8px;border:1px solid var(--line)}
+.quiz-question label{display:block;color:#d1dceb;margin:7px 0;cursor:pointer}
+button{background:var(--blue);border:0;color:white;padding:12px 20px;
+border-radius:7px;font-weight:bold;cursor:pointer}
+button:hover{background:#086dcc}
+.result{font-weight:bold;color:var(--green);margin-top:15px}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:800px){
+.layout{grid-template-columns:1fr}
+.sidebar{position:relative;top:0}
+.sidebar nav{columns:2}
+section{padding:17px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="header-inner">
+<div class="brand">MECHWISE ENGINEERING ACADEMY</div>
+<h1>07. Workshop Practice and Tools</h1>
+<p>Develop practical workshop knowledge, learn to select and use engineering tools,
+measure components accurately, perform fitting operations and work safely in an
+industrial maintenance environment.</p>
+<p><strong>Department:</strong> Mechanical Engineering Fundamentals |
+<strong>Level:</strong> Foundation to Artisan Development</p>
+</div>
+</header>
+
+<nav>
+<a href="../../../index.html">Home</a>
+<a href="../module-01.html">Department 01</a>
+<a href="subject-06.html">Previous Subject</a>
+<a href="subject-08.html">Next Subject</a>
+</nav>
+
+<div class="layout">
+
+<aside class="sidebar">
+<h3>LESSON CONTENTS</h3>
+<a href="#intro">1. Introduction</a>
+<a href="#safety">2. Workshop Safety</a>
+<a href="#handtools">3. Hand Tools</a>
+<a href="#measuring">4. Measuring Instruments</a>
+<a href="#marking">5. Marking Out</a>
+<a href="#bench">6. Bench Work</a>
+<a href="#cutting">7. Cutting and Filing</a>
+<a href="#drilling">8. Drilling and Tapping</a>
+<a href="#grinding">9. Grinding</a>
+<a href="#machines">10. Workshop Machines</a>
+<a href="#toolcare">11. Tool Inspection and Care</a>
+<a href="#industrial">12. Industrial Applications</a>
+<a href="#practical">13. Practical Exercises</a>
+<a href="#faults">14. Fault Identification</a>
+<a href="#assessment">15. Assessment</a>
+</aside>
+
+<main>
+
+<section id="intro">
+<h2>1. Introduction to Workshop Practice</h2>
+<p>A mechanical workshop is where engineering theory becomes practical work.
+Mechanical fitters use hand tools, measuring instruments, workshop machines and
+specialised equipment to manufacture, assemble, inspect, repair and maintain
+mechanical components.</p>
+
+<div class="figure">
+<img class="photo"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Close-up_of_the_tools_in_a_workshop_sorted_by_size.jpg"
+alt="Real workshop hand tools arranged by size">
+<div class="caption">Real workshop photograph: hand tools arranged in a workshop.
+Source: Wikimedia Commons, Shixart1985.</div>
+</div>
+
+<h3>Learning outcomes</h3>
+<p>After completing this subject, you should be able to:</p>
+<ul>
+<li>Identify common workshop tools and explain their applications.</li>
+<li>Select suitable tools for mechanical fitting operations.</li>
+<li>Use measuring instruments correctly and understand measurement accuracy.</li>
+<li>Perform marking out, cutting, filing, drilling and tapping operations.</li>
+<li>Understand the basic operation of common workshop machines.</li>
+<li>Apply workshop safety and correct housekeeping procedures.</li>
+<li>Inspect tools and recognise damaged or unsuitable equipment.</li>
+<li>Relate workshop operations to pumps, gearboxes, conveyors and industrial machinery.</li>
+</ul>
+
+<div class="callout">
+<strong>Mechanical fitter's principle:</strong> Correct tool selection, accurate
+measurement and safe working procedures are essential for reliable maintenance.
+</div>
+</section>
+
+<section id="safety">
+<h2>2. Workshop Safety and Housekeeping</h2>
+<p>Workshop operations involve rotating machinery, sharp edges, heavy components,
+electrical equipment, hot surfaces, noise and abrasive materials. A small mistake
+can cause serious injury.</p>
+
+<h3>2.1 Personal protective equipment</h3>
+<div class="grid">
+<div class="card"><h3>Safety boots</h3><p>Protect feet against falling components, sharp objects and workshop hazards.</p></div>
+<div class="card"><h3>Safety glasses</h3><p>Protect eyes against flying particles, chips and dust.</p></div>
+<div class="card"><h3>Hearing protection</h3><p>Reduces exposure to excessive workshop noise.</p></div>
+<div class="card"><h3>Overalls</h3><p>Protect the body against dirt, minor abrasion and workplace contamination.</p></div>
+<div class="card"><h3>Face shield</h3><p>Provides additional facial protection during approved grinding operations.</p></div>
+<div class="card"><h3>Suitable gloves</h3><p>Protect hands during suitable handling tasks when risk assessment permits.</p></div>
+</div>
+
+<h3>2.2 General workshop rules</h3>
+<ul>
+<li>Keep floors, walkways and emergency exits clear.</li>
+<li>Use the correct tool for the operation.</li>
+<li>Inspect tools before use.</li>
+<li>Secure workpieces properly.</li>
+<li>Never operate equipment without the required training and authorisation.</li>
+<li>Do not remove machine guards.</li>
+<li>Report damaged tools, cables, guards and equipment.</li>
+<li>Clean oil and grease spills immediately using approved procedures.</li>
+<li>Return tools to their designated storage locations.</li>
+</ul>
+
+<div class="warning">
+<strong>Important rotating machinery warning:</strong> Do not wear gloves near
+exposed rotating spindles, drills, lathes or similar equipment. Gloves can become
+caught and pull hands into machinery. Follow the machine's risk assessment and
+site safety procedure.
+</div>
+
+<h3>2.3 Lockout and isolation</h3>
+<p>Before maintenance or repair work on machinery, identify all energy sources and
+follow the authorised isolation and lockout/tagout procedure.</p>
+<ol>
+<li>Identify electrical, mechanical, hydraulic, pneumatic and stored energy sources.</li>
+<li>Notify affected personnel and obtain authorisation.</li>
+<li>Shut down equipment using the approved procedure.</li>
+<li>Isolate and lock out the relevant energy sources.</li>
+<li>Release or restrain stored energy safely.</li>
+<li>Verify the equipment is in a safe zero-energy state before work begins.</li>
+</ol>
+<div class="callout">Never assume a machine is safe merely because its motor has stopped.</div>
+</section>
+
+<section id="handtools">
+<h2>3. Hand Tools and Their Applications</h2>
+<p>Hand tools are manually operated tools used for loosening, tightening, striking,
+cutting, shaping, gripping and assembling mechanical components.</p>
+
+<div class="figure">
+<img class="photo"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Close-up_of_the_tools_in_a_workshop_sorted_by_size.jpg"
+alt="Workshop hand tools">
+<div class="caption">Workshop hand tools. Source: Wikimedia Commons.</div>
+</div>
+
+<h3>3.1 Spanners and wrenches</h3>
+<div class="grid">
+<div class="card">
+<h3>Open-ended spanner</h3>
+<p>Has open jaws that grip two opposite flats of a nut or bolt.</p>
+<p><strong>Application:</strong> Fasteners in accessible locations.</p>
+</div>
+<div class="card">
+<h3>Ring spanner</h3>
+<p>Surrounds the nut or bolt head, generally providing better contact than an open-ended spanner.</p>
+<p><strong>Application:</strong> Tightening and loosening fasteners.</p>
+</div>
+<div class="card">
+<h3>Combination spanner</h3>
+<p>Combines an open end and a ring end in one tool.</p>
+<p><strong>Application:</strong> General fitting and maintenance.</p>
+</div>
+<div class="card">
+<h3>Adjustable wrench</h3>
+<p>Has a movable jaw for different fastener sizes.</p>
+<p><strong>Application:</strong> General maintenance where an exact-size spanner is unavailable.</p>
+</div>
+<div class="card">
+<h3>Socket and ratchet</h3>
+<p>A socket surrounds a fastener and connects to a ratchet handle.</p>
+<p><strong>Application:</strong> Fasteners in restricted spaces.</p>
+</div>
+<div class="card">
+<h3>Torque wrench</h3>
+<p>Applies a specified tightening torque.</p>
+<p><strong>Application:</strong> Critical bolted joints and equipment assembly.</p>
+</div>
+</div>
+
+<h3>3.2 Striking tools</h3>
+<ul>
+<li><strong>Ball-peen hammer:</strong> Used in metalworking, riveting and striking suitable punches.</li>
+<li><strong>Soft-faced hammer:</strong> Reduces damage to components during controlled assembly.</li>
+<li><strong>Cross-peen hammer:</strong> Used for certain metalworking operations.</li>
+<li><strong>Drift punch:</strong> Used to assist alignment or removal of suitable pins.</li>
+<li><strong>Centre punch:</strong> Creates a small indentation to guide a drill.</li>
+</ul>
+
+<h3>3.3 Cutting and gripping tools</h3>
+<ul>
+<li><strong>Hacksaw:</strong> Cuts metal using a replaceable toothed blade.</li>
+<li><strong>Cold chisel:</strong> Removes material by controlled striking.</li>
+<li><strong>Files:</strong> Remove small amounts of material and finish surfaces.</li>
+<li><strong>Combination pliers:</strong> Grip and manipulate suitable objects.</li>
+<li><strong>Side cutters:</strong> Cut suitable wire and small materials.</li>
+<li><strong>Pipe wrench:</strong> Grips suitable pipes and fittings.</li>
+<li><strong>Screwdrivers:</strong> Tighten and loosen compatible screws.</li>
+</ul>
+
+<h3>3.4 Bench vice</h3>
+<div class="figure">
+<img class="photo"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Clamping_jaws_of_a_vice_%28vise%29%2C_length_c._15_cm.jpg"
+alt="Real engineer's bench vice">
+<div class="caption">Photograph of an engineer's bench vice. Source: Wikimedia Commons.</div>
+</div>
+
+<p>A bench vice holds a workpiece securely while the fitter performs operations such
+as filing, hacksawing, marking out and certain assembly tasks.</p>
+
+<svg class="diagram" viewBox="0 0 700 300" role="img" aria-label="Bench vice labelled engineering diagram">
+<rect x="100" y="180" width="490" height="25" rx="5" class="part"/>
+<rect x="145" y="105" width="85" height="75" class="part"/>
+<rect x="440" y="105" width="85" height="75" class="part"/>
+<rect x="230" y="130" width="210" height="24" fill="#f0b84e" stroke="#15283d" stroke-width="2"/>
+<rect x="250" y="205" width="180" height="22" class="part"/>
+<circle cx="340" cy="216" r="8" fill="#087bd4"/>
+<path d="M340 216 L340 260 L420 260" class="blue"/>
+<path d="M150 100 L150 55 L60 55" class="line"/>
+<path d="M485 100 L485 55 L620 55" class="line"/>
+<text x="25" y="42" font-size="17">Fixed jaw</text>
+<text x="545" y="42" font-size="17">Movable jaw</text>
+<text x="270" y="119" font-size="15">Workpiece</text>
+<text x="430" y="278" font-size="16">Operating screw</text>
+<text x="260" y="245" font-size="15">Vice body</text>
+</svg>
+<div class="caption">Teaching diagram showing the basic arrangement of a bench vice. Not a manufacturing drawing.</div>
+
+<h4>Correct use</h4>
+<ol>
+<li>Ensure the vice is firmly secured to the workbench.</li>
+<li>Open the jaws enough to accept the workpiece.</li>
+<li>Position the workpiece securely and protect finished surfaces where necessary.</li>
+<li>Tighten using the handle without excessive force.</li>
+<li>Check that the workpiece cannot move before starting work.</li>
+</ol>
+</section>
+
+<section id="measuring">
+<h2>4. Measuring and Inspection Instruments</h2>
+<p>Accurate measurement is essential when manufacturing, assembling and maintaining
+mechanical equipment. Incorrect measurements can cause excessive clearances,
+misalignment, vibration, leakage and premature component failure.</p>
+
+<h3>4.1 Steel rule</h3>
+<p>A steel rule is used for general linear measurements. It is suitable for
+approximate measurements, but it is less precise than a vernier caliper or micrometer.</p>
+
+<h3>4.2 Vernier caliper</h3>
+<div class="figure">
+<img class="photo"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Vernier_caliper.jpg"
+alt="Vernier caliper measuring instrument"
+onerror="this.style.display='none'">
+<div class="caption">Vernier caliper reference photograph. If the image is unavailable, consult the linked instrument gallery.</div>
+<a href="https://commons.wikimedia.org/wiki/Category:Vernier_calipers" target="_blank" rel="noopener">View vernier caliper photographs and drawings</a>
+</div>
+
+<p>A vernier caliper measures external dimensions, internal dimensions and depths,
+depending on its design.</p>
+<ul>
+<li>Outside jaws: external diameter or thickness.</li>
+<li>Inside jaws: internal diameter or width.</li>
+<li>Depth blade: depth of holes and recesses.</li>
+<li>Main scale: primary measurement.</li>
+<li>Vernier scale: additional measurement resolution.</li>
+</ul>
+
+<h3>4.3 Outside micrometer</h3>
+<div class="figure">
+<img class="photo"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Micrometer.jpg"
+alt="Outside micrometer reference image"
+onerror="this.style.display='none'">
+<div class="caption">Micrometer reference image. See the instrument gallery if the photograph does not load.</div>
+<a href="https://commons.wikimedia.org/wiki/Category:Micrometers" target="_blank" rel="noopener">View micrometer photographs and technical diagrams</a>
+</div>
+
+<p>An outside micrometer is used for accurate measurement of external dimensions,
+such as shaft diameters, thicknesses and small component dimensions.</p>
+
+<h3>4.4 Other inspection instruments</h3>
+<table>
+<tr><th>Instrument</th><th>Application</th></tr>
+<tr><td>Dial indicator</td><td>Runout, movement, alignment and comparative measurements.</td></tr>
+<tr><td>Feeler gauge</td><td>Measuring small gaps and clearances.</td></tr>
+<tr><td>Bore gauge</td><td>Measuring internal diameters and bore variation.</td></tr>
+<tr><td>Depth gauge</td><td>Measuring depths of holes, recesses and slots.</td></tr>
+<tr><td>Try square</td><td>Checking 90-degree squareness.</td></tr>
+<tr><td>Spirit level</td><td>Checking level and alignment where appropriate.</td></tr>
+<tr><td>Torque wrench</td><td>Applying specified tightening torque.</td></tr>
+</table>
+
+<h3>4.5 Reading a micrometer</h3>
+<p>On a typical metric micrometer with a 0.5 mm screw pitch and 50 thimble
+divisions, each thimble division represents 0.01 mm.</p>
+<div class="formula">
+Measurement = Sleeve reading + Thimble reading
+</div>
+<p><strong>Example:</strong> Sleeve reading = 12.50 mm. Thimble reading = 28 divisions.</p>
+<div class="formula">
+12.50 + (28 × 0.01) = 12.78 mm
+</div>
+<div class="warning">Always check the instrument's resolution, zero error and calibration.
+Different micrometers may have different designs and scales.</div>
+
+<h3>4.6 Measurement procedure</h3>
+<ol>
+<li>Clean the measuring faces and component.</li>
+<li>Inspect the instrument for damage.</li>
+<li>Check zero before measurement.</li>
+<li>Position the instrument correctly.</li>
+<li>Apply the correct measuring force.</li>
+<li>Read the scale at eye level where applicable.</li>
+<li>Repeat the measurement to confirm the result.</li>
+<li>Record the measurement and instrument used.</li>
+</ol>
+</section>
+
+<section id="marking">
+<h2>5. Marking-Out Tools and Techniques</h2>
+<p>Marking out transfers dimensions from an engineering drawing to a workpiece
+before cutting, drilling, machining or fabrication.</p>
+
+<h3>Common marking-out tools</h3>
+<ul>
+<li>Scriber — creates fine lines on suitable metal surfaces.</li>
+<li>Centre punch — marks drilling positions.</li>
+<li>Try square — checks and marks right angles.</li>
+<li>Steel rule — measures and assists with straight lines.</li>
+<li>Dividers — mark circles and transfer distances.</li>
+<li>Surface gauge — marks lines at a set height from a reference surface.</li>
+<li>Engineer’s blue — helps identify contact and high spots.</li>
+</ul>
+
+<h3>Basic marking-out sequence</h3>
+<ol>
+<li>Study the engineering drawing.</li>
+<li>Identify the datum or reference edge.</li>
+<li>Clean and prepare the workpiece.</li>
+<li>Apply marking medium if required.</li>
+<li>Measure and mark the required dimensions.</li>
+<li>Check dimensions and squareness.</li>
+<li>Punch drilling centres where required.</li>
+<li>Inspect the markings before cutting or machining.</li>
+</ol>
+
+<div class="callout">
+A datum is a reference point, line or surface from which measurements are taken.
+Incorrect datum selection can make an otherwise accurate component dimensionally wrong.
+</div>
+</section>
+
+<section id="bench">
+<h2>6. Bench Work and Fitting Operations</h2>
+<p>Bench fitting involves shaping, adjusting, finishing and assembling components
+using hand tools and measuring instruments.</p>
+
+<h3>Common fitting operations</h3>
+<div class="grid">
+<div class="card"><h3>Filing</h3><p>Removes small amounts of material and produces a required shape or surface finish.</p></div>
+<div class="card"><h3>Sawing</h3><p>Separates material using a suitable saw and blade.</p></div>
+<div class="card"><h3>Scraping</h3><p>Removes small high spots to improve contact between suitable surfaces.</p></div>
+<div class="card"><h3>Deburring</h3><p>Removes sharp edges and unwanted burrs after machining or cutting.</p></div>
+<div class="card"><h3>Reaming</h3><p>Finishes a previously drilled hole to a more accurate size and finish.</p></div>
+<div class="card"><h3>Assembly</h3><p>Fits components together according to drawings and specifications.</p></div>
+</div>
+
+<h3>Surface preparation</h3>
+<p>Before fitting two mating components, inspect the contact surfaces for burrs,
+corrosion, dirt, damage and incorrect dimensions. Do not remove material without
+understanding the required fit and tolerance.</p>
+</section>
+
+<section id="cutting">
+<h2>7. Cutting, Filing and Shaping</h2>
+
+<h3>7.1 Hacksaw operation</h3>
+<p>A hacksaw uses a tensioned toothed blade to cut metal. Select the blade according
+to material, section size and tooth pitch.</p>
+<ul>
+<li>Secure the workpiece in a vice.</li>
+<li>Select a suitable blade and fit it correctly.</li>
+<li>Keep the blade tension within the manufacturer's specification.</li>
+<li>Start the cut carefully and maintain controlled strokes.</li>
+<li>Use the full effective blade length where practical.</li>
+<li>Do not force a blunt or damaged blade.</li>
+</ul>
+
+<h3>7.2 Filing techniques</h3>
+<p>Files are selected according to shape, size and required finish.</p>
+<table>
+<tr><th>File type</th><th>Typical application</th></tr>
+<tr><td>Flat file</td><td>Flat surfaces and edges.</td></tr>
+<tr><td>Round file</td><td>Internal curved surfaces and round openings.</td></tr>
+<tr><td>Half-round file</td><td>Flat and curved surfaces.</td></tr>
+<tr><td>Square file</td><td>Square holes and slots.</td></tr>
+<tr><td>Triangular file</td><td>Angles, corners and selected saw-tooth work.</td></tr>
+</table>
+<div class="warning">Never use a file without a properly fitted handle. A bare tang can
+cause serious hand injuries.</div>
+</section>
+
+<section id="drilling">
+<h2>8. Drilling, Reaming and Tapping</h2>
+
+<div class="figure">
+<img class="photo"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Drill_press_stands_at_a_workshop_bench_with_tools_on_the_wall_behind_it.jpg"
+alt="Real drill press in an engineering workshop">
+<div class="caption">A real drill press in a metalworking workshop. Source: Wikimedia Commons, Shixart1985.</div>
+</div>
+
+<h3>8.1 Drilling machine components</h3>
+<ul>
+<li>Base — supports the machine.</li>
+<li>Column — supports the head and table.</li>
+<li>Table — supports the workpiece or vice.</li>
+<li>Motor — supplies rotational power.</li>
+<li>Spindle — rotates the drill chuck or tool holder.</li>
+<li>Chuck — holds compatible drill bits.</li>
+<li>Feed handle — controls movement of the drill into the workpiece.</li>
+</ul>
+
+<h3>8.2 Basic drilling procedure</h3>
+<ol>
+<li>Read the drawing and confirm the hole position.</li>
+<li>Select the correct drill size and material.</li>
+<li>Secure the workpiece using an appropriate vice or fixture.</li>
+<li>Fit the drill correctly and remove the chuck key.</li>
+<li>Set the correct speed and cutting conditions for the material and drill.</li>
+<li>Check guards and safety arrangements.</li>
+<li>Drill using controlled feed.</li>
+<li>Stop the machine before measuring or removing swarf.</li>
+<li>Deburr and inspect the finished hole.</li>
+</ol>
+
+<h3>8.3 Tapping internal threads</h3>
+<p>Tapping produces an internal screw thread in a previously drilled hole.</p>
+<ol>
+<li>Determine the thread specification.</li>
+<li>Select the correct tapping drill size from an approved reference.</li>
+<li>Drill the hole to the specified depth.</li>
+<li>Chamfer the hole entrance where required.</li>
+<li>Apply suitable cutting fluid.</li>
+<li>Start the tap square to the workpiece.</li>
+<li>Turn using the correct tap wrench and controlled technique.</li>
+<li>Withdraw and clean the tap according to the procedure.</li>
+<li>Inspect the thread with a suitable gauge or mating fastener.</li>
+</ol>
+
+<div class="callout">
+For metric ISO coarse threads, a common preliminary estimate is:
+<strong>Tap drill diameter ≈ major diameter − pitch.</strong>
+Always verify the actual drill size using the applicable thread chart.
+</div>
+</section>
+
+<section id="grinding">
+<h2>9. Grinding and Abrasive Tools</h2>
+
+<div class="figure">
+<img class="photo"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Machinists_grinding_workpieces_on_a_bench_grinder..jpg"
+alt="Machinists using a bench grinder">
+<div class="caption">Machinists using a bench grinder. Source: Wikimedia Commons, Kabelo Bokaba.</div>
+</div>
+
+<p>A bench grinder uses rotating abrasive wheels for suitable grinding, sharpening
+and surface preparation operations.</p>
+
+<h3>Important grinder components</h3>
+<ul>
+<li>Electric motor and spindle.</li>
+<li>Abrasive grinding wheel.</li>
+<li>Wheel guards.</li>
+<li>Adjustable work rest.</li>
+<li>Eye protection arrangements and spark deflector where fitted.</li>
+<li>On/off control and emergency stop where provided.</li>
+</ul>
+
+<h3>Grinding safety</h3>
+<ul>
+<li>Inspect the wheel before use and follow the manufacturer's inspection procedure.</li>
+<li>Confirm the wheel is suitable for the machine, material and operating speed.</li>
+<li>Never operate above the wheel's rated maximum speed.</li>
+<li>Ensure guards and work rests are correctly fitted and adjusted.</li>
+<li>Use the required eye and face protection.</li>
+<li>Keep hands clear of the rotating wheel.</li>
+<li>Do not side-grind on a wheel unless it is specifically designed for that operation.</li>
+<li>Stand clear during start-up as required by the site procedure.</li>
+<li>Do not use a damaged or suspect wheel.</li>
+</ul>
+<div class="warning">
+Grinding wheels can fail catastrophically. Wheel mounting, inspection, balancing
+and testing must follow manufacturer instructions and authorised workshop procedures.
+</div>
+</section>
+
+<section id="machines">
+<h2>10. Workshop Machines and Their Operation</h2>
+<p>Workshop machines perform operations that may be difficult, inaccurate or
+inefficient using hand tools alone.</p>
+
+<div class="grid">
+<div class="card">
+<h3>Drilling machine</h3>
+<p>Produces holes using rotating drill bits.</p>
+<p><strong>Operations:</strong> Drilling, countersinking and compatible reaming operations.</p>
+</div>
+<div class="card">
+<h3>Centre lathe</h3>
+<p>Rotates the workpiece against a cutting tool.</p>
+<p><strong>Operations:</strong> Turning, facing, boring and threading.</p>
+</div>
+<div class="card">
+<h3>Milling machine</h3>
+<p>Uses a rotating multi-point cutter to remove material.</p>
+<p><strong>Operations:</strong> Slots, keyways, flats and profiles.</p>
+</div>
+<div class="card">
+<h3>Pedestal grinder</h3>
+<p>Uses abrasive wheels for approved grinding operations.</p>
+</div>
+<div class="card">
+<h3>Hydraulic press</h3>
+<p>Applies controlled force using hydraulic pressure.</p>
+<p><strong>Applications:</strong> Press fitting and component removal with suitable tooling.</p>
+</div>
+<div class="card">
+<h3>Power saw</h3>
+<p>Uses a powered cutting blade to cut suitable materials.</p>
+</div>
+</div>
+
+<h3>Machine selection</h3>
+<p>Choose a machine based on the material, component geometry, tolerance, surface
+finish, available tooling, machine capacity and operator competence.</p>
+
+<div class="figure">
+<img class="photo"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Bench_Detail_%283965187228%29.jpg"
+alt="Engineering machine shop with workshop machines">
+<div class="caption">Machine-shop equipment including a drill press and grinding equipment.
+Source: Wikimedia Commons.</div>
+</div>
+</section>
+
+<section id="toolcare">
+<h2>11. Tool Inspection, Maintenance and Storage</h2>
+<p>Tools must be maintained to ensure accuracy, reliability and safety.</p>
+
+<h3>Inspection checklist</h3>
+<ul>
+<li>Check spanners for cracks, deformation and worn jaws.</li>
+<li>Check hammer heads for looseness and handles for damage.</li>
+<li>Check screwdriver tips for wear and damage.</li>
+<li>Check files for broken teeth and secure handles.</li>
+<li>Check measuring instruments for zero error and calibration status.</li>
+<li>Check electrical tools, cables, plugs and guards.</li>
+<li>Check grinding wheels and machine guarding.</li>
+</ul>
+
+<h3>Storage and care</h3>
+<ul>
+<li>Clean tools after use.</li>
+<li>Keep measuring instruments protected from impact and contamination.</li>
+<li>Store tools in their designated locations.</li>
+<li>Protect precision surfaces against corrosion.</li>
+<li>Report damaged tools and remove unsafe equipment from service.</li>
+<li>Maintain calibration records for instruments where required.</li>
+</ul>
+</section>
+
+<section id="industrial">
+<h2>12. Workshop Practice in Mining, Smelting and Refinery</h2>
+<p>Workshop skills are directly applied to industrial maintenance. The same
+fundamental operations are used when repairing pumps, gearboxes, conveyors,
+fans, crushers and furnace auxiliary equipment.</p>
+
+<h3>12.1 Underground mining machinery</h3>
+<ul>
+<li>Manufacturing or replacing brackets and mounting plates.</li>
+<li>Inspecting and measuring loader pins and bushes.</li>
+<li>Repairing suitable guards and support structures.</li>
+<li>Preparing components for maintenance of underground drilling equipment.</li>
+<li>Measuring shafts and checking mechanical clearances.</li>
+</ul>
+
+<h3>12.2 Mineral processing equipment</h3>
+<ul>
+<li>Measuring crusher and conveyor components.</li>
+<li>Preparing fasteners and mechanical fittings.</li>
+<li>Inspecting pump shafts, sleeves and bearing housings.</li>
+<li>Checking dimensions of fabricated supports and guards.</li>
+<li>Preparing components for ball mill and vibrating screen maintenance.</li>
+</ul>
+
+<h3>12.3 Smelting operations</h3>
+<ul>
+<li>Manufacturing and fitting furnace mechanism components.</li>
+<li>Inspecting blower and fan assemblies.</li>
+<li>Measuring mechanical parts used in charging and tilting mechanisms.</li>
+<li>Preparing mechanical brackets and support structures.</li>
+<li>Maintaining auxiliary equipment using approved isolation procedures.</li>
+</ul>
+
+<h3>12.4 Refinery operations</h3>
+<ul>
+<li>Measuring pump and gearbox components.</li>
+<li>Preparing replacement brackets and mechanical fittings.</li>
+<li>Inspecting shaft and coupling dimensions.</li>
+<li>Maintaining filtration and electrolyte circulation equipment.</li>
+<li>Preparing mechanical components for overhead crane maintenance.</li>
+</ul>
+</section>
+
+<section id="practical">
+<h2>13. Practical Workshop Exercises</h2>
+
+<h3>Exercise 1: Identify hand tools</h3>
+<p>Identify at least 15 workshop tools. Record each tool's name, application,
+condition and safety considerations.</p>
+
+<h3>Exercise 2: Measurement practice</h3>
+<p>Measure a suitable cylindrical component using a vernier caliper and an outside
+micrometer. Compare the readings and record the difference.</p>
+
+<h3>Exercise 3: Marking and drilling</h3>
+<p>Using an approved drawing, mark out a simple metal plate, identify hole centres,
+secure the plate and complete the drilling operation under supervision.</p>
+
+<h3>Exercise 4: Bench fitting</h3>
+<p>Secure a suitable workpiece in a vice, file a specified surface and inspect its
+dimensions and finish.</p>
+
+<h3>Exercise 5: Mechanical component inspection</h3>
+<p>Inspect a decommissioned shaft, coupling or bearing housing. Record visible
+damage, measure suitable dimensions and compare results with the engineering drawing
+or approved specification.</p>
+
+<h3>Exercise 6: Workshop maintenance report</h3>
+<p>Prepare a short report covering the tools used, measurements taken, safety
+controls, defects identified and recommended corrective actions.</p>
+
+<div class="good">
+<strong>Practical learning standard:</strong> Exercises involving powered machines,
+grinding, lifting or industrial equipment must be completed under the supervision
+of an authorised competent person.
+</div>
+</section>
+
+<section id="faults">
+<h2>14. Workshop Fault Identification</h2>
+<table>
+<tr><th>Problem</th><th>Possible cause</th><th>Correct response</th></tr>
+<tr><td>Incorrect measurement</td><td>Dirty faces, zero error or incorrect reading</td><td>Clean, check zero and repeat measurement.</td></tr>
+<tr><td>Damaged bolt head</td><td>Incorrect spanner or worn tool</td><td>Use the correct tool and inspect the fastener.</td></tr>
+<tr><td>Oversized drilled hole</td><td>Incorrect drill size, movement or runout</td><td>Inspect setup and verify tooling.</td></tr>
+<tr><td>Broken tap</td><td>Misalignment, excessive force or poor lubrication</td><td>Stop and investigate; use an approved removal method.</td></tr>
+<tr><td>Rough filed surface</td><td>Incorrect file selection or poor technique</td><td>Choose a suitable file and improve controlled strokes.</td></tr>
+<tr><td>Grinding wheel vibration</td><td>Damage, imbalance or mounting problem</td><td>Stop the machine and report for inspection.</td></tr>
+<tr><td>Loose workpiece</td><td>Incorrect clamping or unsuitable fixture</td><td>Stop and secure the workpiece correctly.</td></tr>
+</table>
+</section>
+
+<section id="assessment">
+<h2>15. Subject Assessment</h2>
+<p>Test your understanding. Select one answer for each question, then submit your
+answers to see your score.</p>
+
+<form id="quiz">
+
+<div class="quiz-question">
+<p><strong>1. What is the main purpose of a bench vice?</strong></p>
+<label><input type="radio" name="q1" value="a"> To measure diameters</label>
+<label><input type="radio" name="q1" value="b"> To hold a workpiece securely</label>
+<label><input type="radio" name="q1" value="c"> To cut threads</label>
+<label><input type="radio" name="q1" value="d"> To sharpen drills</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>2. Which instrument is commonly used to measure shaft diameter accurately?</strong></p>
+<label><input type="radio" name="q2" value="a"> Hammer</label>
+<label><input type="radio" name="q2" value="b"> Try square</label>
+<label><input type="radio" name="q2" value="c"> Outside micrometer</label>
+<label><input type="radio" name="q2" value="d"> Centre punch</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>3. What is the purpose of a centre punch?</strong></p>
+<label><input type="radio" name="q3" value="a"> To mark a drilling position</label>
+<label><input type="radio" name="q3" value="b"> To measure a shaft</label>
+<label><input type="radio" name="q3" value="c"> To tighten a nut</label>
+<label><input type="radio" name="q3" value="d"> To polish a surface</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>4. Which tool is used to cut metal manually?</strong></p>
+<label><input type="radio" name="q4" value="a"> Feeler gauge</label>
+<label><input type="radio" name="q4" value="b"> Hacksaw</label>
+<label><input type="radio" name="q4" value="c"> Vernier caliper</label>
+<label><input type="radio" name="q4" value="d"> Spirit level</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>5. What does a torque wrench control?</strong></p>
+<label><input type="radio" name="q5" value="a"> Cutting speed</label>
+<label><input type="radio" name="q5" value="b"> Hole diameter</label>
+<label><input type="radio" name="q5" value="c"> Tightening torque</label>
+<label><input type="radio" name="q5" value="d"> Surface roughness</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>6. What is a feeler gauge used for?</strong></p>
+<label><input type="radio" name="q6" value="a"> Measuring small gaps</label>
+<label><input type="radio" name="q6" value="b"> Cutting steel</label>
+<label><input type="radio" name="q6" value="c"> Drilling holes</label>
+<label><input type="radio" name="q6" value="d"> Tightening bolts</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>7. What operation produces an internal thread?</strong></p>
+<label><input type="radio" name="q7" value="a"> Filing</label>
+<label><input type="radio" name="q7" value="b"> Tapping</label>
+<label><input type="radio" name="q7" value="c"> Grinding</label>
+<label><input type="radio" name="q7" value="d"> Reaming</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>8. Which machine rotates the workpiece during turning?</strong></p>
+<label><input type="radio" name="q8" value="a"> Drill press</label>
+<label><input type="radio" name="q8" value="b"> Milling machine</label>
+<label><input type="radio" name="q8" value="c"> Centre lathe</label>
+<label><input type="radio" name="q8" value="d"> Hydraulic press</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>9. What should you do if a grinding wheel is damaged?</strong></p>
+<label><input type="radio" name="q9" value="a"> Continue carefully</label>
+<label><input type="radio" name="q9" value="b"> Increase the speed</label>
+<label><input type="radio" name="q9" value="c"> Use more pressure</label>
+<label><input type="radio" name="q9" value="d"> Stop using it and report it</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>10. What is a datum?</strong></p>
+<label><input type="radio" name="q10" value="a"> A reference point, line or surface</label>
+<label><input type="radio" name="q10" value="b"> A cutting tool</label>
+<label><input type="radio" name="q10" value="c"> A type of bearing</label>
+<label><input type="radio" name="q10" value="d"> A grinding wheel</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>11. Which instrument checks shaft runout?</strong></p>
+<label><input type="radio" name="q11" value="a"> Hammer</label>
+<label><input type="radio" name="q11" value="b"> Dial indicator</label>
+<label><input type="radio" name="q11" value="c"> Hacksaw</label>
+<label><input type="radio" name="q11" value="d"> File</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>12. What is the purpose of deburring?</strong></p>
+<label><input type="radio" name="q12" value="a"> Increasing diameter</label>
+<label><input type="radio" name="q12" value="b"> Creating a thread</label>
+<label><input type="radio" name="q12" value="c"> Removing unwanted sharp edges</label>
+<label><input type="radio" name="q12" value="d"> Measuring depth</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>13. What must be done before maintaining powered machinery?</strong></p>
+<label><input type="radio" name="q13" value="a"> Remove all guards</label>
+<label><input type="radio" name="q13" value="b"> Isolate and verify safe energy control</label>
+<label><input type="radio" name="q13" value="c"> Ask someone to hold the switch</label>
+<label><input type="radio" name="q13" value="d"> Start the machine</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>14. Which file is suitable for a round internal surface?</strong></p>
+<label><input type="radio" name="q14" value="a"> Round file</label>
+<label><input type="radio" name="q14" value="b"> Square file</label>
+<label><input type="radio" name="q14" value="c"> Flat file only</label>
+<label><input type="radio" name="q14" value="d"> Triangular file only</label>
+</div>
+
+<div class="quiz-question">
+<p><strong>15. Why should measuring instruments be calibrated?</strong></p>
+<label><input type="radio" name="q15" value="a"> To make them heavier</label>
+<label><input type="radio" name="q15" value="b"> To change their appearance</label>
+<label><input type="radio" name="q15" value="c"> To support reliable and traceable measurements</label>
+<label><input type="radio" name="q15" value="d"> To sharpen their measuring faces</label>
+</div>
+
+<button type="button" onclick="markQuiz()">SUBMIT ASSESSMENT</button>
+<div class="result" id="result"></div>
+</form>
+</section>
+
+<section>
+<h2>Subject 07 Complete</h2>
+<p>You have covered workshop safety, hand tools, measuring instruments,
+marking out, fitting, cutting, drilling, tapping, grinding, workshop machines,
+tool care and industrial applications.</p>
+<div class="good">
+<strong>Artisan development target:</strong> You should be able to select the correct
+tool, explain its purpose, describe the safe operating procedure and inspect the
+quality of the completed work.
+</div>
+<p><a href="subject-06.html">← Previous: Engineering Drawing and Design</a></p>
+<p><a href="subject-08.html">Next: Manufacturing Processes →</a></p>
+</section>
+
+</main>
+</div>
+
+<footer>
+MECHWISE ENGINEERING ACADEMY<br>
+Learn the machine. Understand the system. Master the engineering.
+</footer>
+
+<script>
+function markQuiz(){
+const answers={
+q1:"b",q2:"c",q3:"a",q4:"b",q5:"c",
+q6:"a",q7:"b",q8:"c",q9:"d",q10:"a",
+q11:"b",q12:"c",q13:"b",q14:"a",q15:"c"
+};
+let score=0,answered=0;
+for(const q in answers){
+const selected=document.querySelector('input[name="'+q+'"]:checked');
+if(selected){
+answered++;
+if(selected.value===answers[q])score++;
+}
+}
+const percentage=Math.round(score/15*100);
+document.getElementById("result").innerHTML=
+"Result: "+score+" / 15 ("+percentage+"%). "+
+answered+" of 15 questions answered."+
+(percentage>=80?" Excellent understanding!":
+percentage>=60?" Good effort. Revise the incorrect topics.":
+" Keep studying and try again.");
+}
+</script>
+
+</body>
+</html>
+
