@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MECHWISE | Mechanical Engineering Learning</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: white;
+    }
+
+    header {
+      padding: 25px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111c30;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+      color: #38bdf8;
+    }
+
+    .hero {
+      padding: 85px 7%;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      line-height: 1.7;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .hero button {
+      margin-top: 30px;
+      padding: 15px 28px;
+      background: #0284c7;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+    }
+
+    .section {
+      padding: 40px 7%;
+    }
+
+    .section h2 {
+      margin-bottom: 25px;
+      color: #38bdf8;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: #17243a;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #263b58;
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: #94a3b8;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">MECHWISE</div>
+    <div>Engineering Learning</div>
+  </header>
+
+  <section class="hero">
+    <h1>Master Mechanical <span>Engineering</span></h1>
+    <p>
+      Learn mechanical engineering through practical knowledge,
+      technical explanations, machine diagrams, troubleshooting
+      and professional maintenance training.
+    </p>
+    <button onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">
+      Explore Learning
+    </button>
+  </section>
+
+  <section class="section" id="courses">
+    <h2>Learning Departments</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>⚙️ Mechanical Systems</h3>
+        <p>Understand machines, components, assemblies and mechanical principles.</p>
+      </div>
+
+      <div class="card">
+        <h3>🔧 Maintenance & Overhauling</h3>
+        <p>Learn inspection, preventive maintenance, repairs and machine overhauls.</p>
+      </div>
+
+      <div class="card">
+        <h3>💧 Hydraulics & Pneumatics</h3>
+        <p>Understand circuits, valves, cylinders, pumps and troubleshooting.</p>
+      </div>
+
+      <div class="card">
+        <h3>⚡ Drives & Power Transmission</h3>
+        <p>Study gearboxes, bearings, couplings, belts and alignment.</p>
+      </div>
+
+      <div class="card">
+        <h3>📐 Technical Calculations</h3>
+        <p>Develop engineering calculation and measurement skills.</p>
+      </div>
+
+      <div class="card">
+        <h3>🛠️ Trade Test Preparation</h3>
+        <p>Prepare for mechanical fitter assessments through practical questions and theory.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>MECHWISE © 2026 | Built for Mechanical Engineering Excellence</p>
+  </footer>
+
+</body>
+</html>
