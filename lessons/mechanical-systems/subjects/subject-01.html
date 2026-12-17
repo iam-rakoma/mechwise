@@ -1,1 +1,1197 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Comprehensive introduction to mechanical engineering, industrial machinery, engineering principles and practical applications.">
+<title>Subject 01 | Introduction to Mechanical Engineering | MECHWISE</title>
+
+<style>
+:root{
+--bg:#080f1d;
+--panel:#111e32;
+--panel2:#172a42;
+--blue:#38bdf8;
+--text:#f1f5f9;
+--muted:#a3b3c8;
+--border:#263750;
+--green:#4ade80;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,sans-serif;
+background:var(--bg);
+color:var(--text);
+line-height:1.75;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+header{
+padding:16px 6%;
+border-bottom:1px solid var(--border);
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:12px;
+background:#080f1d;
+}
+.logo{font-size:25px;font-weight:800;color:var(--blue);letter-spacing:2px}
+header small{color:var(--muted)}
+.back{border:1px solid var(--border);padding:8px 13px;border-radius:7px}
+.hero{
+padding:65px 7%;
+background:linear-gradient(135deg,#142a45,#080f1d);
+border-bottom:1px solid var(--border);
+}
+.tag{color:var(--blue);font-size:12px;font-weight:bold;letter-spacing:2px}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.2;margin:15px 0}
+.hero p{max-width:850px;color:var(--muted);font-size:17px}
+.hero-meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-meta span{border:1px solid var(--border);padding:7px 12px;border-radius:20px;font-size:12px;color:var(--muted)}
+.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:35px;max-width:1400px;width:92%;margin:35px auto}
+.sidebar{
+position:sticky;top:15px;align-self:start;
+background:var(--panel);border:1px solid var(--border);
+border-radius:12px;padding:20px;
+max-height:85vh;overflow-y:auto;
+}
+.sidebar h3{color:var(--blue);font-size:15px;margin-bottom:12px}
+.sidebar a{display:block;color:var(--muted);font-size:13px;padding:7px 0;border-bottom:1px solid #263750}
+.sidebar a:hover{color:var(--blue)}
+.content{min-width:0}
+section{padding:28px 0;border-bottom:1px solid var(--border);scroll-margin-top:20px}
+h2{font-size:27px;line-height:1.3;margin-bottom:15px}
+h3{font-size:19px;color:var(--blue);margin:23px 0 9px}
+h4{font-size:16px;margin:17px 0 7px}
+p{margin:10px 0}
+ul,ol{padding-left:24px;margin:12px 0}
+li{margin:7px 0}
+.muted{color:var(--muted)}
+.card{
+background:var(--panel);border:1px solid var(--border);
+border-radius:11px;padding:20px;margin:18px 0;
+}
+.callout{
+background:#10253b;border-left:4px solid var(--blue);
+padding:17px 20px;margin:18px 0;border-radius:5px;
+}
+.warning{border-left-color:#fbbf24;background:#292414}
+.formula{
+background:#071526;border:1px solid var(--border);
+border-left:4px solid var(--blue);padding:18px;
+margin:15px 0;border-radius:7px;
+font-size:17px;overflow-x:auto;
+}
+.formula strong{color:var(--blue)}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+th,td{border:1px solid var(--border);padding:12px;text-align:left;vertical-align:top}
+th{background:var(--panel2);color:var(--blue)}
+.diagram{
+background:#0b1728;border:1px solid var(--border);
+padding:18px;border-radius:11px;margin:20px 0;overflow-x:auto;
+text-align:center;
+}
+.diagram svg{width:100%;height:auto;max-width:850px}
+.diagram text{fill:#f1f5f9;font-size:13px}
+.diagram .line{stroke:#38bdf8;stroke-width:2;fill:none}
+.diagram .part{fill:#183550;stroke:#38bdf8;stroke-width:2}
+.diagram .shaft{fill:#94a3b8;stroke:#f1f5f9;stroke-width:1}
+.diagram .arrow{stroke:#4ade80;stroke-width:2;fill:none}
+.caption{font-size:12px;color:var(--muted);margin-top:12px}
+.photo-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:18px;margin:20px 0;
+}
+.photo-card{
+background:var(--panel);border:1px solid var(--border);
+border-radius:10px;overflow:hidden;
+}
+.photo-card img{width:100%;height:190px;object-fit:cover;display:block;background:#172a42}
+.photo-card .photo-text{padding:14px}
+.photo-card h3{margin:0 0 6px;font-size:17px}
+.photo-card p{font-size:13px;color:var(--muted)}
+.photo-card small{display:block;padding:0 14px 13px;color:var(--muted);font-size:11px}
+.photo-card small a{font-size:11px}
+.step-list{counter-reset:step;list-style:none;padding:0}
+.step-list li{counter-increment:step;padding:12px 12px 12px 48px;position:relative;background:var(--panel);margin:9px 0;border-radius:8px}
+.step-list li:before{
+content:counter(step);position:absolute;left:13px;top:12px;
+background:var(--blue);color:#071526;font-weight:bold;
+width:24px;height:24px;border-radius:50%;text-align:center;line-height:24px;
+}
+.quiz-question{background:var(--panel);border:1px solid var(--border);padding:18px;border-radius:9px;margin:15px 0}
+.quiz-question p{font-weight:bold;margin-bottom:10px}
+.quiz-question label{display:block;padding:6px 0;color:var(--muted);cursor:pointer}
+.quiz-question input{margin-right:8px}
+button{
+background:var(--blue);color:#071526;border:0;border-radius:7px;
+padding:12px 18px;font-weight:bold;cursor:pointer;margin:8px 6px 8px 0;
+}
+button.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--border)}
+#quiz-result{font-weight:bold;margin-top:15px;padding:15px;border-radius:8px}
+.progress{height:8px;background:#263750;border-radius:20px;overflow:hidden;margin:15px 0}
+.progress div{height:100%;width:0;background:var(--blue);transition:width .3s}
+footer{text-align:center;padding:35px;color:var(--muted);border-top:1px solid var(--border);font-size:13px}
+@media(max-width:850px){
+.layout{grid-template-columns:1fr;width:91%}
+.sidebar{position:relative;top:0;max-height:none}
+.sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 15px}
+}
+@media(max-width:550px){
+.hero{padding:42px 6%}
+.layout{width:92%;margin:15px auto}
+.sidebar nav{grid-template-columns:1fr}
+h2{font-size:23px}
+table{font-size:12px}
+th,td{padding:8px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<div class="logo">MECHWISE</div>
+<small>Engineering Knowledge Platform</small>
+</div>
+<a class="back" href="../module-01.html">← Department 01</a>
+</header>
+
+<div class="hero">
+<div class="tag">DEPARTMENT 01 · SUBJECT 01</div>
+<h1>Introduction to Mechanical Engineering</h1>
+<p>
+A comprehensive introduction to the science, principles, machines and
+industrial systems that form the foundation of mechanical engineering.
+Learn how engineering theory is applied in workshops, underground mines,
+mineral processing plants, smelters and refineries.
+</p>
+<div class="hero-meta">
+<span>FOUNDATION LEVEL</span>
+<span>THEORY + PRACTICE</span>
+<span>INDUSTRIAL APPLICATIONS</span>
+<span>ASSESSMENT INCLUDED</span>
+</div>
+</div>
+
+<div class="layout">
+
+<aside class="sidebar">
+<h3>SUBJECT CONTENTS</h3>
+<nav>
+<a href="#objectives">Learning objectives</a>
+<a href="#history">History and development</a>
+<a href="#definition">Definition and scope</a>
+<a href="#branches">Engineering branches</a>
+<a href="#principles">Engineering principles</a>
+<a href="#systems">Mechanical systems</a>
+<a href="#energy">Energy conversion</a>
+<a href="#machinery">Industrial machinery</a>
+<a href="#mining">Mining applications</a>
+<a href="#processing">Mineral processing</a>
+<a href="#smelting">Smelting applications</a>
+<a href="#refinery">Refinery applications</a>
+<a href="#design">Engineering design</a>
+<a href="#calculations">Worked calculations</a>
+<a href="#workshop">Workshop applications</a>
+<a href="#maintenance">Maintenance principles</a>
+<a href="#case-study">Industrial case study</a>
+<a href="#assessment">Final assessment</a>
+<a href="#revision">Revision summary</a>
+</nav>
+</aside>
+
+<main class="content">
+
+<section id="objectives">
+<h2>1. Learning Objectives</h2>
+<p>After completing this subject, the learner should be able to:</p>
+<ul>
+<li>Explain the meaning, history and scope of mechanical engineering.</li>
+<li>Identify the major branches of mechanical engineering.</li>
+<li>Understand fundamental engineering terms and principles.</li>
+<li>Identify the main parts of a mechanical system.</li>
+<li>Explain energy transfer and mechanical power transmission.</li>
+<li>Recognise common industrial machines and their functions.</li>
+<li>Relate mechanical engineering to mining, processing, smelting and refining.</li>
+<li>Perform introductory mechanical engineering calculations.</li>
+<li>Understand the importance of safe operation and equipment maintenance.</li>
+</ul>
+<div class="callout">
+<strong>Learning approach:</strong> Study the theory, examine the photographs,
+understand the drawings, work through the calculations and complete the
+assessment. Do not memorise definitions without understanding their practical meaning.
+</div>
+</section>
+
+<section id="history">
+<h2>2. History and Development of Mechanical Engineering</h2>
+<p>
+Mechanical engineering developed from humanity's need to make work easier,
+move materials, produce goods and control energy. Early mechanical devices
+included levers, wheels, pulleys, gears and water-lifting machines.
+</p>
+<h3>2.1 Early mechanical technology</h3>
+<p>
+Simple machines allowed people to multiply forces and move heavy loads.
+The development of gears, water wheels, windmills and mechanical clocks
+introduced more complex ways of transferring and controlling movement.
+</p>
+<h3>2.2 Industrial revolution</h3>
+<p>
+The development of steam engines and industrial manufacturing transformed
+production. Machines began replacing many tasks previously performed
+entirely by human or animal power. This increased the need for people who
+could design, build, operate and maintain machinery.
+</p>
+<h3>2.3 Modern mechanical engineering</h3>
+<p>
+Modern mechanical engineering combines mechanical design with materials
+science, electronics, computer systems, automation, robotics, fluid
+mechanics and advanced manufacturing.
+</p>
+<p>Modern examples include:</p>
+<ul>
+<li>Computer-controlled machine tools.</li>
+<li>Automated mineral processing equipment.</li>
+<li>Hydraulic underground mining machinery.</li>
+<li>Robotic manufacturing systems.</li>
+<li>Condition-monitoring systems for rotating machinery.</li>
+<li>High-efficiency pumps, compressors and turbines.</li>
+</ul>
+</section>
+
+<section id="definition">
+<h2>3. Definition and Scope of Mechanical Engineering</h2>
+<p>
+Mechanical engineering is the branch of engineering concerned with the
+design, analysis, manufacture, installation, operation and maintenance
+of mechanical machines and systems.
+</p>
+<p>
+It uses mathematics, physics, materials science and engineering principles
+to solve problems involving forces, motion, energy, heat, fluids and
+mechanical structures.
+</p>
+<h3>3.1 Main areas of responsibility</h3>
+<table>
+<tr><th>Area</th><th>Explanation</th><th>Industrial example</th></tr>
+<tr><td>Design</td><td>Creating machines and components.</td><td>Designing a pump shaft.</td></tr>
+<tr><td>Analysis</td><td>Calculating performance and strength.</td><td>Checking shaft stress.</td></tr>
+<tr><td>Manufacturing</td><td>Producing components.</td><td>Machining a bearing housing.</td></tr>
+<tr><td>Installation</td><td>Assembling and positioning equipment.</td><td>Installing a motor and gearbox.</td></tr>
+<tr><td>Operation</td><td>Running equipment correctly.</td><td>Operating a conveyor system.</td></tr>
+<tr><td>Maintenance</td><td>Preserving or restoring equipment condition.</td><td>Replacing a damaged bearing.</td></tr>
+</table>
+<h3>3.2 Why mechanical engineering matters</h3>
+<p>
+Almost every industrial production process depends on mechanical systems.
+Materials must be moved, crushed, mixed, heated, cooled, pumped, lifted or
+processed. Mechanical engineering provides the knowledge needed to make
+these operations possible and reliable.
+</p>
+</section>
+
+<section id="branches">
+<h2>4. Major Branches of Mechanical Engineering</h2>
+
+<h3>4.1 Machine design and mechanical systems</h3>
+<p>
+This branch deals with the design and analysis of machine elements such
+as shafts, gears, bearings, couplings, fasteners, springs and mechanical
+structures. It considers loads, dimensions, material properties, wear and
+operating conditions.
+</p>
+
+<h3>4.2 Thermodynamics and heat transfer</h3>
+<p>
+Thermodynamics studies energy, heat, temperature and the behaviour of
+systems. Heat transfer studies how thermal energy moves through conduction,
+convection and radiation.
+</p>
+<p>Industrial applications include boilers, furnaces, heat exchangers and cooling systems.</p>
+
+<h3>4.3 Fluid mechanics</h3>
+<p>
+Fluid mechanics studies liquids and gases at rest and in motion. It is
+essential in pump selection, pipeline design, compressed-air systems,
+hydraulic circuits and mine ventilation.
+</p>
+
+<h3>4.4 Manufacturing engineering</h3>
+<p>
+Manufacturing engineering deals with producing components using machining,
+welding, casting, forging, forming and fabrication processes.
+</p>
+
+<h3>4.5 Maintenance and reliability engineering</h3>
+<p>
+This branch focuses on equipment availability, failure prevention,
+inspection, lubrication, vibration analysis, alignment and reliability.
+</p>
+
+<h3>4.6 Materials engineering</h3>
+<p>
+Materials engineering studies how metals, alloys, polymers, ceramics and
+composites behave under different mechanical, thermal and environmental
+conditions.
+</p>
+
+<h3>4.7 Automation and mechatronics</h3>
+<p>
+Mechatronics combines mechanical systems with electronics, sensors,
+control systems and computer technology. Examples include automated
+conveyors, robotic equipment and electronically controlled machinery.
+</p>
+</section>
+
+<section id="principles">
+<h2>5. Fundamental Engineering Principles and Terminology</h2>
+<p>
+Mechanical engineers use standard terms to describe how machines behave
+and how forces and energy act on components.
+</p>
+<table>
+<tr><th>Term</th><th>Definition</th><th>Unit / example</th></tr>
+<tr><td>Force</td><td>A push or pull that can change motion or deform an object.</td><td>Newton (N)</td></tr>
+<tr><td>Mass</td><td>Quantity of matter in an object.</td><td>Kilogram (kg)</td></tr>
+<tr><td>Weight</td><td>Gravitational force acting on a mass.</td><td>Newton (N)</td></tr>
+<tr><td>Torque</td><td>Turning effect of a force about an axis.</td><td>Newton metre (Nm)</td></tr>
+<tr><td>Pressure</td><td>Force acting per unit area.</td><td>Pascal (Pa), bar</td></tr>
+<tr><td>Speed</td><td>Rate of movement; rotational speed is often expressed in revolutions per minute.</td><td>m/s or rpm</td></tr>
+<tr><td>Velocity</td><td>Rate of change of position in a specified direction.</td><td>m/s</td></tr>
+<tr><td>Acceleration</td><td>Rate of change of velocity.</td><td>m/s²</td></tr>
+<tr><td>Work</td><td>Energy transferred when a force moves an object through a distance.</td><td>Joule (J)</td></tr>
+<tr><td>Power</td><td>Rate of doing work or transferring energy.</td><td>Watt (W), kW</td></tr>
+<tr><td>Efficiency</td><td>Ratio of useful output to input.</td><td>Percentage (%)</td></tr>
+<tr><td>Friction</td><td>Resistance to relative motion between contacting surfaces.</td><td>Frictional force</td></tr>
+<tr><td>Stress</td><td>Internal force per unit area within a material.</td><td>Pa or MPa</td></tr>
+<tr><td>Strain</td><td>Change in length divided by original length.</td><td>Dimensionless</td></tr>
+<tr><td>Vibration</td><td>Oscillating movement around a reference position.</td><td>mm/s, Hz</td></tr>
+</table>
+
+<h3>5.1 Force</h3>
+<p>
+Force can start, stop, accelerate, slow down or change the direction of
+an object's motion. It can also change the shape of a component.
+</p>
+<div class="formula">
+<strong>Newton's second law:</strong><br>
+F = m × a<br>
+Force = Mass × Acceleration
+</div>
+<p>Example: A 20 kg object accelerates at 3 m/s².</p>
+<div class="formula">
+F = 20 × 3 = <strong>60 N</strong>
+</div>
+
+<h3>5.2 Torque</h3>
+<p>
+Torque is the turning effect produced by a force acting at a distance
+from a rotational axis.
+</p>
+<div class="formula">
+<strong>Torque:</strong><br>
+T = F × r
+<br>Where F = force in newtons and r = perpendicular distance in metres.
+</div>
+<p>
+If a force of 100 N acts perpendicular to a spanner at a distance of
+0.25 m from the fastener:
+</p>
+<div class="formula">T = 100 × 0.25 = <strong>25 Nm</strong></div>
+
+<h3>5.3 Pressure</h3>
+<div class="formula">Pressure = Force ÷ Area<br>P = F ÷ A</div>
+<p>
+A force of 1,000 N acting on an area of 0.01 m² produces:
+</p>
+<div class="formula">P = 1,000 ÷ 0.01 = <strong>100,000 Pa</strong></div>
+
+<h3>5.4 Friction</h3>
+<p>
+Friction opposes relative movement between contacting surfaces. It can
+be useful, such as in braking systems, or harmful, such as unwanted
+friction in bearings and sliding components.
+</p>
+<p>
+Lubrication helps separate moving surfaces and reduce friction, wear
+and heat generation.
+</p>
+</section>
+
+<section id="systems">
+<h2>6. Understanding a Mechanical System</h2>
+<p>
+A mechanical system consists of connected components that work together
+to perform a useful function. It receives an input, processes or transfers
+energy and produces an output.
+</p>
+
+<div class="diagram">
+<svg viewBox="0 0 760 200" role="img" aria-label="Mechanical system input process output diagram">
+<rect class="part" x="15" y="55" width="190" height="90" rx="9"/>
+<rect class="part" x="285" y="55" width="190" height="90" rx="9"/>
+<rect class="part" x="555" y="55" width="190" height="90" rx="9"/>
+<path class="arrow" d="M205 100 H275 M265 90 L275 100 L265 110"/>
+<path class="arrow" d="M475 100 H545 M535 90 L545 100 L535 110"/>
+<text x="110" y="88" text-anchor="middle">INPUT</text>
+<text x="110" y="113" text-anchor="middle">Energy source</text>
+<text x="380" y="88" text-anchor="middle">PROCESS</text>
+<text x="380" y="113" text-anchor="middle">Machine system</text>
+<text x="650" y="88" text-anchor="middle">OUTPUT</text>
+<text x="650" y="113" text-anchor="middle">Useful work</text>
+</svg>
+<p class="caption">Figure 1: Simplified input, process and output model.</p>
+</div>
+
+<h3>6.1 Example: Motor-driven centrifugal pump</h3>
+<ol>
+<li>The electrical supply provides energy to the electric motor.</li>
+<li>The motor converts electrical energy into rotational mechanical energy.</li>
+<li>The coupling transmits rotation from the motor to the pump shaft.</li>
+<li>The shaft rotates the pump impeller.</li>
+<li>The impeller transfers energy to the liquid.</li>
+<li>The pump produces a pressure rise and flow through the discharge pipeline.</li>
+</ol>
+
+<div class="diagram">
+<svg viewBox="0 0 760 180" role="img" aria-label="Motor coupling pump drive arrangement">
+<rect class="part" x="20" y="55" width="170" height="75" rx="8"/>
+<rect class="part" x="245" y="70" width="75" height="45" rx="6"/>
+<rect class="part" x="385" y="45" width="210" height="95" rx="40"/>
+<path class="shaft" d="M190 88 H245 M320 88 H385" stroke-width="9"/>
+<path class="line" d="M595 88 H710 V35"/>
+<text x="105" y="85" text-anchor="middle">ELECTRIC</text>
+<text x="105" y="105" text-anchor="middle">MOTOR</text>
+<text x="282" y="97" text-anchor="middle">COUPLING</text>
+<text x="490" y="85" text-anchor="middle">PUMP</text>
+<text x="490" y="105" text-anchor="middle">ASSEMBLY</text>
+<text x="690" y="25" text-anchor="middle">DISCHARGE</text>
+<text x="285" y="155" text-anchor="middle">Power transmission</text>
+</svg>
+<p class="caption">Figure 2: Simplified motor, coupling and pump arrangement. Not to scale.</p>
+</div>
+
+<h3>6.2 Main mechanical system components</h3>
+<table>
+<tr><th>Component</th><th>Purpose</th></tr>
+<tr><td>Power source</td><td>Supplies energy to the system.</td></tr>
+<tr><td>Motor or prime mover</td><td>Produces mechanical motion.</td></tr>
+<tr><td>Shaft</td><td>Transmits rotational power.</td></tr>
+<tr><td>Coupling</td><td>Connects two rotating shafts.</td></tr>
+<tr><td>Bearing</td><td>Supports a rotating or moving component.</td></tr>
+<tr><td>Gearbox</td><td>Changes speed and torque.</td></tr>
+<tr><td>Working element</td><td>Performs the intended task, such as pumping or conveying.</td></tr>
+<tr><td>Control system</td><td>Regulates or monitors operation.</td></tr>
+</table>
+</section>
+
+<section id="energy">
+<h2>7. Energy Conversion and Power Transmission</h2>
+<p>
+Energy is the ability to do work. Mechanical systems transfer energy
+between components and convert energy from one form to another.
+</p>
+<h3>7.1 Common forms of energy</h3>
+<ul>
+<li>Electrical energy.</li>
+<li>Chemical energy.</li>
+<li>Thermal energy.</li>
+<li>Kinetic energy.</li>
+<li>Potential energy.</li>
+<li>Mechanical energy.</li>
+</ul>
+<h3>7.2 Energy conversion in an industrial system</h3>
+<div class="diagram">
+<svg viewBox="0 0 760 210" role="img" aria-label="Energy conversion from electrical motor to pumped liquid">
+<rect class="part" x="5" y="55" width="155" height="90" rx="8"/>
+<rect class="part" x="205" y="55" width="155" height="90" rx="8"/>
+<rect class="part" x="405" y="55" width="155" height="90" rx="8"/>
+<rect class="part" x="605" y="55" width="150" height="90" rx="8"/>
+<path class="arrow" d="M160 100 H198 M190 92 L198 100 L190 108"/>
+<path class="arrow" d="M360 100 H398 M390 92 L398 100 L390 108"/>
+<path class="arrow" d="M560 100 H598 M590 92 L598 100 L590 108"/>
+<text x="82" y="88" text-anchor="middle">Electrical</text>
+<text x="82" y="109" text-anchor="middle">energy</text>
+<text x="282" y="88" text-anchor="middle">Motor</text>
+<text x="282" y="109" text-anchor="middle">rotation</text>
+<text x="482" y="88" text-anchor="middle">Pump</text>
+<text x="482" y="109" text-anchor="middle">impeller</text>
+<text x="680" y="88" text-anchor="middle">Fluid</text>
+<text x="680" y="109" text-anchor="middle">energy</text>
+<text x="380" y="185" text-anchor="middle">Energy is transferred through the system; losses occur along the way.</text>
+</svg>
+<p class="caption">Figure 3: Simplified energy conversion in a pump installation.</p>
+</div>
+
+<h3>7.3 Mechanical power</h3>
+<p>
+Power is the rate at which work is done or energy is transferred.
+A machine that performs the same amount of work in less time has a
+higher power output.
+</p>
+<div class="formula">
+<strong>Power:</strong><br>
+P = Work ÷ Time<br>
+P = W ÷ t
+</div>
+<p>
+For rotating machinery, mechanical power can also be calculated using
+torque and angular speed:
+</p>
+<div class="formula">
+<strong>Rotational power:</strong><br>
+P = 2πNT ÷ 60<br>
+Where N = rotational speed in rpm and T = torque in Nm.
+</div>
+<p>
+The result is in watts. Divide by 1,000 to convert watts to kilowatts.
+</p>
+
+<h3>7.4 Efficiency</h3>
+<div class="formula">
+Efficiency = (Useful output power ÷ Input power) × 100%
+</div>
+<p>
+A machine receives 15 kW of input power and produces 12 kW of useful
+output power.
+</p>
+<div class="formula">
+Efficiency = (12 ÷ 15) × 100<br>
+<strong>Efficiency = 80%</strong>
+</div>
+<p>
+The remaining 20% represents losses such as heat, friction, vibration
+and other inefficiencies.
+</p>
+</section>
+
+<section id="machinery">
+<h2>8. Industrial Machinery: Real Equipment Identification</h2>
+<p>
+Mechanical engineering becomes easier to understand when theory is
+connected to actual machines. Study the following equipment and identify
+its purpose and main assemblies.
+</p>
+
+<div class="photo-grid">
+
+<figure class="photo-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pump%20%28Cut-Away%29.JPG"
+alt="Cutaway industrial centrifugal pump" loading="lazy">
+<div class="photo-text">
+<h3>Centrifugal Pump</h3>
+<p>Study the casing, impeller, shaft, bearing arrangement and sealing system.</p>
+</div>
+<small>Photograph: S.J. de Waard. <a href="https://commons.wikimedia.org/wiki/File:Pump_(Cut-Away).JPG" target="_blank" rel="noopener">Source and CC BY 2.5 licence</a>.</small>
+</figure>
+
+<figure class="photo-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandvik%20LH517%20LHD.JPG"
+alt="Sandvik underground LHD mining loader" loading="lazy">
+<div class="photo-text">
+<h3>Underground LHD Loader</h3>
+<p>Identify the bucket, articulated frame, wheels, operator cab and hydraulic systems.</p>
+</div>
+<small>Photograph: Kelapstick. <a href="https://commons.wikimedia.org/wiki/File:Sandvik_LH517_LHD.JPG" target="_blank" rel="noopener">Source and CC BY-SA 3.0 licence</a>.</small>
+</figure>
+
+<figure class="photo-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ball%20mill.jpg"
+alt="Industrial ball mill" loading="lazy">
+<div class="photo-text">
+<h3>Ball Mill</h3>
+<p>Observe the rotating cylindrical shell and understand how grinding media reduce ore size.</p>
+</div>
+<small>Photograph: William361905663. <a href="https://commons.wikimedia.org/wiki/File:Ball_mill.jpg" target="_blank" rel="noopener">Source and licence</a>.</small>
+</figure>
+
+<figure class="photo-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/TSLFurnaceHeatup.jpg"
+alt="Industrial TSL copper smelting furnace" loading="lazy">
+<div class="photo-text">
+<h3>Smelting Furnace</h3>
+<p>Study the industrial furnace structure and its role in high-temperature metal processing.</p>
+</div>
+<small>Photograph: PennyBrowns23651. <a href="https://commons.wikimedia.org/wiki/File:TSLFurnaceHeatup.jpg" target="_blank" rel="noopener">Source and CC BY-SA licence</a>.</small>
+</figure>
+
+<figure class="photo-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/IsaKidd%20copper%20refinery.png"
+alt="Copper refinery tank house" loading="lazy">
+<div class="photo-text">
+<h3>Copper Refinery</h3>
+<p>Observe an industrial tank house used for electrolytic copper refining.</p>
+</div>
+<small>Photograph: Xstrata Technology. <a href="https://commons.wikimedia.org/wiki/File:IsaKidd_copper_refinery.png" target="_blank" rel="noopener">Source and reuse information</a>.</small>
+</figure>
+
+<figure class="photo-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Freeport%20Mcmoran%20Copper%20Smelter.jpg"
+alt="Industrial copper smelter" loading="lazy">
+<div class="photo-text">
+<h3>Copper Smelting Plant</h3>
+<p>Observe the large-scale industrial installation used in copper smelting operations.</p>
+</div>
+<small>Photograph: Philcomanforterie. <a href="https://commons.wikimedia.org/wiki/File:Freeport_Mcmoran_Copper_Smelter.jpg" target="_blank" rel="noopener">Source and licence</a>.</small>
+</figure>
+
+</div>
+<div class="callout">
+<strong>Study task:</strong> Select one machine. Write down its purpose,
+main components, energy source, working principle and three maintenance
+requirements. Do not assume that every machine of the same type has an
+identical internal arrangement.
+</div>
+</section>
+
+<section id="mining">
+<h2>9. Mechanical Engineering in Underground Mining</h2>
+<p>
+Underground mines depend on mechanical equipment to drill rock, transport
+broken material, support mine openings, move supplies and maintain safe
+working conditions.
+</p>
+<h3>9.1 Load-Haul-Dump machines</h3>
+<p>
+An LHD loader loads broken rock, transports it and discharges it at a
+designated point. Its main mechanical systems include:
+</p>
+<ul>
+<li>Diesel engine or electric drive, depending on machine design.</li>
+<li>Transmission and drive axles.</li>
+<li>Articulated steering arrangement.</li>
+<li>Hydraulic pumps and cylinders.</li>
+<li>Bucket and lifting mechanism.</li>
+<li>Braking and cooling systems.</li>
+</ul>
+<h3>9.2 Other underground equipment</h3>
+<table>
+<tr><th>Equipment</th><th>Main function</th><th>Mechanical systems involved</th></tr>
+<tr><td>Rock drill</td><td>Drills holes in rock.</td><td>Hydraulic, pneumatic or mechanical drive.</td></tr>
+<tr><td>Rock bolter</td><td>Installs rock support bolts.</td><td>Drilling and hydraulic systems.</td></tr>
+<tr><td>Underground locomotive</td><td>Moves people and materials.</td><td>Traction, braking and transmission.</td></tr>
+<tr><td>Mine dewatering pump</td><td>Removes accumulated water.</td><td>Motor, pump, bearings and pipeline.</td></tr>
+<tr><td>Ventilation fan</td><td>Moves air through mine workings.</td><td>Motor, impeller, shaft and bearings.</td></tr>
+<tr><td>Mine conveyor</td><td>Transports broken rock and materials.</td><td>Belts, pulleys, rollers and drives.</td></tr>
+</table>
+<h3>9.3 Underground machine operating conditions</h3>
+<p>
+Underground equipment operates in demanding conditions, including
+restricted spaces, dust, moisture, vibration, impact loading and varying
+temperatures. These conditions influence material selection, equipment
+design, inspection frequency and maintenance planning.
+</p>
+</section>
+
+<section id="processing">
+<h2>10. Mechanical Engineering in Mineral Processing</h2>
+<p>
+Mineral processing plants use mechanical equipment to reduce particle
+size, separate valuable minerals, remove water and transport materials.
+</p>
+<h3>10.1 Crushers</h3>
+<p>
+Crushers reduce large pieces of rock into smaller particles. Their
+mechanical components may include shafts, bearings, liners, eccentric
+assemblies, drive systems and lubrication arrangements.
+</p>
+<h3>10.2 Ball mills</h3>
+<p>
+Ball mills rotate a cylindrical shell containing grinding media. The
+movement of the media and ore produces impact and abrasion, reducing
+particle size.
+</p>
+<h3>10.3 Other equipment</h3>
+<ul>
+<li>Flotation cells: separate minerals using differences in surface properties.</li>
+<li>Vibrating screens: classify material by particle size.</li>
+<li>Thickeners: separate solids from liquid through settling.</li>
+<li>Hydrocyclones: classify particles using centrifugal flow patterns.</li>
+<li>Filters: remove liquid from solid material.</li>
+<li>Conveyors: transport material between process stages.</li>
+</ul>
+<div class="callout">
+<strong>Mechanical engineering connection:</strong> These machines depend
+on correct bearing selection, alignment, lubrication, structural integrity,
+drive design and effective maintenance.
+</div>
+</section>
+
+<section id="smelting">
+<h2>11. Mechanical Engineering in Smelting Operations</h2>
+<p>
+Smelting operations use high temperatures to extract or separate metals
+from processed raw materials. Mechanical equipment supports charging,
+furnace operation, gas handling, cooling and material movement.
+</p>
+<h3>11.1 Typical smelting equipment</h3>
+<table>
+<tr><th>Equipment</th><th>Purpose</th><th>Mechanical considerations</th></tr>
+<tr><td>Smelting furnace</td><td>Processes material at high temperatures.</td><td>Structure, refractory support and cooling.</td></tr>
+<tr><td>Furnace tilting mechanism</td><td>Changes furnace angle for process operations.</td><td>Hydraulic cylinders, pivots and structural loads.</td></tr>
+<tr><td>Charging system</td><td>Feeds material into the furnace.</td><td>Conveyors, feeders and lifting systems.</td></tr>
+<tr><td>Blower</td><td>Supplies process air or gas.</td><td>Impeller, shaft, bearings and drive.</td></tr>
+<tr><td>Waste heat boiler</td><td>Recovers heat from hot process gases.</td><td>Pressure parts, thermal expansion and circulation.</td></tr>
+<tr><td>Slag handling system</td><td>Moves slag away from the process.</td><td>Heavy-duty handling and heat-resistant equipment.</td></tr>
+</table>
+<h3>11.2 Mechanical engineering challenges</h3>
+<ul>
+<li>High operating temperatures and thermal expansion.</li>
+<li>Dust and abrasive process material.</li>
+<li>Heavy loads and impact forces.</li>
+<li>Cooling-water system reliability.</li>
+<li>Furnace mechanism inspection and maintenance.</li>
+</ul>
+</section>
+
+<section id="refinery">
+<h2>12. Mechanical Engineering in Refinery Operations</h2>
+<p>
+Metal refineries use mechanical equipment to support chemical and
+electrochemical processes, material handling, filtration and fluid
+circulation.
+</p>
+<h3>12.1 Typical refinery equipment</h3>
+<ul>
+<li>Electrolytic cells and tank house systems.</li>
+<li>Anode and cathode handling machines.</li>
+<li>Cathode stripping machines.</li>
+<li>Overhead cranes and lifting equipment.</li>
+<li>Electrolyte circulation pumps.</li>
+<li>Heat exchangers and filtration systems.</li>
+<li>Agitators and chemical transfer equipment.</li>
+</ul>
+<h3>12.2 Mechanical engineering considerations</h3>
+<p>
+Refinery equipment may be exposed to corrosive liquids, moisture, heavy
+loads and continuous operation. Engineers must consider material
+compatibility, corrosion protection, sealing, alignment, lubrication,
+lifting arrangements and equipment safety.
+</p>
+</section>
+
+<section id="design">
+<h2>13. Engineering Design and Problem-Solving</h2>
+<p>
+Engineering design is a systematic process used to develop a solution
+that meets a defined need. A design must be functional, safe, practical,
+maintainable and economical.
+</p>
+<ol class="step-list">
+<li><strong>Identify the problem.</strong> Define what needs to be achieved.</li>
+<li><strong>Gather information.</strong> Determine operating conditions, constraints and requirements.</li>
+<li><strong>Develop possible solutions.</strong> Compare alternative designs.</li>
+<li><strong>Perform calculations.</strong> Check loads, power, dimensions, materials and performance.</li>
+<li><strong>Prepare drawings.</strong> Communicate the proposed design.</li>
+<li><strong>Manufacture or assemble.</strong> Produce the required equipment.</li>
+<li><strong>Test and inspect.</strong> Confirm that the solution performs as intended.</li>
+<li><strong>Improve the design.</strong> Use test results and operating experience to make improvements.</li>
+</ol>
+<h3>13.1 Example: Selecting a replacement pump</h3>
+<p>
+A processing plant requires a replacement pump. The engineer must consider:
+</p>
+<ul>
+<li>Required flow rate.</li>
+<li>Total head and system resistance.</li>
+<li>Liquid properties and temperature.</li>
+<li>Solids content and abrasion.</li>
+<li>Material compatibility and corrosion.</li>
+<li>Motor power and electrical supply.</li>
+<li>Installation dimensions and pipe connections.</li>
+<li>Maintenance access and spare parts availability.</li>
+</ul>
+<p>
+A pump should not be selected only because it physically fits into the
+existing installation. It must also satisfy the process duty and operating
+requirements.
+</p>
+</section>
+
+<section id="calculations">
+<h2>14. Engineering Calculations: Worked Examples</h2>
+<p>
+Engineering calculations help determine whether equipment and components
+can perform their intended functions. Always use consistent units and
+check the units in your final answer.
+</p>
+
+<h3>Example 1: Force</h3>
+<p>A 50 kg object accelerates at 2 m/s². Calculate the net force.</p>
+<div class="formula">
+F = m × a<br>
+F = 50 × 2<br>
+<strong>F = 100 N</strong>
+</div>
+
+<h3>Example 2: Torque</h3>
+<p>A force of 150 N acts perpendicular to a lever at a distance of 0.4 m from its pivot.</p>
+<div class="formula">
+T = F × r<br>
+T = 150 × 0.4<br>
+<strong>T = 60 Nm</strong>
+</div>
+
+<h3>Example 3: Mechanical work</h3>
+<p>A force of 500 N moves a load through 3 m in the direction of the force.</p>
+<div class="formula">
+W = F × d<br>
+W = 500 × 3<br>
+<strong>W = 1,500 J</strong>
+</div>
+
+<h3>Example 4: Power</h3>
+<p>A machine performs 6,000 J of work in 20 seconds.</p>
+<div class="formula">
+P = W ÷ t<br>
+P = 6,000 ÷ 20<br>
+<strong>P = 300 W</strong>
+</div>
+
+<h3>Example 5: Rotational power</h3>
+<p>A shaft rotates at 1,500 rpm and transmits 20 Nm of torque.</p>
+<div class="formula">
+P = 2πNT ÷ 60<br>
+P = (2 × π × 1,500 × 20) ÷ 60<br>
+P = 3,141.6 W<br>
+<strong>P ≈ 3.14 kW</strong>
+</div>
+
+<h3>Example 6: Efficiency</h3>
+<p>A motor-driven machine receives 12 kW and delivers 9.6 kW of useful output power.</p>
+<div class="formula">
+Efficiency = (Output ÷ Input) × 100<br>
+= (9.6 ÷ 12) × 100<br>
+<strong>Efficiency = 80%</strong>
+</div>
+
+<h3>Example 7: Pressure</h3>
+<p>A force of 2,000 N acts uniformly over an area of 0.02 m².</p>
+<div class="formula">
+P = F ÷ A<br>
+P = 2,000 ÷ 0.02<br>
+<strong>P = 100,000 Pa = 100 kPa</strong>
+</div>
+
+<div class="callout">
+<strong>Calculation discipline:</strong> Write the formula, substitute the
+values, calculate the result and include the correct unit. Do not report
+a numerical answer without its unit.
+</div>
+</section>
+
+<section id="workshop">
+<h2>15. Workshop Applications and Engineering Practice</h2>
+<p>
+Mechanical engineering theory is applied in the workshop through
+measurement, inspection, component preparation, assembly and testing.
+</p>
+<h3>15.1 Common workshop tools</h3>
+<table>
+<tr><th>Tool</th><th>Application</th></tr>
+<tr><td>Open-ended spanner</td><td>Turning suitable nuts and bolts.</td></tr>
+<tr><td>Torque wrench</td><td>Applying a specified tightening torque.</td></tr>
+<tr><td>Vernier caliper</td><td>Measuring internal, external and depth dimensions.</td></tr>
+<tr><td>Micrometer</td><td>Precision measurement of dimensions.</td></tr>
+<tr><td>Dial indicator</td><td>Checking runout, movement and alignment.</td></tr>
+<tr><td>Feeler gauge</td><td>Measuring small clearances.</td></tr>
+<tr><td>Puller</td><td>Removing suitable fitted components.</td></tr>
+<tr><td>Hydraulic press</td><td>Applying controlled force during suitable fitting operations.</td></tr>
+</table>
+<h3>15.2 Workshop inspection principles</h3>
+<ul>
+<li>Identify the component and its purpose.</li>
+<li>Check for visible damage, corrosion and abnormal wear.</li>
+<li>Measure dimensions using suitable calibrated instruments.</li>
+<li>Compare measurements with approved specifications.</li>
+<li>Record inspection results.</li>
+<li>Report defects and obtain approval before repair or replacement.</li>
+</ul>
+</section>
+
+<section id="maintenance">
+<h2>16. Introduction to Maintenance Engineering</h2>
+<p>
+Maintenance is the combination of technical and management activities
+intended to keep equipment in, or restore it to, a condition in which
+it can perform its required function.
+</p>
+<h3>16.1 Main maintenance strategies</h3>
+<table>
+<tr><th>Strategy</th><th>Description</th><th>Example</th></tr>
+<tr><td>Corrective maintenance</td><td>Repairing equipment after a fault is identified.</td><td>Replacing a failed pump bearing.</td></tr>
+<tr><td>Preventive maintenance</td><td>Planned maintenance performed at defined intervals.</td><td>Scheduled lubrication and inspection.</td></tr>
+<tr><td>Predictive maintenance</td><td>Using condition data to estimate when intervention is needed.</td><td>Vibration trend monitoring.</td></tr>
+<tr><td>Condition-based maintenance</td><td>Performing maintenance based on measured equipment condition.</td><td>Changing oil after condition analysis indicates degradation.</td></tr>
+</table>
+<h3>16.2 Common mechanical failure causes</h3>
+<ul>
+<li>Incorrect installation.</li>
+<li>Misalignment.</li>
+<li>Insufficient or incorrect lubrication.</li>
+<li>Overloading.</li>
+<li>Excessive vibration.</li>
+<li>Contamination.</li>
+<li>Corrosion and abrasive wear.</li>
+<li>Incorrect operating conditions.</li>
+</ul>
+<h3>16.3 Why maintenance matters</h3>
+<p>
+Effective maintenance helps improve equipment reliability, reduce
+unplanned downtime, protect workers, preserve assets and maintain
+production performance.
+</p>
+</section>
+
+<section id="case-study">
+<h2>17. Industrial Case Study: A Pumping System</h2>
+<div class="card">
+<h3>Situation</h3>
+<p>
+A mineral processing plant uses two centrifugal pumps. One pump is
+operating while the second is available as standby equipment. The
+operating pump delivers the required flow, but the standby pump fails
+to develop the expected discharge pressure after maintenance.
+</p>
+<h3>Engineering investigation</h3>
+<ol>
+<li>Confirm the equipment identification and maintenance history.</li>
+<li>Verify the correct operating procedure and approved valve positions.</li>
+<li>Confirm the pump is correctly primed and that suction conditions are adequate.</li>
+<li>Check for air ingress, blockages and incorrect internal assembly.</li>
+<li>Verify motor rotation and operating speed using approved procedures.</li>
+<li>Inspect relevant wear components and internal clearances.</li>
+<li>Compare measured performance against the pump curve and system requirements.</li>
+</ol>
+<h3>Engineering lesson</h3>
+<p>
+A pump is part of a complete system. A fault may involve the pump,
+driver, coupling, suction line, discharge line, control arrangement
+or operating conditions. Sound fault-finding uses evidence and
+measurements rather than guessing.
+</p>
+</div>
+</section>
+
+<section id="assessment">
+<h2>18. Subject 01: Final Knowledge Assessment</h2>
+<p class="muted">
+Answer all 15 questions. Each question carries one mark.
+Your result will be calculated automatically.
+</p>
+<div class="progress"><div id="quiz-progress"></div></div>
+<p class="muted" id="answered-count">0 of 15 answered</p>
+
+<form id="quiz">
+
+<div class="quiz-question">
+<p>1. What is the main concern of mechanical engineering?</p>
+<label><input type="radio" name="q1" value="a"> Only electrical wiring</label>
+<label><input type="radio" name="q1" value="b"> Design, analysis, manufacture and maintenance of mechanical systems</label>
+<label><input type="radio" name="q1" value="c"> Only building construction</label>
+</div>
+
+<div class="quiz-question">
+<p>2. Which branch studies heat, temperature and energy?</p>
+<label><input type="radio" name="q2" value="a"> Thermodynamics</label>
+<label><input type="radio" name="q2" value="b"> Surveying</label>
+<label><input type="radio" name="q2" value="c"> Geology</label>
+</div>
+
+<div class="quiz-question">
+<p>3. What is the SI unit of force?</p>
+<label><input type="radio" name="q3" value="a"> Watt</label>
+<label><input type="radio" name="q3" value="b"> Newton</label>
+<label><input type="radio" name="q3" value="c"> Pascal</label>
+</div>
+
+<div class="quiz-question">
+<p>4. What does torque describe?</p>
+<label><input type="radio" name="q4" value="a"> Turning effect of a force</label>
+<label><input type="radio" name="q4" value="b"> Temperature change</label>
+<label><input type="radio" name="q4" value="c"> Electrical resistance</label>
+</div>
+
+<div class="quiz-question">
+<p>5. Which component connects two rotating shafts?</p>
+<label><input type="radio" name="q5" value="a"> Gasket</label>
+<label><input type="radio" name="q5" value="b"> Filter</label>
+<label><input type="radio" name="q5" value="c"> Coupling</label>
+</div>
+
+<div class="quiz-question">
+<p>6. What is the main function of a bearing?</p>
+<label><input type="radio" name="q6" value="a"> Support a moving or rotating component</label>
+<label><input type="radio" name="q6" value="b"> Increase electrical voltage</label>
+<label><input type="radio" name="q6" value="c"> Filter process liquid</label>
+</div>
+
+<div class="quiz-question">
+<p>7. Which machine is commonly used to grind ore?</p>
+<label><input type="radio" name="q7" value="a"> Overhead crane</label>
+<label><input type="radio" name="q7" value="b"> Ball mill</label>
+<label><input type="radio" name="q7" value="c"> Ventilation door</label>
+</div>
+
+<div class="quiz-question">
+<p>8. What is the purpose of an underground LHD loader?</p>
+<label><input type="radio" name="q8" value="a"> Refine copper</label>
+<label><input type="radio" name="q8" value="b"> Generate electricity</label>
+<label><input type="radio" name="q8" value="c"> Load, haul and dump broken material</label>
+</div>
+
+<div class="quiz-question">
+<p>9. Which formula calculates mechanical work when force acts in the direction of movement?</p>
+<label><input type="radio" name="q9" value="a"> Work = Force × Distance</label>
+<label><input type="radio" name="q9" value="b"> Work = Mass ÷ Time</label>
+<label><input type="radio" name="q9" value="c"> Work = Pressure × Speed</label>
+</div>
+
+<div class="quiz-question">
+<p>10. A machine receives 10 kW and delivers 8 kW. What is its efficiency?</p>
+<label><input type="radio" name="q10" value="a"> 20%</label>
+<label><input type="radio" name="q10" value="b"> 80%</label>
+<label><input type="radio" name="q10" value="c"> 125%</label>
+</div>
+
+<div class="quiz-question">
+<p>11. Which maintenance method uses vibration measurements to monitor machine condition?</p>
+<label><input type="radio" name="q11" value="a"> Predictive maintenance</label>
+<label><input type="radio" name="q11" value="b"> Painting</label>
+<label><input type="radio" name="q11" value="c"> Unplanned replacement only</label>
+</div>
+
+<div class="quiz-question">
+<p>12. What is the function of a gearbox?</p>
+<label><input type="radio" name="q12" value="a"> Remove moisture from air</label>
+<label><input type="radio" name="q12" value="b"> Change rotational speed and torque</label>
+<label><input type="radio" name="q12" value="c"> Measure temperature</label>
+</div>
+
+<div class="quiz-question">
+<p>13. Which process uses electrolytic cells in metal refining?</p>
+<label><input type="radio" name="q13" value="a"> Underground drilling</label>
+<label><input type="radio" name="q13" value="b"> Crushing</label>
+<label><input type="radio" name="q13" value="c"> Electrolytic refining</label>
+</div>
+
+<div class="quiz-question">
+<p>14. What should guide a replacement pump selection?</p>
+<label><input type="radio" name="q14" value="a"> Only its external appearance</label>
+<label><input type="radio" name="q14" value="b"> Required flow, head, liquid properties and operating conditions</label>
+<label><input type="radio" name="q14" value="c"> Only the colour of its casing</label>
+</div>
+
+<div class="quiz-question">
+<p>15. Why is correct lubrication important?</p>
+<label><input type="radio" name="q15" value="a"> It increases unwanted friction</label>
+<label><input type="radio" name="q15" value="b"> It eliminates the need for inspection</label>
+<label><input type="radio" name="q15" value="c"> It reduces friction and wear and helps control heat</label>
+</div>
+
+<button type="button" onclick="markQuiz()">Submit Assessment</button>
+<button type="button" class="secondary" onclick="resetQuiz()">Reset Answers</button>
+<div id="quiz-result" aria-live="polite"></div>
+</form>
+</section>
+
+<section id="revision">
+<h2>19. Subject 01: Revision Summary</h2>
+<ul>
+<li>Mechanical engineering applies science and mathematics to machines and mechanical systems.</li>
+<li>Its main activities include design, analysis, manufacturing, installation, operation and maintenance.</li>
+<li>Mechanical systems receive, transfer or convert energy to produce useful output.</li>
+<li>Force, torque, pressure, work, power and efficiency are fundamental engineering concepts.</li>
+<li>Mining, mineral processing, smelting and refinery operations depend on mechanical equipment.</li>
+<li>Engineering calculations and measurements support sound technical decisions.</li>
+<li>Maintenance and safety are essential to reliable industrial operation.</li>
+</ul>
+<div class="callout">
+<strong>Before moving on:</strong> Make sure you can explain the operation
+of a motor-driven pump, identify its major components, calculate basic
+torque and power, and describe the role of mechanical engineering in
+an industrial plant.
+</div>
+</section>
+
+<section>
+<h2>20. Continue Your Learning</h2>
+<div class="card">
+<h3>Next Subject: Engineering Materials and Properties</h3>
+<p>
+Study metals, alloys, polymers, hardness, toughness, strength,
+corrosion, heat treatment and material selection.
+</p>
+<a href="subject-02.html">Continue to Subject 02 →</a>
+</div>
+<a href="../module-01.html">← Return to Department 01 Learning Centre</a>
+</section>
+
+</main>
+</div>
+
+<footer>
+<p><strong>MECHWISE</strong> · Department 01 · Subject 01</p>
+<p>Engineering Knowledge Without Limits</p>
+<p>Learn · Understand · Maintain · Master</p>
+</footer>
+
+<script>
+const answers={
+q1:"b",q2:"a",q3:"b",q4:"a",q5:"c",
+q6:"a",q7:"b",q8:"c",q9:"a",q10:"b",
+q11:"a",q12:"b",q13:"c",q14:"b",q15:"c"
+};
+
+const quiz=document.getElementById("quiz");
+const result=document.getElementById("quiz-result");
+const progress=document.getElementById("quiz-progress");
+const answeredCount=document.getElementById("answered-count");
+
+quiz.addEventListener("change",function(){
+const answered=Object.keys(answers).filter(q=>
+quiz.querySelector('input[name="'+q+'"]:checked')
+).length;
+answeredCount.textContent=answered+" of 15 answered";
+progress.style.width=(answered/15*100)+"%";
+});
+
+function markQuiz(){
+let score=0;
+let unanswered=0;
+Object.keys(answers).forEach(q=>{
+const selected=quiz.querySelector('input[name="'+q+'"]:checked');
+if(!selected){unanswered++;return;}
+if(selected.value===answers[q])score++;
+});
+if(unanswered>0){
+result.style.background="#3b2d14";
+result.textContent="Please answer all questions before submitting. Unanswered: "+unanswered;
+return;
+}
+const percentage=Math.round(score/15*100);
+result.style.background="#10253b";
+result.innerHTML="Your result: "+score+" / 15 ("+percentage+"%).<br>"+
+(percentage>=80?"Excellent understanding. You are ready to continue.": 
+percentage>=60?"Good progress. Review the topics you found difficult.":"More revision is needed. Study the lesson again and retry.");
+result.scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+function resetQuiz(){
+quiz.reset();
+result.textContent="";
+result.style.background="transparent";
+answeredCount.textContent="0 of 15 answered";
+progress.style.width="0%";
+}
+</script>
+
+</body>
+</html>
