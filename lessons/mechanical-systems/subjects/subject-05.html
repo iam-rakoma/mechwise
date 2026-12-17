@@ -1,1 +1,660 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MECHWISE | Subject 05 - Engineering Mathematics</title>
+<style>
+:root{--bg:#07111f;--panel:#101e30;--blue:#168cff;--cyan:#39c5ff;--text:#eaf3ff;--muted:#a8bad0;--line:#263d56;--green:#43d49b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif;line-height:1.7}
+header{padding:30px 6%;background:linear-gradient(120deg,#0c2340,#07111f);border-bottom:1px solid var(--line)}
+.brand{color:var(--cyan);font-weight:bold;letter-spacing:3px;font-size:14px}
+header h1{font-size:clamp(27px,5vw,42px);margin:12px 0}
+header p{color:var(--muted);max-width:850px}
+nav{background:#0c1929;padding:12px 6%;border-bottom:1px solid var(--line)}
+nav a{color:var(--cyan);text-decoration:none;margin-right:15px;font-size:14px}
+main{max-width:1050px;margin:auto;padding:24px 5% 70px}
+section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;margin:20px 0}
+h2{color:var(--cyan);font-size:23px;border-bottom:1px solid var(--line);padding-bottom:9px}
+h3{color:#8fcaff;margin-top:23px}
+p,li{color:#d2dfed}
+.formula{background:#061321;border-left:4px solid var(--blue);padding:14px;margin:14px 0;border-radius:5px;font-family:monospace;font-size:16px;overflow-wrap:anywhere}
+.example{background:#102b32;border-left:4px solid var(--green);padding:14px;margin:14px 0;border-radius:5px}
+.warning{background:#352717;border-left:4px solid #e5a344;padding:13px;margin:14px 0}
+.diagram{background:#071521;border:1px solid var(--line);border-radius:9px;padding:12px;margin:15px 0;text-align:center}
+svg{max-width:100%;height:auto}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px;text-align:left}
+th{background:#17314d;color:var(--cyan)}
+button{background:var(--blue);color:white;border:0;border-radius:7px;padding:11px 17px;font-weight:bold;cursor:pointer}
+.question{padding:15px 0;border-bottom:1px solid var(--line)}
+.question label{display:block;padding:4px;color:#d2dfed}
+.result{font-weight:bold;color:var(--green);margin-top:15px}
+footer{text-align:center;color:var(--muted);padding:30px;border-top:1px solid var(--line)}
+a{color:var(--cyan)}
+</style>
+</head>
+<body>
+
+<header>
+<div class="brand">MECHWISE ENGINEERING ACADEMY</div>
+<h1>Subject 05: Engineering Mathematics</h1>
+<p>Developing the mathematical skills required for mechanical engineering, machining, fitting, maintenance, mining machinery, mineral processing, smelting and refinery operations.</p>
+<p><strong>Department:</strong> Mechanical Engineering Fundamentals</p>
+<p><strong>Level:</strong> Foundation to intermediate engineering</p>
+</header>
+
+<nav>
+<a href="../../../index.html">Home</a>
+<a href="subject-01.html">Subject 01</a>
+<a href="subject-02.html">Subject 02</a>
+<a href="subject-03.html">Subject 03</a>
+<a href="subject-04.html">Subject 04</a>
+</nav>
+
+<main>
+
+<section>
+<h2>1. Learning objectives</h2>
+<p>After completing this subject, learners should be able to:</p>
+<ul>
+<li>Perform basic arithmetic and algebraic calculations.</li>
+<li>Rearrange engineering formulas to find unknown quantities.</li>
+<li>Work with fractions, decimals, ratios and percentages.</li>
+<li>Convert between engineering measurement units.</li>
+<li>Calculate areas, volumes and surface areas.</li>
+<li>Apply geometry and trigonometry to engineering problems.</li>
+<li>Calculate speed, flow rate, pressure and mechanical dimensions.</li>
+<li>Interpret graphs, tables and measurement data.</li>
+<li>Apply mathematical methods to workshop and industrial problems.</li>
+</ul>
+</section>
+
+<section>
+<h2>2. Importance of mathematics in mechanical engineering</h2>
+<p>Mathematics is used whenever engineers measure, calculate, design, inspect, install or maintain machinery.</p>
+<p>A mechanical fitter may use mathematics when:</p>
+<ul>
+<li>Calculating shaft diameters and bearing clearances.</li>
+<li>Measuring coupling alignment and pulley dimensions.</li>
+<li>Calculating belt and gear ratios.</li>
+<li>Determining pump flow rates and hydraulic pressure.</li>
+<li>Calculating the volume of tanks and pipes.</li>
+<li>Checking mechanical tolerances.</li>
+<li>Estimating material requirements for fabrication.</li>
+<li>Calculating motor power and machine speed.</li>
+</ul>
+<div class="example"><strong>Practical example:</strong> A fitter measures a shaft diameter of 50 mm but the engineering drawing specifies 50.00 ± 0.02 mm. Mathematics is needed to determine whether the measurement falls within the permitted tolerance.</div>
+</section>
+
+<section>
+<h2>3. Basic arithmetic</h2>
+<h3>3.1 The four basic operations</h3>
+<table>
+<tr><th>Operation</th><th>Example</th><th>Answer</th></tr>
+<tr><td>Addition</td><td>25 + 15</td><td>40</td></tr>
+<tr><td>Subtraction</td><td>80 - 35</td><td>45</td></tr>
+<tr><td>Multiplication</td><td>12 × 8</td><td>96</td></tr>
+<tr><td>Division</td><td>120 ÷ 10</td><td>12</td></tr>
+</table>
+<h3>3.2 Order of operations: BODMAS</h3>
+<ul>
+<li>Brackets</li>
+<li>Orders (powers and roots)</li>
+<li>Division</li>
+<li>Multiplication</li>
+<li>Addition</li>
+<li>Subtraction</li>
+</ul>
+<div class="example">Calculate 5 + 3 × 4.<br>First multiply: 3 × 4 = 12.<br>Then add: 5 + 12 = <strong>17</strong>.</div>
+<h3>3.3 Fractions</h3>
+<p>A fraction represents part of a whole. It consists of a numerator and denominator.</p>
+<div class="formula">1/2 = 0.5 = 50%</div>
+<p>To convert a fraction into a decimal, divide the numerator by the denominator.</p>
+<div class="example">3/4 = 3 ÷ 4 = 0.75.</div>
+<h3>3.4 Adding fractions</h3>
+<p>Fractions with the same denominator can be added by adding their numerators.</p>
+<div class="formula">2/5 + 1/5 = 3/5</div>
+<p>For different denominators, first find a common denominator.</p>
+<div class="example">1/2 + 1/4 = 2/4 + 1/4 = 3/4.</div>
+<h3>3.5 Decimal calculations</h3>
+<p>Decimals are commonly used in precision measurements.</p>
+<div class="example">A shaft measures 25.35 mm and another measures 25.20 mm.<br>Difference = 25.35 - 25.20 = <strong>0.15 mm</strong>.</div>
+</section>
+
+<section>
+<h2>4. Ratios, proportions and percentages</h2>
+<h3>4.1 Ratios</h3>
+<p>A ratio compares two quantities.</p>
+<div class="formula">Ratio = First quantity : Second quantity</div>
+<div class="example">Two pulleys have diameters of 200 mm and 100 mm.<br>Ratio = 200:100 = <strong>2:1</strong>.</div>
+<h3>4.2 Simplifying ratios</h3>
+<p>Divide each part of a ratio by the same common factor.</p>
+<div class="example">24:12 = 2:1, because both values are divided by 12.</div>
+<h3>4.3 Direct proportion</h3>
+<p>In direct proportion, when one quantity increases, the other increases at the same rate.</p>
+<div class="example">If a machine produces 20 components per hour, it produces 60 components in three hours at the same production rate.</div>
+<h3>4.4 Inverse proportion</h3>
+<p>In inverse proportion, increasing one quantity causes the other to decrease, assuming the relationship remains constant.</p>
+<div class="example">If four identical workers complete a task in 8 hours, eight workers would theoretically complete it in 4 hours, assuming equal productivity and suitable working conditions.</div>
+<h3>4.5 Percentages</h3>
+<div class="formula">Percentage = (Part ÷ Whole) × 100</div>
+<div class="example">A plant has 20 pumps, and 15 are operational.<br>Percentage operational = (15 ÷ 20) × 100 = <strong>75%</strong>.</div>
+<h3>4.6 Percentage change</h3>
+<div class="formula">Percentage change = (Change ÷ Original value) × 100</div>
+<div class="example">A shaft measurement increases from 50 mm to 52 mm.<br>Change = 2 mm.<br>Percentage increase = (2 ÷ 50) × 100 = <strong>4%</strong>.</div>
+</section>
+
+<section>
+<h2>5. Algebra and engineering formulas</h2>
+<p>Algebra uses letters to represent unknown quantities. Engineering formulas use these variables to describe relationships between measurable values.</p>
+<h3>5.1 Understanding variables</h3>
+<p>Consider the speed formula:</p>
+<div class="formula">v = s ÷ t</div>
+<ul>
+<li>v = velocity or speed.</li>
+<li>s = distance or displacement.</li>
+<li>t = time.</li>
+</ul>
+<h3>5.2 Rearranging formulas</h3>
+<p>To find distance:</p>
+<div class="formula">s = v × t</div>
+<p>To find time:</p>
+<div class="formula">t = s ÷ v</div>
+<div class="example">A conveyor moves at 2 m/s for 30 seconds.<br>Distance = 2 × 30 = <strong>60 m</strong>.</div>
+<h3>5.3 Rearranging a pressure formula</h3>
+<div class="formula">P = F ÷ A</div>
+<p>To find force:</p>
+<div class="formula">F = P × A</div>
+<p>To find area:</p>
+<div class="formula">A = F ÷ P</div>
+<h3>5.4 Rearranging a power formula</h3>
+<div class="formula">P = W ÷ t</div>
+<div class="formula">W = P × t</div>
+<div class="formula">t = W ÷ P</div>
+<h3>5.5 Solving equations</h3>
+<div class="example">Solve: 3x + 5 = 20.<br>Subtract 5 from both sides:<br>3x = 15.<br>Divide by 3:<br><strong>x = 5</strong>.</div>
+<div class="warning">Always perform the same mathematical operation on both sides of an equation to maintain equality.</div>
+</section>
+
+<section>
+<h2>6. Engineering units and conversions</h2>
+<p>Engineering calculations require correct units. The International System of Units (SI) provides standard units for measurements.</p>
+<table>
+<tr><th>Quantity</th><th>SI unit</th><th>Symbol</th></tr>
+<tr><td>Length</td><td>Metre</td><td>m</td></tr>
+<tr><td>Mass</td><td>Kilogram</td><td>kg</td></tr>
+<tr><td>Time</td><td>Second</td><td>s</td></tr>
+<tr><td>Force</td><td>Newton</td><td>N</td></tr>
+<tr><td>Pressure</td><td>Pascal</td><td>Pa</td></tr>
+<tr><td>Power</td><td>Watt</td><td>W</td></tr>
+<tr><td>Energy</td><td>Joule</td><td>J</td></tr>
+<tr><td>Torque</td><td>Newton metre</td><td>Nm</td></tr>
+</table>
+<h3>6.1 Length conversions</h3>
+<table>
+<tr><th>Conversion</th><th>Equivalent</th></tr>
+<tr><td>1 km</td><td>1 000 m</td></tr>
+<tr><td>1 m</td><td>1 000 mm</td></tr>
+<tr><td>1 cm</td><td>10 mm</td></tr>
+<tr><td>1 inch</td><td>25.4 mm</td></tr>
+<tr><td>1 foot</td><td>304.8 mm</td></tr>
+</table>
+<h3>6.2 Mass conversions</h3>
+<ul>
+<li>1 tonne = 1 000 kg.</li>
+<li>1 kg = 1 000 g.</li>
+<li>1 g = 1 000 mg.</li>
+</ul>
+<h3>6.3 Pressure conversions</h3>
+<ul>
+<li>1 bar = 100 000 Pa.</li>
+<li>1 MPa = 1 000 000 Pa.</li>
+<li>1 kPa = 1 000 Pa.</li>
+<li>1 bar = 0.1 MPa.</li>
+</ul>
+<h3>6.4 Volume conversions</h3>
+<ul>
+<li>1 m³ = 1 000 litres.</li>
+<li>1 litre = 0.001 m³.</li>
+<li>1 cm³ = 1 ml.</li>
+</ul>
+<h3>6.5 Time conversions</h3>
+<ul>
+<li>1 hour = 60 minutes.</li>
+<li>1 minute = 60 seconds.</li>
+<li>1 hour = 3 600 seconds.</li>
+</ul>
+<div class="example">Convert a 1 500 mm shaft into metres.<br>1 500 ÷ 1 000 = <strong>1.5 m</strong>.</div>
+</section>
+
+<section>
+<h2>7. Powers, squares and square roots</h2>
+<p>A power indicates repeated multiplication of a number by itself.</p>
+<div class="formula">5² = 5 × 5 = 25</div>
+<div class="formula">3³ = 3 × 3 × 3 = 27</div>
+<p>A square root is the number that produces the original value when multiplied by itself.</p>
+<div class="formula">√25 = 5</div>
+<h3>7.1 Pythagoras' theorem</h3>
+<p>For a right-angled triangle:</p>
+<div class="formula">a² + b² = c²</div>
+<p>The hypotenuse (c) is the longest side and lies opposite the 90-degree angle.</p>
+<div class="diagram">
+<svg viewBox="0 0 450 230" role="img" aria-label="Right angled triangle showing Pythagoras theorem">
+<path d="M65 190 L365 190 L365 40 Z" fill="none" stroke="#39c5ff" stroke-width="4"/>
+<path d="M345 190 V170 H365" fill="none" stroke="#43d49b" stroke-width="2"/>
+<text x="210" y="216" fill="#eaf3ff">a</text>
+<text x="385" y="120" fill="#eaf3ff">b</text>
+<text x="195" y="95" fill="#43d49b">c</text>
+<text x="75" y="180" fill="#eaf3ff">θ</text>
+<text x="375" y="180" fill="#43d49b">90°</text>
+</svg>
+</div>
+<div class="example">A frame has two perpendicular sides measuring 3 m and 4 m.<br>c² = 3² + 4²<br>c² = 9 + 16 = 25<br>c = √25<br><strong>c = 5 m</strong>.</div>
+</section>
+
+<section>
+<h2>8. Geometry: shapes, angles and dimensions</h2>
+<p>Geometry deals with shapes, distances, angles and dimensions. It is used in machining, fabrication, installation and engineering drawing.</p>
+<h3>8.1 Types of angles</h3>
+<ul>
+<li>Acute angle: less than 90°.</li>
+<li>Right angle: exactly 90°.</li>
+<li>Obtuse angle: greater than 90° but less than 180°.</li>
+<li>Straight angle: exactly 180°.</li>
+<li>Full revolution: 360°.</li>
+</ul>
+<h3>8.2 Perimeter</h3>
+<p>Perimeter is the total distance around a shape.</p>
+<div class="formula">Rectangle: P = 2(L + W)</div>
+<div class="example">A plate is 400 mm long and 200 mm wide.<br>P = 2(400 + 200) = <strong>1 200 mm</strong>.</div>
+<h3>8.3 Circumference</h3>
+<p>Circumference is the distance around a circle.</p>
+<div class="formula">C = πD = 2πr</div>
+<div class="example">A pulley has a diameter of 200 mm.<br>C = 3.142 × 200 = <strong>628.4 mm</strong>.</div>
+</section>
+
+<section>
+<h2>9. Area calculations</h2>
+<p>Area is the amount of surface covered by a two-dimensional shape.</p>
+<table>
+<tr><th>Shape</th><th>Formula</th></tr>
+<tr><td>Rectangle</td><td>A = L × W</td></tr>
+<tr><td>Square</td><td>A = side²</td></tr>
+<tr><td>Triangle</td><td>A = ½ × base × height</td></tr>
+<tr><td>Circle</td><td>A = πr²</td></tr>
+<tr><td>Ring/annulus</td><td>A = π(R² - r²)</td></tr>
+</table>
+<div class="diagram">
+<svg viewBox="0 0 500 200" role="img" aria-label="Rectangle, triangle and circle">
+<rect x="20" y="45" width="110" height="90" fill="none" stroke="#39c5ff" stroke-width="3"/>
+<text x="75" y="165" fill="#eaf3ff" text-anchor="middle">Rectangle</text>
+<path d="M185 135 L290 135 L245 40 Z" fill="none" stroke="#43d49b" stroke-width="3"/>
+<text x="238" y="165" fill="#eaf3ff" text-anchor="middle">Triangle</text>
+<circle cx="400" cy="90" r="52" fill="none" stroke="#39c5ff" stroke-width="3"/>
+<line x1="400" y1="90" x2="452" y2="90" stroke="#43d49b" stroke-width="2"/>
+<text x="425" y="80" fill="#43d49b">r</text>
+<text x="400" y="165" fill="#eaf3ff" text-anchor="middle">Circle</text>
+</svg>
+</div>
+<div class="example"><strong>Example: Circular pipe cross-section</strong><br>Internal diameter = 100 mm.<br>Radius = 100 ÷ 2 = 50 mm.<br>Area = 3.142 × 50².<br><strong>Area = 7 855 mm².</strong></div>
+<h3>9.1 Applications in mechanical engineering</h3>
+<ul>
+<li>Calculating piston and cylinder area.</li>
+<li>Calculating gasket contact surfaces.</li>
+<li>Estimating plate material requirements.</li>
+<li>Calculating pipe flow cross-sectional areas.</li>
+<li>Determining hydraulic cylinder force.</li>
+</ul>
+</section>
+
+<section>
+<h2>10. Volume and surface area</h2>
+<p>Volume is the amount of three-dimensional space occupied by an object.</p>
+<table>
+<tr><th>Shape</th><th>Volume formula</th></tr>
+<tr><td>Rectangular block</td><td>V = L × W × H</td></tr>
+<tr><td>Cube</td><td>V = side³</td></tr>
+<tr><td>Cylinder</td><td>V = πr²h</td></tr>
+<tr><td>Sphere</td><td>V = 4πr³/3</td></tr>
+</table>
+<div class="diagram">
+<svg viewBox="0 0 500 210" role="img" aria-label="Cylinder dimensions showing radius and height">
+<ellipse cx="220" cy="40" rx="85" ry="23" fill="none" stroke="#39c5ff" stroke-width="3"/>
+<path d="M135 40 V150 M305 40 V150" stroke="#39c5ff" stroke-width="3"/>
+<path d="M135 150 C135 180 305 180 305 150" fill="none" stroke="#39c5ff" stroke-width="3"/>
+<path d="M305 150 C305 120 135 120 135 150" fill="none" stroke="#39c5ff" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="220" y1="40" x2="305" y2="40" stroke="#43d49b" stroke-width="2"/>
+<text x="262" y="29" fill="#43d49b">r</text>
+<text x="320" y="100" fill="#eaf3ff">h</text>
+<text x="220" y="205" text-anchor="middle" fill="#eaf3ff">Cylinder</text>
+</svg>
+</div>
+<div class="example"><strong>Example: Cylinder volume</strong><br>Internal diameter = 100 mm.<br>Length = 500 mm.<br>Radius = 50 mm.<br>V = 3.142 × 50² × 500.<br><strong>V = 3 927 500 mm³</strong>, approximately 3.93 litres.</div>
+<h3>10.1 Surface area of a cylinder</h3>
+<div class="formula">Curved surface area = 2πrh</div>
+<div class="formula">Total surface area = 2πr(r + h)</div>
+<p>These calculations are useful for estimating tank capacities, pipe volumes, coating areas and hydraulic cylinder displacement.</p>
+</section>
+
+<section>
+<h2>11. Trigonometry</h2>
+<p>Trigonometry studies the relationship between angles and sides of triangles. It is important in fabrication, machine installation, lifting geometry and engineering drawing.</p>
+<div class="diagram">
+<svg viewBox="0 0 500 260" role="img" aria-label="Right angled triangle showing opposite adjacent and hypotenuse">
+<path d="M80 220 L390 220 L390 45 Z" fill="none" stroke="#39c5ff" stroke-width="4"/>
+<path d="M370 220 V200 H390" fill="none" stroke="#43d49b" stroke-width="2"/>
+<text x="230" y="245" fill="#43d49b" text-anchor="middle">Adjacent</text>
+<text x="405" y="130" fill="#43d49b">Opposite</text>
+<text x="185" y="120" fill="#eaf3ff" transform="rotate(-29 185 120)">Hypotenuse</text>
+<text x="95" y="208" fill="#eaf3ff">θ</text>
+<text x="405" y="220" fill="#eaf3ff">90°</text>
+</svg>
+</div>
+<h3>11.1 The three trigonometric ratios</h3>
+<div class="formula">sin θ = Opposite ÷ Hypotenuse</div>
+<div class="formula">cos θ = Adjacent ÷ Hypotenuse</div>
+<div class="formula">tan θ = Opposite ÷ Adjacent</div>
+<p>Remember SOH-CAH-TOA:</p>
+<ul>
+<li>SOH: Sine = Opposite / Hypotenuse.</li>
+<li>CAH: Cosine = Adjacent / Hypotenuse.</li>
+<li>TOA: Tangent = Opposite / Adjacent.</li>
+</ul>
+<h3>11.2 Finding an unknown side</h3>
+<div class="example">A right triangle has an angle of 30° and a hypotenuse of 10 m.<br>Opposite = 10 × sin 30°.<br>Opposite = 10 × 0.5.<br><strong>Opposite = 5 m.</strong></div>
+<h3>11.3 Finding an angle</h3>
+<p>Use inverse trigonometric functions on a calculator:</p>
+<div class="formula">θ = sin⁻¹(Opposite ÷ Hypotenuse)</div>
+<div class="warning">Check whether your calculator is set to degrees or radians. Engineering drawings commonly specify angles in degrees.</div>
+</section>
+
+<section>
+<h2>12. Engineering calculations involving circles and rotation</h2>
+<p>Rotating machinery uses circular measurements in shafts, pulleys, impellers, gears and bearings.</p>
+<h3>12.1 Rotational speed</h3>
+<p>Rotational speed is commonly measured in revolutions per minute (RPM).</p>
+<div class="formula">Revolutions per second = RPM ÷ 60</div>
+<div class="example">A shaft operates at 1 500 RPM.<br>1 500 ÷ 60 = <strong>25 revolutions per second.</strong></div>
+<h3>12.2 Peripheral speed</h3>
+<div class="formula">v = πDN ÷ 60</div>
+<p>Where:</p>
+<ul><li>v = Peripheral speed in m/s.</li><li>D = Diameter in metres.</li><li>N = Speed in RPM.</li></ul>
+<div class="example">Pulley diameter = 0.2 m.<br>Speed = 1 000 RPM.<br>v = 3.142 × 0.2 × 1 000 ÷ 60.<br><strong>v = 10.47 m/s.</strong></div>
+<h3>12.3 Gear ratio</h3>
+<div class="formula">Gear ratio = Driven gear teeth ÷ Driving gear teeth</div>
+<div class="example">Driving gear = 20 teeth.<br>Driven gear = 60 teeth.<br>Ratio = 60 ÷ 20 = <strong>3:1.</strong><br>The driven gear rotates at one-third of the driving gear speed for a simple gear pair.</div>
+</section>
+
+<section>
+<h2>13. Hydraulic and pneumatic calculations</h2>
+<p>Hydraulic systems use pressurised liquid, while pneumatic systems use compressed gas, usually air.</p>
+<h3>13.1 Pressure</h3>
+<div class="formula">P = F ÷ A</div>
+<p>Pressure is force divided by the area over which the force acts.</p>
+<h3>13.2 Hydraulic cylinder area</h3>
+<div class="formula">A = πD² ÷ 4</div>
+<p>Where D is the cylinder bore diameter.</p>
+<h3>13.3 Hydraulic cylinder force</h3>
+<div class="formula">F = P × A</div>
+<div class="example">A hydraulic cylinder has a bore diameter of 100 mm and operates at 5 MPa.<br><br>D = 0.1 m.<br>A = 3.142 × 0.1² ÷ 4 = 0.007855 m².<br>F = 5 000 000 × 0.007855.<br><strong>F ≈ 39 275 N = 39.3 kN.</strong></div>
+<p>This is ideal theoretical extension force. Actual force may be lower due to friction and other losses. Retraction force is lower because the piston rod reduces the effective area.</p>
+<h3>13.4 Flow rate</h3>
+<div class="formula">Q = Volume ÷ Time</div>
+<div class="example">A tank receives 2 m³ of liquid in 40 seconds.<br>Q = 2 ÷ 40 = <strong>0.05 m³/s.</strong></div>
+<h3>13.5 Pneumatic cylinder force</h3>
+<p>The theoretical force of a pneumatic cylinder is also calculated using pressure multiplied by effective piston area.</p>
+<div class="formula">F = P × A</div>
+<p>Actual force is reduced by friction, pressure losses and operating conditions.</p>
+</section>
+
+<section>
+<h2>14. Measurement, tolerances and clearances</h2>
+<p>Precision measurements are essential in fitting, machining, bearing installation and rotating equipment maintenance.</p>
+<h3>14.1 Tolerance</h3>
+<p>Tolerance is the permitted variation from a specified dimension.</p>
+<div class="example">A shaft specification is 50.00 ± 0.02 mm.<br>Minimum size = 49.98 mm.<br>Maximum size = 50.02 mm.<br><strong>Acceptable range: 49.98–50.02 mm.</strong></div>
+<h3>14.2 Clearance</h3>
+<p>Clearance is the space between two components.</p>
+<div class="formula">Diametral clearance = Housing bore - Shaft diameter</div>
+<div class="example">Housing bore = 100.10 mm.<br>Shaft diameter = 100.00 mm.<br>Diametral clearance = <strong>0.10 mm.</strong></div>
+<p>Radial clearance in a concentric assembly is half the diametral clearance.</p>
+<div class="formula">Radial clearance = Diametral clearance ÷ 2</div>
+<h3>14.3 Measuring instruments</h3>
+<table>
+<tr><th>Instrument</th><th>Typical application</th></tr>
+<tr><td>Steel rule</td><td>General dimensions</td></tr>
+<tr><td>Vernier caliper</td><td>Internal, external and depth measurements</td></tr>
+<tr><td>Outside micrometer</td><td>Precision shaft and thickness measurements</td></tr>
+<tr><td>Inside micrometer</td><td>Internal diameters</td></tr>
+<tr><td>Dial indicator</td><td>Runout and movement measurements</td></tr>
+<tr><td>Feeler gauge</td><td>Small gaps and clearances</td></tr>
+<tr><td>Depth gauge</td><td>Depth measurements</td></tr>
+</table>
+<div class="warning">Always compare measurements with the correct manufacturer's specifications and engineering drawings. A calculated clearance is not automatically acceptable.</div>
+</section>
+
+<section>
+<h2>15. Engineering statistics and averages</h2>
+<p>Basic statistics help engineers understand machine readings, production data and maintenance trends.</p>
+<h3>15.1 Mean (average)</h3>
+<div class="formula">Mean = Sum of values ÷ Number of values</div>
+<div class="example">Bearing temperature readings: 60°C, 62°C, 64°C, 66°C.<br>Mean = (60 + 62 + 64 + 66) ÷ 4.<br><strong>Mean = 63°C.</strong></div>
+<h3>15.2 Range</h3>
+<div class="formula">Range = Highest value - Lowest value</div>
+<div class="example">For readings of 60°C, 62°C, 64°C and 66°C:<br>Range = 66 - 60 = <strong>6°C.</strong></div>
+<h3>15.3 Interpreting machine readings</h3>
+<p>Compare current measurements with previous records and approved operating limits. An increasing temperature, vibration or power consumption trend may indicate a developing fault, but it must be investigated rather than assumed to have one cause.</p>
+</section>
+
+<section>
+<h2>16. Graphs and engineering data</h2>
+<p>Graphs make it easier to identify patterns, compare measurements and monitor machine performance.</p>
+<h3>16.1 Common graph types</h3>
+<ul>
+<li>Line graph: shows changes over time.</li>
+<li>Bar graph: compares different categories.</li>
+<li>Scatter graph: shows relationships between two variables.</li>
+</ul>
+<h3>16.2 Example: Pump flow readings</h3>
+<table>
+<tr><th>Time</th><th>Flow rate (m³/h)</th></tr>
+<tr><td>08:00</td><td>100</td></tr>
+<tr><td>09:00</td><td>95</td></tr>
+<tr><td>10:00</td><td>85</td></tr>
+<tr><td>11:00</td><td>70</td></tr>
+</table>
+<p>The decreasing flow rate suggests a changing operating condition that should be investigated.</p>
+<h3>16.3 Graph interpretation</h3>
+<ul>
+<li>Horizontal axis (X): usually the independent variable, such as time.</li>
+<li>Vertical axis (Y): usually the dependent variable, such as flow rate.</li>
+<li>Gradient: describes the rate of change.</li>
+<li>Scale: determines how values are represented.</li>
+</ul>
+</section>
+
+<section>
+<h2>17. Practical mechanical fitter calculations</h2>
+<h3>17.1 Belt speed</h3>
+<div class="formula">Belt speed = πDN ÷ 60</div>
+<p>Use pulley diameter in metres and speed in RPM.</p>
+<h3>17.2 Pulley ratio</h3>
+<p>For an ideal belt drive without slip:</p>
+<div class="formula">N₁D₁ = N₂D₂</div>
+<p>Where N is rotational speed and D is pulley diameter, using consistent diameter measurements.</p>
+<div class="example">Driving pulley = 200 mm at 1 500 RPM.<br>Driven pulley = 400 mm.<br>N₂ = (1 500 × 200) ÷ 400.<br><strong>N₂ = 750 RPM.</strong></div>
+<h3>17.3 Flow rate</h3>
+<div class="formula">Q = Volume ÷ Time</div>
+<h3>17.4 Pump hydraulic power</h3>
+<div class="formula">P(kW) = Pressure(bar) × Flow(m³/h) ÷ 36</div>
+<div class="example">Pressure = 5 bar; flow = 100 m³/h.<br>P = (5 × 100) ÷ 36.<br><strong>P = 13.89 kW.</strong></div>
+<h3>17.5 Material quantity</h3>
+<p>For a rectangular plate:</p>
+<div class="formula">Volume = Length × Width × Thickness</div>
+<div class="example">Plate dimensions: 1 m × 0.5 m × 0.01 m.<br>Volume = 0.005 m³.</div>
+<p>To estimate mass, multiply volume by material density:</p>
+<div class="formula">Mass = Volume × Density</div>
+</section>
+
+<section>
+<h2>18. Common engineering mathematics mistakes</h2>
+<ul>
+<li>Using millimetres when the formula requires metres.</li>
+<li>Confusing radius with diameter.</li>
+<li>Using the wrong formula for a shape.</li>
+<li>Forgetting to square the radius in circular area calculations.</li>
+<li>Mixing minutes and seconds.</li>
+<li>Confusing kilowatts with watts.</li>
+<li>Using a calculator set to radians when degrees are required.</li>
+<li>Rounding values too early.</li>
+<li>Writing an answer without a unit.</li>
+<li>Using measurements without checking instrument condition.</li>
+<li>Accepting dimensions without comparing them to the engineering specification.</li>
+</ul>
+</section>
+
+<section>
+<h2>19. Worked engineering problem</h2>
+<p><strong>Scenario:</strong> A centrifugal pump shaft rotates at 1 450 RPM. The pulley diameter is 180 mm. Calculate its peripheral speed.</p>
+<p><strong>Step 1: Identify the information.</strong></p>
+<div class="formula">D = 180 mm = 0.18 m<br>N = 1 450 RPM</div>
+<p><strong>Step 2: Select the formula.</strong></p>
+<div class="formula">v = πDN ÷ 60</div>
+<p><strong>Step 3: Substitute values.</strong></p>
+<div class="formula">v = 3.142 × 0.18 × 1 450 ÷ 60</div>
+<p><strong>Step 4: Calculate.</strong></p>
+<div class="formula">v ≈ 13.66 m/s</div>
+<p><strong>Answer:</strong> Peripheral speed is approximately 13.66 metres per second.</p>
+</section>
+
+<section>
+<h2>20. Engineering mathematics formula reference</h2>
+<table>
+<tr><th>Quantity</th><th>Formula</th></tr>
+<tr><td>Speed</td><td>v = s/t</td></tr>
+<tr><td>Acceleration</td><td>a = (v-u)/t</td></tr>
+<tr><td>Force</td><td>F = ma</td></tr>
+<tr><td>Work</td><td>W = Fs</td></tr>
+<tr><td>Power</td><td>P = W/t</td></tr>
+<tr><td>Torque</td><td>T = Fr</td></tr>
+<tr><td>Pressure</td><td>P = F/A</td></tr>
+<tr><td>Circle area</td><td>A = πr²</td></tr>
+<tr><td>Circumference</td><td>C = πD</td></tr>
+<tr><td>Cylinder volume</td><td>V = πr²h</td></tr>
+<tr><td>Efficiency</td><td>Output/Input × 100%</td></tr>
+<tr><td>Flow rate</td><td>Q = V/t</td></tr>
+<tr><td>Hydraulic force</td><td>F = PA</td></tr>
+<tr><td>Rotational speed</td><td>v = πDN/60</td></tr>
+<tr><td>Gear ratio</td><td>Driven teeth/Driving teeth</td></tr>
+<tr><td>Belt speed ratio</td><td>N₁D₁ = N₂D₂</td></tr>
+</table>
+</section>
+
+<section>
+<h2>21. Subject assessment</h2>
+<p>Answer all 20 questions. Select one answer for each question and submit your assessment.</p>
+<form id="quiz">
+<div id="questions"></div>
+<button type="submit">Submit assessment</button>
+<button type="button" onclick="resetQuiz()" style="background:#344b64;margin-left:7px">Reset</button>
+</form>
+<div id="result" class="result" aria-live="polite"></div>
+</section>
+
+<section>
+<h2>22. Practical workshop exercises</h2>
+<ol>
+<li>Measure a shaft using a micrometer and record the dimension in millimetres and metres.</li>
+<li>Calculate the area of a circular plate.</li>
+<li>Measure a cylindrical container and calculate its approximate internal volume.</li>
+<li>Calculate the torque produced by a force applied to a spanner.</li>
+<li>Calculate driven pulley speed using pulley diameters and driving speed.</li>
+<li>Calculate the clearance between a shaft and a housing.</li>
+<li>Calculate hydraulic cylinder force using bore diameter and pressure.</li>
+<li>Record pump readings and plot a graph of flow against time.</li>
+<li>Calculate the mass of a fabricated plate using its volume and material density.</li>
+</ol>
+<div class="warning">Only perform exercises on isolated, safe training equipment. Never place measuring instruments or hands near moving machinery.</div>
+</section>
+
+<section>
+<h2>23. Subject completion</h2>
+<p>You have completed the mathematical foundation required for mechanical engineering calculations. These methods will be used throughout the remaining MECHWISE subjects.</p>
+<p><strong>Next subject:</strong> Subject 06 — Engineering Drawing and Design.</p>
+<p><a href="subject-04.html">← Previous: Work, Energy and Power</a></p>
+<a href="subject-06.html">Next: Engineering Drawing and Design →</a>
+</section>
+
+</main>
+
+<footer>
+MECHWISE ENGINEERING ACADEMY<br>
+Engineering knowledge. Practical understanding. Professional growth.
+</footer>
+
+<script>
+const questions=[
+{q:"1. What is 25 + 15?",o:["30","40","45","50"],a:1},
+{q:"2. What is 3/4 as a percentage?",o:["25%","50%","75%","90%"],a:2},
+{q:"3. How many millimetres are in one metre?",o:["10","100","1 000","10 000"],a:2},
+{q:"4. What is the area formula for a rectangle?",o:["L × W","πr²","2πr","L + W"],a:0},
+{q:"5. What is the formula for circular area?",o:["πD","πr²","2πr","D²"],a:1},
+{q:"6. What is the approximate value of pi?",o:["2.14","3.142","4.12","1.414"],a:1},
+{q:"7. What is the hypotenuse of a right triangle with sides 3 and 4?",o:["5","6","7","8"],a:0},
+{q:"8. What is the formula for pressure?",o:["Force × Area","Force ÷ Area","Area ÷ Force","Mass × Speed"],a:1},
+{q:"9. What is the SI unit of power?",o:["Newton","Pascal","Watt","Joule"],a:2},
+{q:"10. What is the formula for torque?",o:["Force × perpendicular distance","Mass × acceleration","Distance ÷ time","Force ÷ area"],a:0},
+{q:"11. A force of 100 N acts 0.5 m from a pivot. What is the torque?",o:["20 Nm","25 Nm","50 Nm","100 Nm"],a:2},
+{q:"12. A machine produces 8 kW from 10 kW input. What is its efficiency?",o:["60%","70%","80%","90%"],a:2},
+{q:"13. What is 1 500 mm in metres?",o:["0.15 m","1.5 m","15 m","150 m"],a:1},
+{q:"14. What is the formula for flow rate?",o:["Volume ÷ Time","Time ÷ Volume","Force ÷ Area","Mass × Speed"],a:0},
+{q:"15. Which instrument measures small clearances?",o:["Hammer","Feeler gauge","Spanner","Steel rule only"],a:1},
+{q:"16. What is the square root of 144?",o:["10","11","12","14"],a:2},
+{q:"17. A 200 mm driving pulley turns at 1 500 RPM and drives a 400 mm pulley. What is the driven speed?",o:["500 RPM","750 RPM","1 000 RPM","3 000 RPM"],a:1},
+{q:"18. What is 1 bar equal to?",o:["1 000 Pa","10 000 Pa","100 000 Pa","1 000 000 Pa"],a:2},
+{q:"19. What is the formula for cylinder volume?",o:["πrh","πr²h","2πr","L × W"],a:1},
+{q:"20. What does tolerance describe?",o:["Machine weight","Permitted dimensional variation","Motor speed","Material density"],a:1}
+];
+const container=document.getElementById("questions");
+questions.forEach((q,i)=>{
+const div=document.createElement("div");
+div.className="question";
+const title=document.createElement("strong");
+title.textContent=q.q;
+div.appendChild(title);
+q.o.forEach((option,j)=>{
+const label=document.createElement("label");
+const radio=document.createElement("input");
+radio.type="radio";
+radio.name="q"+i;
+radio.value=j;
+label.appendChild(radio);
+label.appendChild(document.createTextNode(" "+String.fromCharCode(65+j)+". "+option));
+div.appendChild(label);
+});
+container.appendChild(div);
+});
+document.getElementById("quiz").addEventListener("submit",function(e){
+e.preventDefault();
+let score=0,answered=0;
+questions.forEach((q,i)=>{
+const selected=document.querySelector('input[name="q'+i+'"]:checked');
+if(selected){answered++;if(Number(selected.value)===q.a)score++;}
+});
+const percent=Math.round(score/questions.length*100);
+document.getElementById("result").textContent=
+"Assessment result: "+score+"/"+questions.length+" ("+percent+"%). Questions answered: "+answered+". "+
+(percent>=80?"Excellent understanding!":percent>=60?"Good effort. Revise the topics you missed.":"Keep studying and try again.");
+});
+function resetQuiz(){
+document.getElementById("quiz").reset();
+document.getElementById("result").textContent="";
+}
+</script>
+
+</body>
+</html>
