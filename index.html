@@ -2,164 +2,249 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MECHWISE | Mechanical Engineering Learning</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MECHWISE | Engineering Intelligence</title>
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #0b1120;
-      color: white;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    header {
-      padding: 25px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #111c30;
-    }
+body {
+  background: #080f1d;
+  color: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
 
-    .logo {
-      font-size: 27px;
-      font-weight: bold;
-      color: #38bdf8;
-    }
+header {
+  background: #101c30;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #263750;
+}
 
-    .hero {
-      padding: 85px 7%;
-      text-align: center;
-    }
+.logo {
+  color: #38bdf8;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
 
-    .hero h1 {
-      font-size: 42px;
-      margin-bottom: 20px;
-    }
+.header-label {
+  color: #94a3b8;
+  font-size: 12px;
+}
 
-    .hero h1 span {
-      color: #38bdf8;
-    }
+.hero {
+  padding: 65px 6% 45px;
+  background: linear-gradient(120deg, #102541, #080f1d);
+}
 
-    .hero p {
-      color: #cbd5e1;
-      line-height: 1.7;
-      max-width: 650px;
-      margin: auto;
-    }
+.tag {
+  color: #38bdf8;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
 
-    .hero button {
-      margin-top: 30px;
-      padding: 15px 28px;
-      background: #0284c7;
-      border: none;
-      border-radius: 8px;
-      color: white;
-      font-size: 16px;
-    }
+.hero h1 {
+  font-size: clamp(30px, 6vw, 48px);
+  margin-bottom: 18px;
+  line-height: 1.2;
+}
 
-    .section {
-      padding: 40px 7%;
-    }
+.hero h1 span {
+  color: #38bdf8;
+}
 
-    .section h2 {
-      margin-bottom: 25px;
-      color: #38bdf8;
-    }
+.hero p {
+  color: #aabbd0;
+  line-height: 1.8;
+  max-width: 650px;
+}
 
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
+.section {
+  padding: 35px 6%;
+}
 
-    .card {
-      background: #17243a;
-      padding: 25px;
-      border-radius: 12px;
-      border: 1px solid #263b58;
-    }
+.section-heading {
+  margin-bottom: 22px;
+}
 
-    .card h3 {
-      margin-bottom: 12px;
-    }
+.section-heading h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
 
-    .card p {
-      color: #cbd5e1;
-      line-height: 1.6;
-    }
+.section-heading p {
+  color: #94a3b8;
+  font-size: 13px;
+}
 
-    footer {
-      padding: 25px;
-      text-align: center;
-      color: #94a3b8;
-      margin-top: 40px;
-    }
-  </style>
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #111e32;
+  border: 1px solid #263750;
+  padding: 23px;
+  border-radius: 12px;
+  transition: 0.2s;
+}
+
+.card:hover {
+  border-color: #38bdf8;
+  transform: translateY(-3px);
+}
+
+.card .icon {
+  font-size: 27px;
+  margin-bottom: 17px;
+}
+
+.card h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #9fb0c5;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 18px;
+  color: #38bdf8;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.feature {
+  margin: 10px 6% 40px;
+  padding: 28px;
+  border: 1px solid #1d4262;
+  background: #10243a;
+  border-radius: 12px;
+}
+
+.feature h2 {
+  color: #38bdf8;
+  margin-bottom: 12px;
+}
+
+.feature p {
+  color: #b4c3d5;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  color: #71839b;
+  font-size: 12px;
+  border-top: 1px solid #263750;
+}
+</style>
 </head>
+
 <body>
 
-  <header>
-    <div class="logo">MECHWISE</div>
-    <div>Engineering Learning</div>
-  </header>
+<header>
+  <div class="logo">MECHWISE</div>
+  <div class="header-label">ENGINEERING INTELLIGENCE</div>
+</header>
 
-  <section class="hero">
-    <h1>Master Mechanical <span>Engineering</span></h1>
-    <p>
-      Learn mechanical engineering through practical knowledge,
-      technical explanations, machine diagrams, troubleshooting
-      and professional maintenance training.
-    </p>
-    <button onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">
-      Explore Learning
-    </button>
-  </section>
+<section class="hero">
+  <div class="tag">MECHANICAL ENGINEERING KNOWLEDGE PLATFORM</div>
 
-  <section class="section" id="courses">
-    <h2>Learning Departments</h2>
+  <h1>Understand Machines.<br>
+  <span>Master Engineering.</span></h1>
 
-    <div class="cards">
-      <div class="card">
-        <h3>⚙️ Mechanical Systems</h3>
-        <p>Understand machines, components, assemblies and mechanical principles.</p>
-      </div>
+  <p>
+    A technical learning environment designed to develop
+    engineering knowledge, practical skills, troubleshooting
+    ability and professional maintenance expertise.
+  </p>
+</section>
 
-      <div class="card">
-        <h3>🔧 Maintenance & Overhauling</h3>
-        <p>Learn inspection, preventive maintenance, repairs and machine overhauls.</p>
-      </div>
+<section class="section">
+  <div class="section-heading">
+    <h2>Engineering Departments</h2>
+    <p>Explore your technical learning environment.</p>
+  </div>
 
-      <div class="card">
-        <h3>💧 Hydraulics & Pneumatics</h3>
-        <p>Understand circuits, valves, cylinders, pumps and troubleshooting.</p>
-      </div>
+  <div class="grid">
 
-      <div class="card">
-        <h3>⚡ Drives & Power Transmission</h3>
-        <p>Study gearboxes, bearings, couplings, belts and alignment.</p>
-      </div>
-
-      <div class="card">
-        <h3>📐 Technical Calculations</h3>
-        <p>Develop engineering calculation and measurement skills.</p>
-      </div>
-
-      <div class="card">
-        <h3>🛠️ Trade Test Preparation</h3>
-        <p>Prepare for mechanical fitter assessments through practical questions and theory.</p>
-      </div>
+    <div class="card">
+      <div class="icon">⚙️</div>
+      <h3>Mechanical Systems</h3>
+      <p>Machine components, mechanical principles, assemblies and operating systems.</p>
+      <a href="#mechanical">Explore Department →</a>
     </div>
-  </section>
 
-  <footer>
-    <p>MECHWISE © 2026 | Built for Mechanical Engineering Excellence</p>
-  </footer>
+    <div class="card">
+      <div class="icon">🔧</div>
+      <h3>Maintenance & Overhauling</h3>
+      <p>Inspection, preventive maintenance, fault finding, repairs and overhauls.</p>
+      <a href="#maintenance">Explore Department →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">💧</div>
+      <h3>Hydraulics & Pneumatics</h3>
+      <p>Hydraulic circuits, pneumatic systems, valves, cylinders and troubleshooting.</p>
+      <a href="#hydraulics">Explore Department →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔩</div>
+      <h3>Drives & Power Transmission</h3>
+      <p>Bearings, gearboxes, couplings, belts, chains and shaft alignment.</p>
+      <a href="#drives">Explore Department →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📐</div>
+      <h3>Engineering Calculations</h3>
+      <p>Technical mathematics, measurements, formulas and engineering calculations.</p>
+      <a href="#calculations">Explore Department →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎓</div>
+      <h3>Trade Test Preparation</h3>
+      <p>Technical theory, practical knowledge, assessments and examination preparation.</p>
+      <a href="#trade-test">Explore Department →</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="feature">
+  <h2>Engineering Beyond the Basics</h2>
+  <p>
+    MECHWISE aims to connect theoretical engineering knowledge
+    with real industrial applications. Learn how machines work,
+    why components fail, how faults are diagnosed and how
+    maintenance decisions are made.
+  </p>
+</section>
+
+<footer>
+  MECHWISE © 2026 | ENGINEERING KNOWLEDGE. PRACTICAL EXCELLENCE.
+</footer>
 
 </body>
 </html>
