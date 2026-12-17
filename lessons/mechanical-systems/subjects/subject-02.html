@@ -1,1 +1,864 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subject 02 | Engineering Materials | MECHWISE</title>
+
+<style>
+:root {
+  --bg:#07111f;
+  --panel:#101f32;
+  --panel2:#152941;
+  --blue:#168cff;
+  --cyan:#42d5ff;
+  --white:#edf5ff;
+  --muted:#a9bacd;
+  --line:#29415d;
+  --green:#35d49a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.7;
+}
+header{
+  padding:25px 7%;
+  background:#0b1a2c;
+  border-bottom:1px solid var(--line);
+}
+.brand{
+  color:var(--cyan);
+  font-size:25px;
+  font-weight:900;
+  letter-spacing:3px;
+}
+header p{color:var(--muted);margin:4px 0}
+.hero{
+  padding:55px 7%;
+  background:linear-gradient(120deg,#102d4d,#07111f);
+}
+.eyebrow{
+  color:var(--cyan);
+  font-weight:bold;
+  letter-spacing:2px;
+  font-size:12px;
+}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15}
+h2{color:var(--cyan);margin-top:42px}
+h3{color:#8fcaff}
+p,li{color:#d5e1ef}
+a{color:var(--cyan)}
+.layout{
+  display:grid;
+  grid-template-columns:260px minmax(0,1fr);
+  gap:25px;
+  padding:30px 5%;
+  max-width:1500px;
+  margin:auto;
+}
+nav{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:20px;
+  height:max-content;
+  position:sticky;
+  top:15px;
+}
+nav a{
+  display:block;
+  padding:7px 4px;
+  color:var(--muted);
+  text-decoration:none;
+  border-bottom:1px solid #20344c;
+  font-size:14px;
+}
+nav a:hover{color:var(--cyan)}
+main{min-width:0}
+section{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:25px;
+  margin-bottom:22px;
+  scroll-margin-top:20px;
+}
+.card-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:14px;
+}
+.card{
+  background:var(--panel2);
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:17px;
+}
+.card h3{margin-top:0}
+.tag{
+  display:inline-block;
+  padding:4px 9px;
+  background:#123b61;
+  color:var(--cyan);
+  border-radius:5px;
+  font-size:12px;
+  margin:3px;
+}
+.diagram{
+  background:#f1f5f9;
+  border-radius:9px;
+  padding:12px;
+  margin:20px 0;
+  overflow:hidden;
+}
+.diagram svg{width:100%;height:auto;display:block}
+.photo-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:14px;
+}
+.photo-grid figure{margin:0;background:#152941;border-radius:9px;overflow:hidden}
+.photo-grid img{width:100%;height:165px;object-fit:cover;display:block}
+figcaption{padding:10px;color:var(--muted);font-size:13px}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+th,td{padding:11px;border:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#173657;color:var(--cyan)}
+tr:nth-child(even){background:#13253a}
+.formula{
+  background:#071827;
+  border-left:4px solid var(--blue);
+  padding:15px;
+  border-radius:5px;
+  margin:15px 0;
+  font-family:monospace;
+  font-size:16px;
+}
+.warning{
+  background:#392b19;
+  border-left:4px solid #ffb84d;
+  padding:14px;
+  border-radius:5px;
+}
+.good{
+  background:#10352e;
+  border-left:4px solid var(--green);
+  padding:14px;
+  border-radius:5px;
+}
+button{
+  background:var(--blue);
+  color:white;
+  border:0;
+  border-radius:6px;
+  padding:12px 18px;
+  font-weight:bold;
+  cursor:pointer;
+  margin:8px 5px 8px 0;
+}
+button:hover{background:#0873d5}
+.question{
+  padding:15px;
+  background:#152941;
+  border-radius:8px;
+  margin:15px 0;
+}
+.question label{display:block;margin:7px 0;color:#d5e1ef}
+#result{font-weight:bold;color:var(--cyan);margin-top:15px}
+footer{
+  text-align:center;
+  color:var(--muted);
+  padding:30px;
+  border-top:1px solid var(--line);
+}
+@media(max-width:850px){
+  .layout{grid-template-columns:1fr;padding:18px 4%}
+  nav{position:relative;top:0}
+  nav a{display:inline-block;margin-right:10px}
+  section{padding:18px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">MECHWISE</div>
+  <p>Mechanical Engineering Learning Platform</p>
+</header>
+
+<div class="hero">
+  <div class="eyebrow">DEPARTMENT 01 / SUBJECT 02</div>
+  <h1>Engineering Materials and Properties</h1>
+  <p>Understand the materials used to manufacture, maintain and repair industrial machinery.</p>
+  <span class="tag">BEGINNER</span>
+  <span class="tag">ARTISAN</span>
+  <span class="tag">ADVANCED</span>
+  <span class="tag">ENGINEERING</span>
+</div>
+
+<div class="layout">
+
+<nav>
+  <h3>Lesson contents</h3>
+  <a href="#objectives">Learning objectives</a>
+  <a href="#introduction">1. Introduction</a>
+  <a href="#classification">2. Material classification</a>
+  <a href="#ferrous">3. Ferrous metals</a>
+  <a href="#nonferrous">4. Non-ferrous metals</a>
+  <a href="#alloys">5. Alloys</a>
+  <a href="#nonmetals">6. Non-metallic materials</a>
+  <a href="#properties">7. Mechanical properties</a>
+  <a href="#testing">8. Material testing</a>
+  <a href="#treatment">9. Heat treatment</a>
+  <a href="#corrosion">10. Corrosion and wear</a>
+  <a href="#selection">11. Material selection</a>
+  <a href="#applications">12. Industrial applications</a>
+  <a href="#calculations">13. Worked calculations</a>
+  <a href="#failures">14. Material failures</a>
+  <a href="#assessment">15. Assessment</a>
+  <a href="#revision">Revision summary</a>
+  <a href="../module-01.html">Department 01 overview</a>
+</nav>
+
+<main>
+
+<section id="objectives">
+<h2>Learning objectives</h2>
+<p>By the end of this subject, a learner should be able to:</p>
+<ul>
+<li>Identify common engineering materials.</li>
+<li>Explain the differences between ferrous and non-ferrous metals.</li>
+<li>Describe the important mechanical properties of materials.</li>
+<li>Understand hardness, tensile strength and toughness testing.</li>
+<li>Explain basic heat treatment processes.</li>
+<li>Recognise corrosion, erosion, abrasion and fatigue.</li>
+<li>Select suitable materials for different industrial applications.</li>
+<li>Understand why incorrect material selection can cause equipment failure.</li>
+</ul>
+</section>
+
+<section id="introduction">
+<h2>1. Introduction to engineering materials</h2>
+<p>Engineering materials are substances used to manufacture machines, structures, components, tools and equipment.</p>
+<p>Every mechanical component is manufactured from a material selected according to its operating conditions. These conditions include load, temperature, pressure, friction, chemical exposure and the surrounding environment.</p>
+
+<div class="card-grid">
+<div class="card">
+<h3>Mechanical requirements</h3>
+<p>Strength, hardness, toughness, wear resistance and fatigue resistance.</p>
+</div>
+<div class="card">
+<h3>Operating environment</h3>
+<p>Temperature, moisture, chemicals, dust, slurry and corrosive substances.</p>
+</div>
+<div class="card">
+<h3>Manufacturing requirements</h3>
+<p>Machinability, weldability, castability and formability.</p>
+</div>
+<div class="card">
+<h3>Economic requirements</h3>
+<p>Material cost, availability, service life and maintenance cost.</p>
+</div>
+</div>
+
+<h3>Why should a mechanical fitter understand materials?</h3>
+<p>A mechanical fitter regularly handles shafts, bearings, bushes, impellers, liners, gear teeth, fasteners, valves and pipework. Understanding the material helps the fitter recognise wear, damage, incorrect replacements and possible failure causes.</p>
+</section>
+
+<section id="classification">
+<h2>2. Classification of engineering materials</h2>
+<p>Engineering materials are commonly divided into metallic and non-metallic materials.</p>
+
+<div class="diagram">
+<svg viewBox="0 0 800 390" role="img" aria-label="Engineering materials classification diagram">
+<rect x="270" y="15" width="260" height="60" rx="10" fill="#123b61"/>
+<text x="400" y="51" text-anchor="middle" font-size="22" fill="white" font-weight="bold">ENGINEERING MATERIALS</text>
+<path d="M400 75 V110 M190 110 H610 M190 110 V145 M610 110 V145" stroke="#1d5e91" stroke-width="4" fill="none"/>
+<rect x="70" y="145" width="240" height="55" rx="8" fill="#1769aa"/>
+<text x="190" y="180" text-anchor="middle" font-size="20" fill="white">METALLIC</text>
+<rect x="490" y="145" width="240" height="55" rx="8" fill="#1769aa"/>
+<text x="610" y="180" text-anchor="middle" font-size="20" fill="white">NON-METALLIC</text>
+<path d="M190 200 V230 M115 230 H265 M115 230 V255 M265 230 V255 M610 200 V230 M535 230 H685 M535 230 V255 M685 230 V255" stroke="#1d5e91" stroke-width="3" fill="none"/>
+<rect x="30" y="255" width="170" height="65" rx="7" fill="#254c70"/>
+<text x="115" y="282" text-anchor="middle" font-size="17" fill="white">FERROUS</text>
+<text x="115" y="303" text-anchor="middle" font-size="13" fill="white">Iron-based</text>
+<rect x="210" y="255" width="170" height="65" rx="7" fill="#254c70"/>
+<text x="295" y="282" text-anchor="middle" font-size="17" fill="white">NON-FERROUS</text>
+<text x="295" y="303" text-anchor="middle" font-size="13" fill="white">Other metals</text>
+<rect x="450" y="255" width="170" height="65" rx="7" fill="#254c70"/>
+<text x="535" y="282" text-anchor="middle" font-size="17" fill="white">POLYMERS</text>
+<text x="535" y="303" text-anchor="middle" font-size="13" fill="white">Plastics and rubber</text>
+<rect x="630" y="255" width="150" height="65" rx="7" fill="#254c70"/>
+<text x="705" y="282" text-anchor="middle" font-size="17" fill="white">OTHERS</text>
+<text x="705" y="303" text-anchor="middle" font-size="13" fill="white">Ceramics etc.</text>
+</svg>
+</div>
+
+<h3>Main groups</h3>
+<table>
+<tr><th>Group</th><th>Description</th><th>Examples</th></tr>
+<tr><td>Ferrous metals</td><td>Metals where iron is the main constituent.</td><td>Carbon steel, cast iron, stainless steel.</td></tr>
+<tr><td>Non-ferrous metals</td><td>Metals where iron is not the main constituent.</td><td>Copper, aluminium, brass, bronze.</td></tr>
+<tr><td>Polymers</td><td>Materials made from long molecular chains.</td><td>Rubber, PVC, nylon, polyethylene.</td></tr>
+<tr><td>Ceramics</td><td>Inorganic, non-metallic materials.</td><td>Alumina, porcelain, silicon carbide.</td></tr>
+<tr><td>Composites</td><td>Two or more materials combined to achieve useful properties.</td><td>Fibreglass, carbon-fibre composites.</td></tr>
+</table>
+</section>
+
+<section id="ferrous">
+<h2>3. Ferrous metals</h2>
+<p>Ferrous metals contain iron as their main constituent. Many are strong, widely available and suitable for industrial machinery.</p>
+
+<h3>3.1 Carbon steel</h3>
+<p>Carbon steel is mainly iron and carbon. The carbon content strongly influences hardness, strength, ductility and weldability.</p>
+<table>
+<tr><th>Type</th><th>General characteristics</th><th>Possible applications</th></tr>
+<tr><td>Low-carbon steel</td><td>Generally ductile and relatively easy to weld and form.</td><td>Structural supports, brackets, general fabrication.</td></tr>
+<tr><td>Medium-carbon steel</td><td>Higher strength and hardness potential than low-carbon steel.</td><td>Shafts, axles and machine parts.</td></tr>
+<tr><td>High-carbon steel</td><td>Can achieve high hardness; generally less ductile.</td><td>Springs, cutting tools and wear-resistant parts.</td></tr>
+</table>
+
+<h3>3.2 Cast iron</h3>
+<p>Cast iron is an iron-carbon material with a relatively high carbon content. It is commonly cast into complex shapes.</p>
+<ul>
+<li><b>Grey cast iron:</b> Good vibration damping and machinability; often used for machine bases and housings.</li>
+<li><b>Ductile cast iron:</b> Graphite occurs in nodular form, improving ductility and toughness compared with grey cast iron.</li>
+<li><b>White cast iron:</b> Very hard and wear-resistant, but generally brittle.</li>
+<li><b>Malleable cast iron:</b> Heat-treated cast iron with improved ductility compared with white cast iron.</li>
+</ul>
+
+<h3>3.3 Stainless steel</h3>
+<p>Stainless steel contains sufficient chromium to form a protective passive surface film. Many grades also contain nickel, molybdenum and other elements.</p>
+<p>It is used where corrosion resistance, cleanliness or particular temperature properties are important. Stainless steel is not completely corrosion-proof: grade, environment and maintenance still matter.</p>
+
+<div class="photo-grid">
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Steel%20billets.jpg" alt="Steel billets" loading="lazy">
+<figcaption>Steel billets — an example of steel stock used in manufacturing.</figcaption>
+</figure>
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cast%20iron%20radiator.jpg" alt="Cast iron component" loading="lazy">
+<figcaption>Cast iron component — cast materials are used for complex shapes.</figcaption>
+</figure>
+</div>
+
+<div class="good">
+<b>Workshop application:</b> A shaft may be manufactured from an appropriate steel grade because it must transmit torque and withstand bending. A machine base may use cast iron because of its casting properties and vibration damping.
+</div>
+</section>
+
+<section id="nonferrous">
+<h2>4. Non-ferrous metals</h2>
+<p>Non-ferrous metals do not use iron as their main constituent. Some offer low weight, high electrical or thermal conductivity, or good corrosion resistance.</p>
+
+<table>
+<tr><th>Material</th><th>Important properties</th><th>Industrial applications</th></tr>
+<tr><td>Copper</td><td>Excellent electrical and thermal conductivity.</td><td>Electrical conductors, heat exchangers and some pipework.</td></tr>
+<tr><td>Aluminium</td><td>Low density, good corrosion resistance in many environments.</td><td>Housings, covers, lightweight structures.</td></tr>
+<tr><td>Brass</td><td>Copper-zinc alloy; good machinability in many grades.</td><td>Fittings, valve components and bushes.</td></tr>
+<tr><td>Bronze</td><td>Copper-based alloys with useful bearing and corrosion properties.</td><td>Bushes, bearings and marine components.</td></tr>
+<tr><td>Titanium</td><td>High strength-to-weight ratio and strong corrosion resistance in suitable environments.</td><td>Specialised chemical and aerospace equipment.</td></tr>
+</table>
+
+<h3>Important distinction: brass versus bronze</h3>
+<div class="card-grid">
+<div class="card">
+<h3>Brass</h3>
+<p>Mainly copper and zinc. Commonly used for fittings, instruments and selected valve components.</p>
+</div>
+<div class="card">
+<h3>Bronze</h3>
+<p>A family of copper alloys, traditionally including copper and tin. Some grades are used for bushes and bearings.</p>
+</div>
+</div>
+</section>
+
+<section id="alloys">
+<h2>5. Alloys and alloying elements</h2>
+<p>An alloy is a metallic material made by combining two or more elements, at least one of which is a metal. Alloying is used to change material properties.</p>
+
+<table>
+<tr><th>Element</th><th>Typical influence in steel</th></tr>
+<tr><td>Carbon</td><td>Can increase hardness and strength, while reducing ductility as content rises.</td></tr>
+<tr><td>Chromium</td><td>Improves hardenability, wear resistance and corrosion resistance in suitable compositions.</td></tr>
+<tr><td>Nickel</td><td>Can improve toughness and corrosion resistance.</td></tr>
+<tr><td>Molybdenum</td><td>Can improve high-temperature strength and hardenability.</td></tr>
+<tr><td>Manganese</td><td>Improves strength and hardenability and helps control sulphur effects.</td></tr>
+<tr><td>Vanadium</td><td>Can refine grain structure and improve strength and wear properties.</td></tr>
+</table>
+
+<h3>Why alloying matters</h3>
+<p>A standard carbon steel may not be suitable for every duty. A component exposed to heat, impact, abrasion or corrosive chemicals may require a carefully selected alloy.</p>
+<div class="warning">
+<b>Important:</b> Never identify an alloy solely by its appearance. Use material markings, specifications, certificates or suitable material identification/testing procedures.
+</div>
+</section>
+
+<section id="nonmetals">
+<h2>6. Non-metallic engineering materials</h2>
+
+<h3>6.1 Polymers and plastics</h3>
+<p>Polymers are materials made from long chains of molecules. Their properties vary greatly by chemical composition and manufacturing method.</p>
+<ul>
+<li><b>Polyethylene (PE):</b> Used in selected pipes, liners and protective applications.</li>
+<li><b>PVC:</b> Used in certain pipework, cable insulation and fittings.</li>
+<li><b>Nylon:</b> Used in gears, bushes and wear components in suitable conditions.</li>
+<li><b>PTFE:</b> Has low friction and strong chemical resistance in many applications.</li>
+</ul>
+
+<h3>6.2 Rubber and elastomers</h3>
+<p>Rubber materials can deform under load and recover their shape. They are used in seals, gaskets, hoses, flexible couplings and conveyor belts.</p>
+
+<h3>6.3 Ceramics</h3>
+<p>Engineering ceramics can provide high hardness, temperature resistance and wear resistance. They are often brittle and require careful design.</p>
+
+<h3>6.4 Composites</h3>
+<p>Composites combine different materials to achieve a useful balance of properties. Fibreglass-reinforced plastic is one example.</p>
+
+<div class="photo-grid">
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rubber%20conveyor%20belt.jpg" alt="Rubber conveyor belt" loading="lazy">
+<figcaption>Rubber conveyor belt material.</figcaption>
+</figure>
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Carbon%20fiber%20composite.jpg" alt="Carbon fibre composite" loading="lazy">
+<figcaption>Composite material example.</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="properties">
+<h2>7. Mechanical properties of materials</h2>
+<p>Mechanical properties describe how a material behaves when forces or loads are applied.</p>
+
+<div class="card-grid">
+<div class="card"><h3>Strength</h3><p>Ability to resist applied stress without failure.</p></div>
+<div class="card"><h3>Hardness</h3><p>Resistance to indentation, scratching or local surface deformation.</p></div>
+<div class="card"><h3>Toughness</h3><p>Ability to absorb energy and deform before fracturing.</p></div>
+<div class="card"><h3>Ductility</h3><p>Ability to deform plastically under tensile loading before fracture.</p></div>
+<div class="card"><h3>Brittleness</h3><p>Tendency to fracture with little plastic deformation.</p></div>
+<div class="card"><h3>Elasticity</h3><p>Ability to return towards original shape after unloading, within the elastic range.</p></div>
+<div class="card"><h3>Malleability</h3><p>Ability to deform plastically under compressive loading, such as rolling or hammering.</p></div>
+<div class="card"><h3>Fatigue resistance</h3><p>Ability to withstand repeated or fluctuating loading.</p></div>
+</div>
+
+<h3>7.1 Stress</h3>
+<p>Stress is the internal force per unit area within a loaded material.</p>
+<div class="formula">Stress = Force ÷ Cross-sectional area</div>
+<p>Symbol: σ (sigma). SI unit: pascal (Pa), commonly MPa for engineering materials.</p>
+
+<h3>7.2 Strain</h3>
+<p>Strain is the change in length divided by the original length.</p>
+<div class="formula">Strain = Change in length ÷ Original length</div>
+<p>Strain has no unit because it is a ratio.</p>
+
+<h3>7.3 Young's modulus</h3>
+<p>Young's modulus describes the stiffness of a material in the linear elastic region.</p>
+<div class="formula">E = Stress ÷ Strain</div>
+<p>A higher Young's modulus means a material is stiffer in tension or compression within the applicable elastic range.</p>
+
+<h3>7.4 Ductile and brittle behaviour</h3>
+<div class="diagram">
+<svg viewBox="0 0 800 350" role="img" aria-label="Conceptual stress strain curves for ductile and brittle materials">
+<path d="M85 25 V285 H750" fill="none" stroke="#172b42" stroke-width="4"/>
+<text x="25" y="35" fill="#172b42" font-size="17">Stress</text>
+<text x="680" y="325" fill="#172b42" font-size="17">Strain</text>
+<path d="M85 285 L180 90 Q215 55 255 100 L330 120 Q450 140 580 70" fill="none" stroke="#0878ce" stroke-width="6"/>
+<path d="M85 285 L190 75 L205 40" fill="none" stroke="#d35b31" stroke-width="6"/>
+<text x="430" y="55" fill="#0878ce" font-size="18" font-weight="bold">Ductile (conceptual)</text>
+<text x="230" y="28" fill="#d35b31" font-size="18" font-weight="bold">Brittle (conceptual)</text>
+<text x="100" y="310" fill="#172b42" font-size="13">Schematic only — not measured test data</text>
+</svg>
+</div>
+<p>A ductile material can undergo noticeable plastic deformation before fracture. A brittle material generally fractures with much less plastic deformation.</p>
+</section>
+
+<section id="testing">
+<h2>8. Material testing</h2>
+<p>Material tests help engineers determine whether a material meets the required specification.</p>
+
+<h3>8.1 Tensile test</h3>
+<p>A test specimen is pulled in a testing machine until it deforms and eventually fractures. The test can provide information about yield strength, ultimate tensile strength, elongation and elastic behaviour.</p>
+
+<h3>8.2 Hardness testing</h3>
+<ul>
+<li><b>Brinell:</b> Uses a hard ball-shaped indenter and measures the indentation.</li>
+<li><b>Rockwell:</b> Measures indentation depth under specified test conditions.</li>
+<li><b>Vickers:</b> Uses a diamond pyramid indenter.</li>
+</ul>
+
+<h3>8.3 Impact testing</h3>
+<p>Charpy impact testing measures the energy absorbed by a notched specimen when struck by a pendulum. It is used to assess impact behaviour under specified conditions.</p>
+
+<h3>8.4 Non-destructive testing</h3>
+<p>Non-destructive testing (NDT) checks for defects without destroying the component.</p>
+<table>
+<tr><th>Method</th><th>Purpose</th></tr>
+<tr><td>Visual testing</td><td>Find visible cracks, corrosion, deformation and surface damage.</td></tr>
+<tr><td>Dye penetrant</td><td>Find surface-breaking defects in suitable non-porous materials.</td></tr>
+<tr><td>Magnetic particle</td><td>Find surface and near-surface defects in ferromagnetic materials.</td></tr>
+<tr><td>Ultrasonic testing</td><td>Detect internal discontinuities and measure thickness in suitable components.</td></tr>
+<tr><td>Radiographic testing</td><td>Examine internal features using X-rays or gamma rays under controlled procedures.</td></tr>
+</table>
+</section>
+
+<section id="treatment">
+<h2>9. Heat treatment of metals</h2>
+<p>Heat treatment involves controlled heating and cooling to change a metal's microstructure and properties.</p>
+
+<h3>9.1 Annealing</h3>
+<p>Heating to a suitable temperature followed by controlled cooling, often to soften material, improve ductility or reduce internal stresses.</p>
+
+<h3>9.2 Normalising</h3>
+<p>Heating steel into the appropriate transformation range and cooling in still air. It is commonly used to refine or make the structure more uniform.</p>
+
+<h3>9.3 Hardening</h3>
+<p>Heating steel to the correct temperature and rapidly cooling it using a suitable quenching medium. This can produce a hard structure, but may also create brittleness and residual stress.</p>
+
+<h3>9.4 Tempering</h3>
+<p>Reheating hardened steel to a lower temperature and holding it for a specified time. This reduces brittleness and adjusts the balance between hardness and toughness.</p>
+
+<table>
+<tr><th>Process</th><th>Typical purpose</th></tr>
+<tr><td>Annealing</td><td>Soften material and improve workability.</td></tr>
+<tr><td>Normalising</td><td>Refine and improve structural uniformity.</td></tr>
+<tr><td>Hardening</td><td>Increase hardness and strength in suitable steels.</td></tr>
+<tr><td>Tempering</td><td>Improve toughness after hardening.</td></tr>
+</table>
+
+<div class="warning">
+Heat treatment temperatures and cooling methods depend on the exact material grade, component size and required properties. Never apply a generic heat treatment procedure to an unknown component.
+</div>
+</section>
+
+<section id="corrosion">
+<h2>10. Corrosion, wear and erosion</h2>
+
+<h3>10.1 Corrosion</h3>
+<p>Corrosion is the deterioration of a material due to chemical or electrochemical reactions with its environment.</p>
+<p>Examples include rusting of steel, chemical attack on pipework and corrosion of equipment exposed to process fluids.</p>
+
+<h3>10.2 Abrasive wear</h3>
+<p>Abrasive wear occurs when hard particles or rough surfaces remove material from a component.</p>
+<p><b>Example:</b> Slurry containing hard mineral particles wears pump casings, impellers, pipes and valves.</p>
+
+<h3>10.3 Erosion</h3>
+<p>Erosion is material removal caused by moving fluids, particles or droplets striking a surface.</p>
+
+<h3>10.4 Adhesive wear</h3>
+<p>Adhesive wear occurs when contacting surfaces transfer material due to local bonding and subsequent separation.</p>
+
+<h3>10.5 Fatigue</h3>
+<p>Fatigue failure develops under repeated or fluctuating stresses. A component can fail even when the applied stress is below its static strength.</p>
+
+<h3>Methods of reducing material deterioration</h3>
+<ul>
+<li>Select materials suitable for the operating environment.</li>
+<li>Use suitable coatings or linings.</li>
+<li>Maintain correct lubrication.</li>
+<li>Control operating temperature and vibration.</li>
+<li>Inspect components at planned intervals.</li>
+<li>Prevent contamination and water ingress where possible.</li>
+</ul>
+</section>
+
+<section id="selection">
+<h2>11. Material selection in engineering</h2>
+<p>Material selection is the process of choosing a material that can safely and economically perform its required function.</p>
+
+<h3>Questions an engineer should ask</h3>
+<ol>
+<li>What load will the component carry?</li>
+<li>Will it experience impact or vibration?</li>
+<li>Will it operate at high or low temperatures?</li>
+<li>Will it contact water, chemicals, oil or abrasive slurry?</li>
+<li>Does it need to be welded or machined?</li>
+<li>What service life is expected?</li>
+<li>What standards and specifications apply?</li>
+<li>What are the replacement and maintenance costs?</li>
+</ol>
+
+<h3>Example: selecting a pump impeller material</h3>
+<p>A pump handling abrasive mineral slurry may require a wear-resistant material. The final selection depends on particle size, slurry chemistry, impact conditions, pump design, operating speed and cost.</p>
+<p>Possible material families include high-chrome white irons, selected stainless steels, elastomers and other specialised alloys. No single material is best for every slurry service.</p>
+</section>
+
+<section id="applications">
+<h2>12. Materials in mining, smelting and refinery operations</h2>
+
+<h3>Underground mining machinery</h3>
+<ul>
+<li>Steel structures and frames carry machine loads.</li>
+<li>Hardened or alloy steels may be used for shafts, pins and gears.</li>
+<li>Rubber and polyurethane may be used in tyres, hoses, seals and protective components.</li>
+<li>Wear-resistant materials may be used in material-handling equipment.</li>
+</ul>
+
+<h3>Mineral processing</h3>
+<ul>
+<li>High-wear materials may be selected for crusher liners.</li>
+<li>Rubber or metal liners may be used in ball mills depending on the duty.</li>
+<li>Wear-resistant alloys may be used in slurry pump components.</li>
+<li>Stainless steels and polymers may be selected for specific process-fluid duties.</li>
+</ul>
+
+<h3>Smelting operations</h3>
+<ul>
+<li>Refractory ceramics line furnaces and vessels.</li>
+<li>Heat-resistant alloys may be used in selected hot-gas equipment.</li>
+<li>Steel structures support furnace equipment and mechanisms.</li>
+<li>Wear-resistant materials may be used in slag-handling systems.</li>
+</ul>
+
+<h3>Refinery operations</h3>
+<ul>
+<li>Corrosion-resistant materials may be required for electrolyte-contact equipment.</li>
+<li>Stainless steels and suitable polymers may be used in selected pipework and components.</li>
+<li>Copper is central to many copper-refining products and applications.</li>
+<li>Material compatibility must be checked against actual chemicals, concentration and temperature.</li>
+</ul>
+
+<div class="warning">
+The correct material must always be confirmed against the plant specification and process conditions. Similar-looking components may have very different material grades.
+</div>
+</section>
+
+<section id="calculations">
+<h2>13. Worked engineering calculations</h2>
+
+<h3>Example 1: Calculate tensile stress</h3>
+<p>A steel bar is subjected to a tensile force of 20,000 N. Its cross-sectional area is 400 mm².</p>
+<div class="formula">Stress = Force ÷ Area</div>
+<p>Stress = 20,000 ÷ 400</p>
+<p><b>Answer = 50 N/mm² = 50 MPa</b></p>
+
+<h3>Example 2: Calculate strain</h3>
+<p>A test specimen has an original length of 200 mm. Under load it extends by 0.4 mm.</p>
+<div class="formula">Strain = Change in length ÷ Original length</div>
+<p>Strain = 0.4 ÷ 200</p>
+<p><b>Answer = 0.002</b></p>
+
+<h3>Example 3: Calculate Young's modulus</h3>
+<p>Using the previous examples, assume the stress and strain values are within the linear elastic region.</p>
+<div class="formula">E = Stress ÷ Strain</div>
+<p>E = 50 MPa ÷ 0.002</p>
+<p><b>Answer = 25,000 MPa = 25 GPa</b></p>
+<p>This is a mathematical example, not a typical value for steel.</p>
+
+<h3>Example 4: Percentage elongation</h3>
+<p>A specimen increases from 100 mm to 115 mm during a tensile test.</p>
+<div class="formula">Percentage elongation = (Change in length ÷ Original length) × 100</div>
+<p>= (15 ÷ 100) × 100</p>
+<p><b>Answer = 15%</b></p>
+</section>
+
+<section id="failures">
+<h2>14. Material failure and practical fault finding</h2>
+
+<h3>Case study 1: Cracked pump shaft</h3>
+<p>A pump shaft develops a crack during operation.</p>
+<p><b>Possible contributing factors:</b></p>
+<ul>
+<li>Repeated bending or torsional loading.</li>
+<li>Misalignment and excessive vibration.</li>
+<li>Stress concentration at a shoulder or keyway.</li>
+<li>Incorrect material or heat treatment.</li>
+<li>Corrosion-assisted fatigue.</li>
+</ul>
+<p><b>Investigation:</b> Inspect the fracture, check alignment, review operating conditions, examine vibration history and confirm the shaft material and specification.</p>
+
+<h3>Case study 2: Rapid wear of a slurry pump impeller</h3>
+<p>An impeller loses material faster than expected.</p>
+<p><b>Possible causes:</b> abrasive particles, unsuitable material, excessive operating speed, cavitation, poor operating conditions or incorrect pump selection.</p>
+
+<h3>Case study 3: Corroded refinery pipework</h3>
+<p>Pipework shows corrosion and wall-thickness reduction.</p>
+<p><b>Investigation:</b> Identify the process fluid, operating temperature, concentration, material grade and corrosion mechanism. Use an approved inspection plan and suitable thickness measurements.</p>
+
+<div class="good">
+<b>Mechanical fitter's responsibility:</b> Do not simply replace a failed component without investigating why it failed. Record the damage, report abnormal conditions and follow the engineering repair specification.
+</div>
+</section>
+
+<section id="assessment">
+<h2>15. Knowledge assessment</h2>
+<p>Choose one answer for each question. Select Submit when finished.</p>
+
+<form id="quiz">
+
+<div class="question">
+<p><b>1. What is a ferrous metal?</b></p>
+<label><input type="radio" name="q1" value="a"> A metal with copper as its main constituent</label>
+<label><input type="radio" name="q1" value="b"> A metal with iron as its main constituent</label>
+<label><input type="radio" name="q1" value="c"> A plastic material</label>
+</div>
+
+<div class="question">
+<p><b>2. Which material is commonly used for vibration-damping machine bases?</b></p>
+<label><input type="radio" name="q2" value="a"> Grey cast iron</label>
+<label><input type="radio" name="q2" value="b"> Rubber</label>
+<label><input type="radio" name="q2" value="c"> Aluminium foil</label>
+</div>
+
+<div class="question">
+<p><b>3. What does hardness describe?</b></p>
+<label><input type="radio" name="q3" value="a"> Electrical conductivity</label>
+<label><input type="radio" name="q3" value="b"> Resistance to indentation or scratching</label>
+<label><input type="radio" name="q3" value="c"> Density only</label>
+</div>
+
+<div class="question">
+<p><b>4. Which alloying element helps stainless steel resist corrosion?</b></p>
+<label><input type="radio" name="q4" value="a"> Chromium</label>
+<label><input type="radio" name="q4" value="b"> Lead</label>
+<label><input type="radio" name="q4" value="c"> Sulphur</label>
+</div>
+
+<div class="question">
+<p><b>5. Which test measures indentation resistance?</b></p>
+<label><input type="radio" name="q5" value="a"> Tensile test</label>
+<label><input type="radio" name="q5" value="b"> Hardness test</label>
+<label><input type="radio" name="q5" value="c"> Impact test</label>
+</div>
+
+<div class="question">
+<p><b>6. What is ductility?</b></p>
+<label><input type="radio" name="q6" value="a"> Ability to deform plastically in tension before fracture</label>
+<label><input type="radio" name="q6" value="b"> Resistance to electricity</label>
+<label><input type="radio" name="q6" value="c"> Ability to rust</label>
+</div>
+
+<div class="question">
+<p><b>7. Which process is used to reduce brittleness after hardening?</b></p>
+<label><input type="radio" name="q7" value="a"> Tempering</label>
+<label><input type="radio" name="q7" value="b"> Painting</label>
+<label><input type="radio" name="q7" value="c"> Galvanising</label>
+</div>
+
+<div class="question">
+<p><b>8. What is corrosion?</b></p>
+<label><input type="radio" name="q8" value="a"> A machining operation</label>
+<label><input type="radio" name="q8" value="b"> Material deterioration due to chemical or electrochemical reaction</label>
+<label><input type="radio" name="q8" value="c"> A type of welding</label>
+</div>
+
+<div class="question">
+<p><b>9. Which material is a copper-zinc alloy?</b></p>
+<label><input type="radio" name="q9" value="a"> Brass</label>
+<label><input type="radio" name="q9" value="b"> Cast iron</label>
+<label><input type="radio" name="q9" value="c"> Stainless steel</label>
+</div>
+
+<div class="question">
+<p><b>10. What is fatigue failure associated with?</b></p>
+<label><input type="radio" name="q10" value="a"> Repeated or fluctuating loading</label>
+<label><input type="radio" name="q10" value="b"> Only one paint coating</label>
+<label><input type="radio" name="q10" value="c"> Low electrical resistance</label>
+</div>
+
+<div class="question">
+<p><b>11. Which method can detect some internal material defects?</b></p>
+<label><input type="radio" name="q11" value="a"> Ultrasonic testing</label>
+<label><input type="radio" name="q11" value="b"> Painting</label>
+<label><input type="radio" name="q11" value="c"> Cleaning</label>
+</div>
+
+<div class="question">
+<p><b>12. What is an alloy?</b></p>
+<label><input type="radio" name="q12" value="a"> A single pure gas</label>
+<label><input type="radio" name="q12" value="b"> A combination of elements, at least one of which is a metal</label>
+<label><input type="radio" name="q12" value="c"> A type of lubricant</label>
+</div>
+
+<div class="question">
+<p><b>13. What is the SI unit of stress?</b></p>
+<label><input type="radio" name="q13" value="a"> Pascal</label>
+<label><input type="radio" name="q13" value="b"> Metre</label>
+<label><input type="radio" name="q13" value="c"> Kilogram</label>
+</div>
+
+<div class="question">
+<p><b>14. Which material group includes PTFE?</b></p>
+<label><input type="radio" name="q14" value="a"> Polymers</label>
+<label><input type="radio" name="q14" value="b"> Ferrous metals</label>
+<label><input type="radio" name="q14" value="c"> Cast irons</label>
+</div>
+
+<div class="question">
+<p><b>15. What should happen after a machine component fails?</b></p>
+<label><input type="radio" name="q15" value="a"> Replace it without inspection</label>
+<label><input type="radio" name="q15" value="b"> Investigate the failure and identify possible causes</label>
+<label><input type="radio" name="q15" value="c"> Ignore the failure</label>
+</div>
+
+<button type="button" onclick="markQuiz()">Submit assessment</button>
+<button type="reset" onclick="document.getElementById('result').textContent=''">Reset</button>
+</form>
+
+<div id="result"></div>
+
+<script>
+function markQuiz(){
+ const answers={
+ q1:"b",q2:"a",q3:"b",q4:"a",q5:"b",
+ q6:"a",q7:"a",q8:"b",q9:"a",q10:"a",
+ q11:"a",q12:"b",q13:"a",q14:"a",q15:"b"
+ };
+ let score=0;
+ let unanswered=0;
+ for(const q in answers){
+  const selected=document.querySelector('input[name="'+q+'"]:checked');
+  if(!selected){unanswered++;continue;}
+  if(selected.value===answers[q])score++;
+ }
+ const result=document.getElementById("result");
+ if(unanswered>0){
+  result.textContent="Please answer all questions. Unanswered: "+unanswered;
+  return;
+ }
+ const percent=Math.round(score/15*100);
+ result.textContent="Your result: "+score+"/15 ("+percent+"%). "+
+ (percent>=80?"Excellent work!":percent>=60?"Good effort. Revise the missed topics.":"Keep studying and try again.");
+}
+</script>
+</section>
+
+<section id="revision">
+<h2>Revision summary</h2>
+<ul>
+<li>Engineering materials are selected according to their required properties and operating conditions.</li>
+<li>Ferrous metals are iron-based; non-ferrous metals are not.</li>
+<li>Carbon steel, cast iron and stainless steel have different characteristics and applications.</li>
+<li>Alloying elements change the properties of metals.</li>
+<li>Hardness, strength, toughness and ductility describe different material behaviours.</li>
+<li>Heat treatment changes the microstructure and properties of metals.</li>
+<li>Corrosion, abrasion, erosion and fatigue can cause component failure.</li>
+<li>Material selection must consider load, environment, temperature, manufacturing and cost.</li>
+<li>Failed components should be investigated before replacement.</li>
+</ul>
+</section>
+
+<section>
+<h2>Subject 02 completed</h2>
+<p>You have reached the end of Engineering Materials and Properties.</p>
+<p>Next in Department 01: <b>Subject 03 — Forces, Motion and Mechanics.</b></p>
+<p>We will build that as a separate lesson page after this one.</p>
+<a href="subject-01.html">← Return to Subject 01</a>
+</section>
+
+</main>
+</div>
+
+<footer>
+MECHWISE | Engineering knowledge for industry
+</footer>
+
+</body>
+</html>
+
