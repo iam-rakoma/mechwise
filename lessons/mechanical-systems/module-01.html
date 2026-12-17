@@ -1,236 +1,129 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Module 01 | Introduction to Mechanical Engineering</title>
-
-<link rel="stylesheet" href="../../css/style.css">
+<title>Department 01 | MECHWISE</title>
+<meta name="description" content="Complete Mechanical Engineering Fundamentals learning programme.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#080f1d;--card:#111e32;--blue:#38bdf8;--text:#f1f5f9;--muted:#a3b3c8;--border:#263750}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:inherit;text-decoration:none}
+header{padding:18px 7%;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:bold;color:var(--blue);letter-spacing:2px}
+header small{color:var(--muted)}
+.hero{padding:65px 7%;background:linear-gradient(135deg,#142a45,#080f1d)}
+.tag{color:var(--blue);font-size:12px;letter-spacing:2px;font-weight:bold}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.2;margin:15px 0}
+.hero p{max-width:800px;color:var(--muted)}
+.container{width:88%;max-width:1250px;margin:auto}
+.section{padding:45px 0}
+.section h2{font-size:27px;margin-bottom:10px}
+.intro{color:var(--muted);margin-bottom:25px}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}
+.level{background:var(--card);border:1px solid var(--border);padding:18px;border-radius:10px}
+.level h3{color:var(--blue);margin-bottom:7px;font-size:17px}
+.level p{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.subject{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px;transition:.2s}
+.subject:hover{border-color:var(--blue);transform:translateY(-3px)}
+.number{color:var(--blue);font-size:12px;font-weight:bold;letter-spacing:1px}
+.subject h3{font-size:18px;margin:10px 0}
+.subject p{font-size:14px;color:var(--muted)}
+.subject a{display:inline-block;color:var(--blue);font-weight:bold;margin-top:16px;font-size:14px}
+.info{background:var(--card);padding:25px;border-radius:12px;border:1px solid var(--border)}
+.info li{margin:8px 0 8px 20px;color:var(--muted)}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--border);font-size:13px}
+@media(max-width:600px){.container{width:90%}.hero{padding:45px 6%}}
+</style>
 </head>
-
 <body>
-
-<header class="site-header">
-  <a href="../../index.html" class="logo">MECHWISE</a>
-  <div class="header-subtitle">ENGINEERING INTELLIGENCE</div>
+<header>
+<div><div class="logo">MECHWISE</div><small>Engineering Knowledge Platform</small></div>
+<a href="../../index.html">← Main Dashboard</a>
 </header>
 
-<section class="lesson-header">
-  <div class="breadcrumb">
-    MECHANICAL SYSTEMS / MODULE 01
-  </div>
-
-  <h1>Introduction to Mechanical Engineering</h1>
-
-  <p>
-    Understand the fundamental principles governing
-    mechanical systems, industrial machinery and
-    engineering applications.
-  </p>
+<section class="hero">
+<div class="tag">DEPARTMENT 01 · FOUNDATIONAL ENGINEERING</div>
+<h1>Mechanical Engineering Fundamentals</h1>
+<p>
+Build a strong foundation in mechanical engineering. Explore engineering
+principles, materials, mechanics, energy, fluids, workshop practices and
+industrial machinery through detailed lessons and practical applications.
+</p>
 </section>
 
-<main class="lesson-content">
+<main class="container">
+<section class="section">
+<h2>About this Department</h2>
+<p class="intro">
+This department develops the fundamental knowledge required to understand,
+operate, maintain and troubleshoot mechanical systems in workshops, mines,
+mineral processing plants, smelters and refineries.
+</p>
+<div class="levels">
+<div class="level"><h3>Beginner</h3><p>Learn basic concepts, terminology and engineering principles.</p></div>
+<div class="level"><h3>Artisan</h3><p>Apply engineering knowledge to practical workshop and plant tasks.</p></div>
+<div class="level"><h3>Advanced</h3><p>Develop deeper technical understanding and solve complex problems.</p></div>
+<div class="level"><h3>Engineering</h3><p>Explore engineering analysis, design principles and calculations.</p></div>
+</div>
+</section>
 
-  <section class="lesson-block">
-    <h2>1. Learning Objectives</h2>
+<section class="section">
+<h2>Department Curriculum</h2>
+<p class="intro">Twelve subjects form the complete Mechanical Engineering Fundamentals programme.</p>
 
-    <p>After completing this module, learners should be able to:</p>
+<div class="grid">
 
-    <ul>
-      <li>Define mechanical engineering.</li>
-      <li>Explain basic mechanical principles.</li>
-      <li>Understand force, motion, work and energy.</li>
-      <li>Identify mechanical systems and components.</li>
-      <li>Recognise industrial mechanical applications.</li>
-    </ul>
-  </section>
+<article class="subject"><span class="number">SUBJECT 01</span><h3>Introduction to Mechanical Engineering</h3><p>Engineering branches, principles, applications, industrial systems and the role of mechanical engineering.</p><a href="subjects/subject-01.html">Open Subject →</a></article>
 
-  <section class="lesson-block">
-    <h2>2. What is Mechanical Engineering?</h2>
+<article class="subject"><span class="number">SUBJECT 02</span><h3>Engineering Materials and Properties</h3><p>Metals, alloys, polymers, hardness, toughness, strength, corrosion and material selection.</p><a href="subjects/subject-02.html">Open Subject →</a></article>
 
-    <p>
-      Mechanical engineering is a branch of engineering
-      concerned with the design, construction, operation
-      and maintenance of machines and mechanical systems.
-    </p>
+<article class="subject"><span class="number">SUBJECT 03</span><h3>Forces, Motion and Mechanics</h3><p>Newton's laws, friction, moments, equilibrium, velocity, acceleration and motion.</p><a href="subjects/subject-03.html">Open Subject →</a></article>
 
-    <p>
-      It involves understanding how forces, motion, energy
-      and materials interact to make machinery perform
-      useful work.
-    </p>
+<article class="subject"><span class="number">SUBJECT 04</span><h3>Work, Energy and Power</h3><p>Mechanical work, energy conversion, power, efficiency and industrial calculations.</p><a href="subjects/subject-04.html">Open Subject →</a></article>
 
-    <p><strong>Industrial examples include:</strong></p>
+<article class="subject"><span class="number">SUBJECT 05</span><h3>Engineering Mathematics and Calculations</h3><p>Units, conversions, algebra, geometry, trigonometry, ratios and engineering formulas.</p><a href="subjects/subject-05.html">Open Subject →</a></article>
 
-    <ul>
-      <li>Centrifugal pumps used to transport liquids.</li>
-      <li>Conveyor systems used to move materials.</li>
-      <li>Gearboxes used to transmit power.</li>
-      <li>Industrial fans used for air movement.</li>
-      <li>Ball mills used in material processing.</li>
-    </ul>
-  </section>
+<article class="subject"><span class="number">SUBJECT 06</span><h3>Basic Thermodynamics and Heat Transfer</h3><p>Temperature, heat, pressure, energy, boilers, heat exchangers and thermal systems.</p><a href="subjects/subject-06.html">Open Subject →</a></article>
 
-  <section class="lesson-block">
-    <h2>3. Force</h2>
+<article class="subject"><span class="number">SUBJECT 07</span><h3>Basic Fluid Mechanics</h3><p>Fluid properties, pressure, flow, pumps, pipelines, head losses and fluid calculations.</p><a href="subjects/subject-07.html">Open Subject →</a></article>
 
-    <p>
-      Force is a push or pull that can change an object's
-      motion, direction or shape.
-    </p>
+<article class="subject"><span class="number">SUBJECT 08</span><h3>Mechanical Principles and Simple Machines</h3><p>Levers, pulleys, gears, mechanical advantage, torque and force multiplication.</p><a href="subjects/subject-08.html">Open Subject →</a></article>
 
-    <p><strong>SI unit:</strong> Newton (N)</p>
+<article class="subject"><span class="number">SUBJECT 09</span><h3>Engineering Workshop Tools and Practices</h3><p>Hand tools, measuring instruments, workshop machinery, tool selection and practices.</p><a href="subjects/subject-09.html">Open Subject →</a></article>
 
-    <p><strong>Formula:</strong></p>
+<article class="subject"><span class="number">SUBJECT 10</span><h3>Engineering Drawings and Measurement</h3><p>Orthographic views, sections, symbols, dimensions, tolerances and precision measurement.</p><a href="subjects/subject-10.html">Open Subject →</a></article>
 
-    <p>F = m × a</p>
+<article class="subject"><span class="number">SUBJECT 11</span><h3>Introduction to Industrial Machinery</h3><p>Mining, mineral processing, smelting, refinery and industrial production equipment.</p><a href="subjects/subject-11.html">Open Subject →</a></article>
 
-    <p>Where:</p>
+<article class="subject"><span class="number">SUBJECT 12</span><h3>Engineering Safety and Maintenance Principles</h3><p>Hazard identification, isolation, preventive maintenance, inspections and reliability.</p><a href="subjects/subject-12.html">Open Subject →</a></article>
 
-    <ul>
-      <li>F = Force (Newtons)</li>
-      <li>m = Mass (kilograms)</li>
-      <li>a = Acceleration (m/s²)</li>
-    </ul>
+</div>
+</section>
 
-    <p>
-      <strong>Example:</strong> A 10 kg object accelerates
-      at 2 m/s².
-    </p>
-
-    <p>F = 10 × 2 = 20 N</p>
-
-    <p>The applied resultant force is 20 Newtons.</p>
-  </section>
-
-  <section class="lesson-block">
-    <h2>4. Motion</h2>
-
-    <p>
-      Motion is the change in position of an object over
-      time relative to a reference point.
-    </p>
-
-    <p><strong>Common types of mechanical motion:</strong></p>
-
-    <ul>
-      <li><strong>Linear:</strong> Movement in a straight line.</li>
-      <li><strong>Rotary:</strong> Movement around an axis.</li>
-      <li><strong>Reciprocating:</strong> Repeated back-and-forth movement.</li>
-      <li><strong>Oscillating:</strong> Repeated movement around a central position.</li>
-    </ul>
-
-    <p>
-      <strong>Industrial example:</strong> A rotating pump
-      shaft produces rotary motion, while a reciprocating
-      piston moves back and forth.
-    </p>
-  </section>
-
-  <section class="lesson-block">
-    <h2>5. Work and Energy</h2>
-
-    <p>
-      Mechanical work is done when a force causes an object
-      to move through a distance in the direction of that force.
-    </p>
-
-    <p><strong>Formula:</strong> W = F × d</p>
-
-    <p>Where:</p>
-
-    <ul>
-      <li>W = Work (Joules)</li>
-      <li>F = Force (Newtons)</li>
-      <li>d = Distance (metres)</li>
-    </ul>
-
-    <p>
-      <strong>Example:</strong> A force of 100 N moves
-      an object through 5 metres.
-    </p>
-
-    <p>W = 100 × 5 = 500 J</p>
-
-    <p>
-      Energy is the capacity to do work. Mechanical energy
-      includes kinetic energy and potential energy.
-    </p>
-  </section>
-
-  <section class="lesson-block">
-    <h2>6. Mechanical Advantage</h2>
-
-    <p>
-      Mechanical advantage describes how much a machine
-      multiplies an applied input force.
-    </p>
-
-    <p><strong>Formula:</strong></p>
-
-    <p>MA = Output Force ÷ Input Force</p>
-
-    <p>
-      A mechanical advantage greater than 1 means the
-      machine produces a greater output force than
-      the input force, although the output movement
-      will generally be smaller.
-    </p>
-
-    <p>
-      <strong>Industrial example:</strong> A lever or
-      suitable gear arrangement can help move or lift
-      heavy loads using a smaller input force.
-    </p>
-  </section>
-
-  <section class="lesson-block">
-    <h2>7. Mechanical Systems in Industry</h2>
-
-    <p>Mechanical systems combine components to perform useful work.</p>
-
-    <ul>
-      <li><strong>Pumps:</strong> Transfer fluids.</li>
-      <li><strong>Gearboxes:</strong> Change speed and torque.</li>
-      <li><strong>Bearings:</strong> Support rotating or moving shafts.</li>
-      <li><strong>Couplings:</strong> Connect rotating shafts.</li>
-      <li><strong>Conveyors:</strong> Transport materials.</li>
-    </ul>
-  </section>
-
-  <section class="lesson-block">
-    <h2>8. Knowledge Check</h2>
-
-    <p>
-      You have completed the first learning module.
-      Review the concepts before moving to the next assessment.
-    </p>
-
-    <p>
-      <strong>Remember:</strong> Understanding the basic
-      principles of mechanical engineering makes it easier
-      to understand advanced machinery and maintenance.
-    </p>
-  </section>
-
-  <div class="lesson-navigation">
-    <a href="../../index.html" class="btn">
-      ← Back to Dashboard
-    </a>
-
-    <a href="#" class="btn">
-      Next Module →
-    </a>
-  </div>
-
+<section class="section">
+<h2>How You Will Learn</h2>
+<div class="info">
+<ul>
+<li>Detailed technical explanations and engineering theory.</li>
+<li>Labelled technical drawings and sectional views.</li>
+<li>Real industrial machinery photographs and illustrations.</li>
+<li>Exploded diagrams and component identification.</li>
+<li>Worked engineering calculations and formulas.</li>
+<li>Practical maintenance and troubleshooting examples.</li>
+<li>Interactive exercises, quizzes and assessments.</li>
+<li>Learning material from beginner to engineering level.</li>
+</ul>
+</div>
+</section>
 </main>
 
-<footer class="site-footer">
-  MECHWISE © 2026 | ENGINEERING KNOWLEDGE. PRACTICAL EXCELLENCE.
+<footer>
+<p>© 2026 MECHWISE · Department 01</p>
+<p>Learn · Understand · Maintain · Master</p>
 </footer>
-
 </body>
 </html>
