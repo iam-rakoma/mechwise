@@ -1,1 +1,237 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subject 08 | Mechanical Principles and Simple Machines — MECHWISE</title>
+<style>
+:root{--bg:#07111f;--panel:#101f32;--panel2:#142942;--blue:#168cff;--cyan:#55c8ff;--text:#eaf3ff;--muted:#a8bad0;--line:#29415c;--green:#50d6a0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Arial,sans-serif}a{color:var(--cyan)}header{padding:28px 6%;background:linear-gradient(120deg,#0c2542,#07111f);border-bottom:1px solid var(--line)}header small{color:var(--cyan);letter-spacing:2px}h1{font-size:clamp(27px,5vw,44px);line-height:1.15;margin:10px 0}header p{color:var(--muted);max-width:850px}.layout{display:grid;grid-template-columns:260px 1fr;max-width:1450px;margin:auto}.side{padding:22px 16px;border-right:1px solid var(--line);position:sticky;top:0;height:100vh;overflow:auto}.side a{display:block;padding:8px 10px;text-decoration:none;border-radius:6px;color:var(--muted);font-size:14px}.side a:hover{background:var(--panel2);color:white}.side b{display:block;margin:15px 8px 5px;color:var(--cyan);font-size:12px;text-transform:uppercase}main{padding:26px;min-width:0}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;margin:0 0 22px}.card h2{margin-top:0;color:var(--cyan);font-size:24px}.card h3{color:#d9ebff;margin-top:24px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.tile{background:var(--panel2);padding:16px;border-radius:9px;border:1px solid var(--line)}.formula{background:#06101c;border-left:4px solid var(--blue);padding:13px 16px;margin:12px 0;font-family:Consolas,monospace;overflow-wrap:anywhere}.note{border-left:4px solid var(--green);background:#102b2b;padding:13px 16px;margin:14px 0}.warn{border-left:4px solid #ffb84d;background:#302719;padding:13px 16px;margin:14px 0}figure{margin:18px 0;background:#081725;padding:12px;border-radius:9px;border:1px solid var(--line)}figure img{width:100%;max-height:390px;object-fit:contain;background:#fff;border-radius:5px}figcaption{font-size:13px;color:var(--muted);margin-top:8px}svg{max-width:100%;height:auto}.steps li{margin:8px 0}.quiz-q{padding:14px 0;border-bottom:1px solid var(--line)}.quiz-q label{display:block;padding:5px;color:var(--muted)}button{background:var(--blue);color:white;border:0;border-radius:7px;padding:12px 20px;font-weight:bold;cursor:pointer;margin-top:16px}#result{font-weight:bold;margin-top:15px}.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:20px 0}.nav a{background:var(--panel2);padding:11px 15px;border-radius:7px;text-decoration:none}@media(max-width:850px){.layout{display:block}.side{position:relative;height:auto;border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}.side b{grid-column:1/-1}.side a{font-size:12px}main{padding:14px}.card{padding:17px}}
+</style>
+</head>
+<body>
+<header>
+<small>MECHWISE • DEPARTMENT 01 • SUBJECT 08</small>
+<h1>Mechanical Principles and Simple Machines</h1>
+<p>Understand how mechanical systems transfer force, change speed, multiply torque and make industrial work possible — from a simple lever to a mine hoist, gearbox or conveyor drive.</p>
+</header>
+<div class="layout">
+<aside class="side">
+<b>Lesson contents</b>
+<a href="#outcomes">Learning outcomes</a><a href="#machines">Simple machines</a><a href="#levers">Levers and moments</a><a href="#pulleys">Pulleys and lifting</a><a href="#gears">Gears and gearboxes</a><a href="#drives">Belt and chain drives</a><a href="#torque">Torque and power</a><a href="#friction">Friction and lubrication</a><a href="#springs">Springs</a><a href="#hydraulics">Hydraulic machines</a><a href="#calculations">Worked calculations</a><a href="#practice">Practical activities</a><a href="#quiz">Assessment</a>
+<b>Department navigation</b>
+<a href="subject-07.html">← Subject 07: Fluid Mechanics</a><a href="subject-09.html">Subject 09: Workshop Tools →</a><a href="../module-01.html">Department 01 overview</a>
+</aside>
+<main>
+<section class="card" id="outcomes">
+<h2>1. Learning outcomes</h2>
+<p>By the end of this subject, you should be able to:</p>
+<ul><li>Explain mechanical advantage, velocity ratio and efficiency.</li><li>Identify the three classes of lever and calculate moments.</li><li>Explain pulleys, lifting blocks, inclined planes, wedges and screw jacks.</li><li>Identify common gear types and calculate gear ratios and output speeds.</li><li>Explain belt and chain drives, torque, rotational speed and power.</li><li>Describe friction, lubrication, springs and hydraulic force multiplication.</li><li>Apply these principles to mining, mineral processing, smelting and refinery equipment.</li></ul>
+</section>
+
+<section class="card" id="machines">
+<h2>2. What is a simple machine?</h2>
+<p>A simple machine is a mechanical device that makes work easier by changing the size, direction or distance of an applied force. It does not create energy. In an ideal machine, the work put in equals the work obtained. Real machines lose some energy through friction, deformation, heat and vibration.</p>
+<div class="grid">
+<div class="tile"><h3>Mechanical advantage (MA)</h3><p>How many times a machine multiplies the input force.</p><div class="formula">MA = Load force ÷ Effort force</div></div>
+<div class="tile"><h3>Velocity ratio (VR)</h3><p>Input distance compared with output distance.</p><div class="formula">VR = Distance moved by effort ÷ Distance moved by load</div></div>
+<div class="tile"><h3>Efficiency</h3><p>How effectively input work becomes useful output work.</p><div class="formula">Efficiency = (MA ÷ VR) × 100%</div></div>
+</div>
+<div class="note"><b>Remember:</b> A machine can reduce the effort force, but usually the effort must move through a greater distance. Energy is not created.</div>
+</section>
+
+<section class="card" id="levers">
+<h2>3. Levers, moments and equilibrium</h2>
+<p>A lever is a rigid bar that turns around a pivot called a fulcrum. The force applied is the effort and the resistance being moved is the load.</p>
+<figure>
+<svg viewBox="0 0 720 230" role="img" aria-label="Lever diagram">
+<line x1="75" y1="120" x2="645" y2="120" stroke="#55c8ff" stroke-width="12" stroke-linecap="round"/>
+<path d="M330 125 L290 190 L370 190 Z" fill="#168cff" stroke="#55c8ff" stroke-width="3"/>
+<path d="M145 120 V48 M125 48 H165" stroke="#ffbd59" stroke-width="5"/><path d="M560 120 V48 M540 48 H580" stroke="#50d6a0" stroke-width="5"/>
+<g fill="#eaf3ff" font-size="18"><text x="85" y="30">Effort</text><text x="500" y="30">Load</text><text x="300" y="218">Fulcrum</text></g>
+<g stroke-width="3" fill="none"><path d="M145 55 V95" stroke="#ffbd59"/><path d="M560 55 V95" stroke="#50d6a0"/></g>
+</svg>
+<figcaption>Conceptual lever illustration. The fulcrum position determines the lever class and force relationship.</figcaption>
+</figure>
+<h3>Three classes of lever</h3>
+<div class="grid">
+<div class="tile"><b>First-class</b><p>Fulcrum between effort and load. Examples: crowbar, seesaw, some pliers.</p></div>
+<div class="tile"><b>Second-class</b><p>Load between fulcrum and effort. Examples: wheelbarrow and nutcracker.</p></div>
+<div class="tile"><b>Third-class</b><p>Effort between fulcrum and load. Examples: tweezers and the human forearm.</p></div>
+</div>
+<h3>Moment of a force</h3>
+<p>A moment is the turning effect of a force around a pivot.</p>
+<div class="formula">Moment (N·m) = Force (N) × Perpendicular distance (m)</div>
+<p>For equilibrium, clockwise moments equal anticlockwise moments, provided the system is static and other forces are accounted for.</p>
+<div class="formula">Σ clockwise moments = Σ anticlockwise moments</div>
+</section>
+
+<section class="card" id="pulleys">
+<h2>4. Pulleys, lifting blocks and inclined planes</h2>
+<p>A fixed pulley mainly changes the direction of the effort. A movable pulley can reduce the effort needed to lift a load. A block and tackle combines several pulleys; the supporting rope sections share the load in an ideal arrangement.</p>
+<figure>
+<svg viewBox="0 0 720 270" role="img" aria-label="Block and tackle schematic">
+<path d="M170 30 H550" stroke="#a8bad0" stroke-width="8"/><circle cx="260" cy="62" r="36" fill="none" stroke="#55c8ff" stroke-width="8"/><circle cx="450" cy="62" r="36" fill="none" stroke="#55c8ff" stroke-width="8"/>
+<circle cx="350" cy="178" r="36" fill="none" stroke="#50d6a0" stroke-width="8"/><circle cx="500" cy="178" r="36" fill="none" stroke="#50d6a0" stroke-width="8"/>
+<path d="M224 62 V178 Q224 214 260 214 H314 Q350 214 350 178 Q350 142 386 142 H414 Q450 142 450 178 Q450 214 486 214 H500 Q536 214 536 178 V62" fill="none" stroke="#ffbd59" stroke-width="5"/>
+<path d="M350 214 V244" stroke="#50d6a0" stroke-width="5"/><rect x="315" y="244" width="70" height="20" rx="3" fill="#50d6a0"/>
+<text x="25" y="30" fill="#eaf3ff" font-size="17">Fixed block</text><text x="300" y="115" fill="#eaf3ff" font-size="17">Moving block</text>
+</svg>
+<figcaption>Conceptual pulley-system schematic only. Actual reeving, rated capacity and number of supporting rope parts must be taken from the hoist manufacturer's drawing.</figcaption>
+</figure>
+<p><b>Ideal pulley rule:</b> the velocity ratio is approximately the number of rope parts supporting the moving block. Friction, pulley losses and rope bending reduce actual performance.</p>
+<h3>Other force-changing devices</h3>
+<ul><li><b>Inclined plane:</b> moves a load to a height over a longer distance using less force.</li><li><b>Wedge:</b> converts an applied force into forces that separate or cut material; examples include chisels and splitting wedges.</li><li><b>Screw:</b> converts rotation into linear movement. Screw jacks use a threaded screw to raise a load.</li></ul>
+<div class="warn">Never select or use a lifting device based only on a simple-machine calculation. Use its rated working load limit, approved lifting plan, inspection status and site lifting procedures.</div>
+</section>
+
+<section class="card" id="gears">
+<h2>5. Gears and gearboxes</h2>
+<p>Gears transmit rotary motion between shafts. They can change speed, torque and direction. A gearbox uses one or more gear stages to obtain the required output speed and torque.</p>
+<figure>
+<img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Gear%20types.png" alt="Gear types technical illustration" onerror="this.style.display='none'">
+<figcaption>Gear-type image reference. If this image is unavailable, consult the linked <a href="https://commons.wikimedia.org/wiki/Category:Gears" target="_blank" rel="noopener">Wikimedia Commons gear collection</a> for gear photographs and drawings.</figcaption>
+</figure>
+<div class="grid">
+<div class="tile"><b>Spur gears</b><p>Straight teeth; parallel shafts. Common in simple gear trains.</p></div>
+<div class="tile"><b>Helical gears</b><p>Angled teeth; smoother engagement, with axial thrust.</p></div>
+<div class="tile"><b>Bevel gears</b><p>Usually transmit motion between intersecting shafts.</p></div>
+<div class="tile"><b>Worm gears</b><p>Worm and wheel arrangement; large reductions in compact space.</p></div>
+<div class="tile"><b>Rack and pinion</b><p>Converts rotary movement into straight-line movement.</p></div>
+</div>
+<h3>Gear ratio</h3>
+<div class="formula">Gear ratio = Number of teeth on driven gear ÷ Number of teeth on driving gear</div>
+<p>For a simple external gear pair, the driven gear rotates in the opposite direction. Ignoring losses:</p>
+<div class="formula">Output speed = Input speed × (Driving teeth ÷ Driven teeth)</div>
+<div class="formula">Output torque ≈ Input torque × Gear ratio × Efficiency</div>
+<p>A reduction gearbox lowers output speed and increases available output torque. The actual torque is reduced by losses.</p>
+</section>
+
+<section class="card" id="drives">
+<h2>6. Belt and chain drives</h2>
+<p><b>Belt drives</b> transfer power between pulleys using friction or toothed engagement. V-belts run in pulley grooves; synchronous timing belts use teeth to prevent normal slip. <b>Chain drives</b> use a chain engaging sprocket teeth and are common where positive drive is required.</p>
+<figure>
+<img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Roller%20chain%20sprocket.jpg" alt="Roller chain and sprocket" onerror="this.style.display='none'">
+<figcaption>Roller chain/sprocket image reference. More examples: <a href="https://commons.wikimedia.org/wiki/Category:Roller_chains" target="_blank" rel="noopener">roller-chain photographs</a>.</figcaption>
+</figure>
+<div class="formula">Belt speed (m/s) = π × Pulley diameter (m) × Speed (rpm) ÷ 60</div>
+<div class="formula">Driven pulley speed ≈ Driver speed × Driver diameter ÷ Driven diameter</div>
+<p>For a chain drive, the speed ratio is based on sprocket tooth counts:</p>
+<div class="formula">Driven speed = Driver speed × Driver teeth ÷ Driven teeth</div>
+<h3>Fitter's inspection points</h3>
+<ul><li>Check pulley and sprocket alignment.</li><li>Inspect belts for cracks, glazing, contamination and uneven wear.</li><li>Check chain elongation, lubrication, tension and sprocket tooth wear.</li><li>Use the manufacturer's tension and alignment method.</li><li>Keep guards installed before operation.</li></ul>
+</section>
+
+<section class="card" id="torque">
+<h2>7. Torque, angular speed and rotational power</h2>
+<p>Torque is the turning effect produced by a force acting at a distance from a shaft centre. It is important when tightening fasteners, driving pumps, turning ball mills and operating conveyors.</p>
+<div class="formula">Torque (N·m) = Force (N) × Radius (m)</div>
+<div class="formula">Angular speed ω (rad/s) = 2π × Speed (rpm) ÷ 60</div>
+<div class="formula">Power (W) = Torque (N·m) × Angular speed (rad/s)</div>
+<div class="formula">Power (kW) = Torque × rpm ÷ 9550</div>
+<p>The last formula is an approximate engineering relationship for rotational power when torque is in N·m and speed is in rpm.</p>
+<div class="note">At a similar power, reducing shaft speed generally increases the torque available at the output, subject to gearbox efficiency and mechanical limits.</div>
+</section>
+
+<section class="card" id="friction">
+<h2>8. Friction, wear and lubrication</h2>
+<p>Friction resists relative motion between contacting surfaces. It can cause heat, energy loss, wear and seizure. Some friction is useful, such as belt-to-pulley grip and braking force; excessive friction in bearings and gears is harmful.</p>
+<ul><li><b>Boundary lubrication:</b> a thin protective film separates or protects surfaces under demanding conditions.</li><li><b>Mixed lubrication:</b> some load is carried by the lubricant film and some by surface contact.</li><li><b>Hydrodynamic lubrication:</b> motion draws lubricant into a load-carrying film.</li></ul>
+<p>Lubricants reduce friction and wear, carry heat away, protect against corrosion and help remove contaminants. Use the correct lubricant type, viscosity, quantity and interval specified by the manufacturer.</p>
+</section>
+
+<section class="card" id="springs">
+<h2>9. Springs and elastic behaviour</h2>
+<p>A spring stores mechanical energy when deformed and releases it when the load is removed. Within its elastic range, a simple linear spring follows Hooke's law:</p>
+<div class="formula">F = k × x</div>
+<p>Where F is force in newtons, k is spring stiffness in N/m, and x is extension or compression in metres. Exceeding the elastic limit can permanently deform or damage the spring.</p>
+<p>Springs are used in valves, clutches, brakes, vibration isolators, safety devices and mechanical linkages.</p>
+</section>
+
+<section class="card" id="hydraulics">
+<h2>10. Hydraulic force multiplication</h2>
+<p>A hydraulic press uses Pascal's principle: pressure applied to a confined fluid is transmitted through the fluid. A larger output piston area can produce a larger output force.</p>
+<div class="formula">Pressure = Force ÷ Area</div>
+<div class="formula">F₂ = F₁ × (A₂ ÷ A₁)</div>
+<p>In an ideal hydraulic system, the larger piston produces more force but moves a shorter distance. Real systems have losses, leakage and pressure limits.</p>
+<p>Industrial applications include hydraulic presses, jacks, lifting systems, underground machine steering and hydraulic actuators.</p>
+</section>
+
+<section class="card" id="calculations">
+<h2>11. Worked engineering calculations</h2>
+<h3>Example 1 — Lever moment</h3>
+<p>A fitter applies 150 N at a perpendicular distance of 0.40 m from a pivot.</p>
+<div class="formula">Moment = 150 × 0.40 = 60 N·m</div>
+<h3>Example 2 — Mechanical advantage</h3>
+<p>A machine lifts a 900 N load using an effort of 150 N.</p>
+<div class="formula">MA = 900 ÷ 150 = 6</div>
+<h3>Example 3 — Efficiency</h3>
+<p>A machine has MA = 4 and VR = 5.</p>
+<div class="formula">Efficiency = (4 ÷ 5) × 100 = 80%</div>
+<h3>Example 4 — Gearbox speed</h3>
+<p>A 20-tooth driver turns a 60-tooth driven gear at 900 rpm.</p>
+<div class="formula">Output speed = 900 × (20 ÷ 60) = 300 rpm</div>
+<h3>Example 5 — Rotational power</h3>
+<p>A shaft transmits 120 N·m at 1,500 rpm.</p>
+<div class="formula">Power = (120 × 1500) ÷ 9550 = 18.85 kW</div>
+<h3>Example 6 — Belt speed</h3>
+<p>A pulley has a diameter of 0.20 m and rotates at 1,450 rpm.</p>
+<div class="formula">Belt speed = π × 0.20 × 1450 ÷ 60 = 15.18 m/s</div>
+<h3>Example 7 — Hydraulic force</h3>
+<p>A 2,000 N input force acts on a 0.002 m² piston. The output piston area is 0.02 m².</p>
+<div class="formula">Output force = 2000 × (0.02 ÷ 0.002) = 20,000 N</div>
+</section>
+
+<section class="card" id="practice">
+<h2>12. Practical workshop and plant activities</h2>
+<ol class="steps">
+<li>Identify the lever class of a crowbar, wheelbarrow and pair of pliers. Explain the position of the fulcrum, load and effort.</li>
+<li>Use a safe training rig to compare the effort needed to lift a known load with different pulley arrangements.</li>
+<li>Identify the driving and driven gears on a training gearbox. Count teeth and calculate the ratio.</li>
+<li>Inspect an isolated belt drive for alignment, condition and tension using the approved procedure.</li>
+<li>Observe a gearbox nameplate and record rated input speed, output speed, ratio and power.</li>
+<li>Identify where torque is transmitted in a pump-and-motor coupling arrangement.</li>
+<li>Explain why lubrication is important in a ball mill gearbox and conveyor drive.</li>
+</ol>
+<div class="warn"><b>Safety:</b> Do not touch, measure or adjust moving belts, chains, gears or couplings. Isolate, lock out, verify zero energy and follow site procedures before inspection or maintenance.</div>
+</section>
+
+<section class="card" id="quiz">
+<h2>13. Knowledge assessment</h2>
+<p class="muted">Choose one answer for each question, then select Mark my answers.</p>
+<form id="quizForm">
+<div id="questions"></div>
+<button type="button" onclick="markQuiz()">Mark my answers</button>
+<div id="result" aria-live="polite"></div>
+</form>
+</section>
+<div class="nav"><a href="subject-07.html">← Previous: Basic Fluid Mechanics</a><a href="subject-09.html">Next: Workshop Tools and Practices →</a></div>
+</main>
+</div>
+<script>
+const questions=[
+["What does mechanical advantage compare? ",["Load force to effort force","Input speed to output speed","Power to time"],0],
+["Where is the fulcrum in a first-class lever?",["At the load","Between effort and load","At the effort"],1],
+["What is the moment of 100 N acting 0.5 m from a pivot?",["20 N·m","50 N·m","200 N·m"],1],
+["Which lever has the load between fulcrum and effort?",["First class","Second class","Third class"],1],
+["What does a fixed pulley mainly do?",["Change force direction","Create energy","Increase load mass"],0],
+["A machine has MA 3 and VR 4. What is its efficiency?",["25%","75%","133%"],1],
+["Which gear type commonly connects intersecting shafts?",["Bevel","Rack","Worm only"],0],
+["A 20-tooth driver turns a 40-tooth gear. What is the reduction ratio?",["1:2","2:1","4:1"],0],
+["What normally happens to output torque in a reduction gearbox?",["It increases","It becomes zero","It always decreases"],0],
+["Which drive uses sprockets and a chain?",["Chain drive","Flat belt only","Direct coupling"],0],
+["What is the unit of torque?",["N·m","N/m²","kg/m³"],0],
+["Which formula calculates rotational power in kW from torque and rpm?",["T × rpm ÷ 9550","T ÷ rpm","rpm × 9550"],0],
+["What is one purpose of lubrication?",["Increase wear","Reduce friction and wear","Increase shaft misalignment"],1],
+["What does Hooke's law describe for a linear spring in its elastic range?",["Force proportional to extension","Pressure proportional to temperature","Power proportional to mass"],0],
+["What principle explains pressure transmission in a confined hydraulic fluid?",["Pascal's principle","Archimedes only","Newton's cooling law"],0],
+["A 10:1 ideal force ratio is obtained with a hydraulic piston area ratio of:",["1:10 input to output","10:1 input to output","1:1"],0]
+];
+const holder=document.getElementById("questions");
+questions.forEach((q,i)=>{let d=document.createElement("div");d.className="quiz-q";d.innerHTML="<b>"+(i+1)+". "+q[0]+"</b>"+q[1].map((a,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+a+'</label>').join("");holder.appendChild(d)});
+function markQuiz(){let score=0;questions.forEach((q,i)=>{let a=document.querySelector('input[name="q'+i+'"]:checked');if(a&&Number(a.value)===q[2])score++});document.getElementById("result").textContent="Your score: "+score+" / "+questions.length+" ("+Math.round(score/questions.length*100)+"%). "+(score>=13?"Excellent understanding.":score>=10?"Good work. Revise the questions you missed.":"Revise the lesson and try again.");}
+</script>
+</body>
+</html>
+
