@@ -2,390 +2,357 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MECHWISE | Engineering Intelligence</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MECHWISE | Engineering Learning Platform</title>
+  <meta name="description" content="Learn mechanical engineering, mining machinery, smelting, refining, maintenance and industrial equipment with MECHWISE.">
 
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-body {
-  background: #080f1d;
-  color: #f1f5f9;
-  font-family: Arial, sans-serif;
-}
+    :root {
+      --background: #080f1d;
+      --surface: #111e32;
+      --surface-light: #172a42;
+      --blue: #38bdf8;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #263750;
+    }
 
-header {
-  background: #101c30;
-  padding: 20px 6%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #263750;
-}
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
 
-.logo {
-  color: #38bdf8;
-  font-size: 26px;
-  font-weight: 800;
-  letter-spacing: 2px;
-}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-.header-label {
-  color: #94a3b8;
-  font-size: 12px;
-}
+    .header {
+      padding: 20px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
 
-.hero {
-  padding: 65px 6% 45px;
-  background: linear-gradient(120deg, #102541, #080f1d);
-}
+    .logo {
+      color: var(--blue);
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
 
-.tag {
-  color: #38bdf8;
-  font-size: 12px;
-  letter-spacing: 2px;
-  margin-bottom: 18px;
-}
+    .header small {
+      color: var(--muted);
+    }
 
-.hero h1 {
-  font-size: clamp(30px, 6vw, 48px);
-  margin-bottom: 18px;
-  line-height: 1.2;
-}
+    .hero {
+      padding: 75px 7% 65px;
+      background: linear-gradient(135deg, #101f35, #080f1d);
+      text-align: center;
+    }
 
-.hero h1 span {
-  color: #38bdf8;
-}
+    .hero h1 {
+      font-size: clamp(32px, 6vw, 54px);
+      margin-bottom: 18px;
+    }
 
-.hero p {
-  color: #aabbd0;
-  line-height: 1.8;
-  max-width: 650px;
-}
+    .hero h1 span {
+      color: var(--blue);
+    }
 
-.section {
-  padding: 35px 6%;
-}
+    .hero p {
+      max-width: 750px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 17px;
+    }
 
-.section-heading {
-  margin-bottom: 22px;
-}
+    .hero-tag {
+      display: inline-block;
+      color: var(--blue);
+      border: 1px solid var(--blue);
+      padding: 6px 15px;
+      border-radius: 20px;
+      margin-bottom: 22px;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
 
-.section-heading h2 {
-  font-size: 22px;
-  margin-bottom: 8px;
-}
+    .container {
+      width: 86%;
+      max-width: 1250px;
+      margin: auto;
+    }
 
-.section-heading p {
-  color: #94a3b8;
-  font-size: 13px;
-}
+    .section {
+      padding: 60px 0;
+    }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-}
+    .section-title {
+      margin-bottom: 10px;
+      font-size: 29px;
+    }
 
-.card {
-  background: #111e32;
-  border: 1px solid #263750;
-  padding: 23px;
-  border-radius: 12px;
-  transition: 0.2s;
-}
+    .section-description {
+      color: var(--muted);
+      margin-bottom: 30px;
+    }
 
-.card:hover {
-  border-color: #38bdf8;
-  transform: translateY(-3px);
-}
+    .department-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 20px;
+    }
 
-.card .icon {
-  font-size: 27px;
-  margin-bottom: 17px;
-}
+    .department-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 23px;
+      transition: 0.25s;
+    }
 
-.card h3 {
-  font-size: 17px;
-  margin-bottom: 12px;
-}
+    .department-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--blue);
+      background: var(--surface-light);
+    }
 
-.card p {
-  color: #9fb0c5;
-  font-size: 13px;
-  line-height: 1.7;
-}
+    .department-number {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: bold;
+    }
 
-.card a {
-  display: inline-block;
-  margin-top: 18px;
-  color: #38bdf8;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: bold;
-}
+    .department-card h3 {
+      font-size: 18px;
+      margin: 12px 0;
+    }
 
-.feature {
-  margin: 10px 6% 40px;
-  padding: 28px;
-  border: 1px solid #1d4262;
-  background: #10243a;
-  border-radius: 12px;
-}
+    .department-card p {
+      color: var(--muted);
+      font-size: 14px;
+      min-height: 65px;
+    }
 
-.feature h2 {
-  color: #38bdf8;
-  margin-bottom: 12px;
-}
+    .department-link {
+      display: inline-block;
+      margin-top: 18px;
+      color: var(--blue);
+      font-weight: bold;
+      font-size: 14px;
+    }
 
-.feature p {
-  color: #b4c3d5;
-  line-height: 1.8;
-  font-size: 14px;
-}
+    .feature {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 55px 7%;
+      text-align: center;
+    }
 
-footer {
-  text-align: center;
-  padding: 30px 15px;
-  color: #71839b;
-  font-size: 12px;
-  border-top: 1px solid #263750;
-}
-/* MECHANICAL SYSTEMS DEPARTMENT */
+    .feature h2 {
+      margin-bottom: 15px;
+    }
 
-.learning {
-  padding: 40px 6%;
-}
+    .feature p {
+      max-width: 800px;
+      margin: auto;
+      color: var(--muted);
+    }
 
-.learning-intro {
-  background: #10243a;
-  border: 1px solid #1d4262;
-  border-radius: 12px;
-  padding: 25px;
-  margin-bottom: 25px;
-}
+    .footer {
+      padding: 30px 7%;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
 
-.learning-intro h2 {
-  color: #38bdf8;
-  margin-bottom: 12px;
-}
+    @media (max-width: 600px) {
+      .hero {
+        padding: 55px 6%;
+      }
 
-.learning-intro p {
-  color: #b4c3d5;
-  line-height: 1.8;
-  font-size: 14px;
-}
+      .container {
+        width: 90%;
+      }
 
-.lesson {
-  background: #111e32;
-  border: 1px solid #263750;
-  border-radius: 12px;
-  padding: 22px;
-  margin-bottom: 16px;
-}
+      .section {
+        padding: 42px 0;
+      }
 
-.lesson h3 {
-  color: #38bdf8;
-  margin-bottom: 12px;
-}
-
-.lesson p, .lesson li {
-  color: #cbd5e1;
-  line-height: 1.8;
-  font-size: 14px;
-}
-
-.lesson ul {
-  padding-left: 20px;
-}
-
-.lesson strong {
-  color: white;
-}
-
-.lesson-number {
-  color: #38bdf8;
-  font-size: 12px;
-  margin-bottom: 10px;
-  letter-spacing: 1px;
-}
-
-</style>
+      .department-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <div class="logo">MECHWISE</div>
-  <div class="header-label">ENGINEERING INTELLIGENCE</div>
-</header>
-
-<section class="hero">
-  <div class="tag">MECHANICAL ENGINEERING KNOWLEDGE PLATFORM</div>
-
-  <h1>Understand Machines.<br>
-  <span>Master Engineering.</span></h1>
-
-  <p>
-    A technical learning environment designed to develop
-    engineering knowledge, practical skills, troubleshooting
-    ability and professional maintenance expertise.
-  </p>
-</section>
-
-<section class="section">
-  <div class="section-heading">
-    <h2>Engineering Departments</h2>
-    <p>Explore your technical learning environment.</p>
-  </div>
-
-  <div class="grid">
-
-    <div class="card">
-      <div class="icon">⚙️</div>
-      <h3>Mechanical Systems</h3>
-      <p>Machine components, mechanical principles, assemblies and operating systems.</p>
-      <a href="lessons/mechanical-systems/module-01.html">Start Learning →</a>
+  <header class="header">
+    <div>
+      <div class="logo">MECHWISE</div>
+      <small>Engineering Knowledge Platform</small>
     </div>
+    <small>Learn • Understand • Maintain • Master</small>
+  </header>
 
-    <div class="card">
-      <div class="icon">🔧</div>
-      <h3>Maintenance & Overhauling</h3>
-      <p>Inspection, preventive maintenance, fault finding, repairs and overhauls.</p>
-      <a href="#maintenance">Explore Department →</a>
-    </div>
-
-    <div class="card">
-      <div class="icon">💧</div>
-      <h3>Hydraulics & Pneumatics</h3>
-      <p>Hydraulic circuits, pneumatic systems, valves, cylinders and troubleshooting.</p>
-      <a href="#hydraulics">Explore Department →</a>
-    </div>
-
-    <div class="card">
-      <div class="icon">🔩</div>
-      <h3>Drives & Power Transmission</h3>
-      <p>Bearings, gearboxes, couplings, belts, chains and shaft alignment.</p>
-      <a href="#drives">Explore Department →</a>
-    </div>
-
-    <div class="card">
-      <div class="icon">📐</div>
-      <h3>Engineering Calculations</h3>
-      <p>Technical mathematics, measurements, formulas and engineering calculations.</p>
-      <a href="#calculations">Explore Department →</a>
-    </div>
-
-    <div class="card">
-      <div class="icon">🎓</div>
-      <h3>Trade Test Preparation</h3>
-      <p>Technical theory, practical knowledge, assessments and examination preparation.</p>
-      <a href="#trade-test">Explore Department →</a>
-    </div>
-
-  </div>
-</section>
-
-<section class="learning" id="mechanical">
-
-  <div class="section-heading">
-    <h2>Mechanical Systems Department</h2>
-    <p>From fundamental principles to industrial mechanical engineering.</p>
-  </div>
-
-  <div class="learning-intro">
-    <h2>Welcome to Mechanical Systems</h2>
+  <section class="hero">
+    <div class="hero-tag">ENGINEERING EDUCATION REDEFINED</div>
+    <h1>Welcome to <span>MECHWISE</span></h1>
     <p>
-      Understand how mechanical machines are designed,
-      assembled, operated and maintained. Develop the
-      knowledge required to work confidently with
-      industrial machinery.
+      Your engineering learning platform covering mechanical engineering,
+      underground mining, mineral processing, smelting, refinery operations
+      and industrial maintenance.
     </p>
-  </div>
+  </section>
 
-  <div class="lesson">
-    <div class="lesson-number">MODULE 01</div>
-    <h3>Introduction to Mechanical Engineering</h3>
-    <p><strong>Learning objectives:</strong></p>
-    <ul>
-      <li>Understand mechanical engineering principles.</li>
-      <li>Identify different types of mechanical systems.</li>
-      <li>Understand force, motion, work and energy.</li>
-      <li>Recognise the importance of mechanical maintenance.</li>
-    </ul>
-  </div>
+  <main class="container">
+    <section class="section" id="departments">
 
-  <div class="lesson">
-    <div class="lesson-number">MODULE 02</div>
-    <h3>Mechanical Components</h3>
-    <p>Study the construction, functions and applications of:</p>
-    <ul>
-      <li>Shafts and keys.</li>
-      <li>Bearings and bushes.</li>
-      <li>Gears and gearboxes.</li>
-      <li>Couplings and fasteners.</li>
-      <li>Springs and seals.</li>
-      <li>Pulleys and belts.</li>
-    </ul>
-  </div>
+      <h2 class="section-title">Engineering Departments</h2>
+      <p class="section-description">
+        Explore 15 specialised departments, from engineering fundamentals
+        to advanced industrial machinery and maintenance.
+      </p>
 
-  <div class="lesson">
-    <div class="lesson-number">MODULE 03</div>
-    <h3>Industrial Machinery</h3>
-    <p>Understand the construction and working principles of:</p>
-    <ul>
-      <li>Centrifugal pumps.</li>
-      <li>Conveyor systems.</li>
-      <li>Ball mills.</li>
-      <li>Industrial fans and blowers.</li>
-      <li>Boilers and auxiliary equipment.</li>
-    </ul>
-  </div>
+      <div class="department-grid">
 
-  <div class="lesson">
-    <div class="lesson-number">MODULE 04</div>
-    <h3>Mechanical Power Transmission</h3>
-    <ul>
-      <li>Gear transmission systems.</li>
-      <li>V-belt and chain drives.</li>
-      <li>Shaft alignment.</li>
-      <li>Coupling systems.</li>
-      <li>Speed and torque relationships.</li>
-    </ul>
-  </div>
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 01</span>
+          <h3>Mechanical Engineering Fundamentals</h3>
+          <p>Engineering principles, mechanics, forces, motion, work and energy.</p>
+          <a class="department-link" href="lessons/mechanical-systems/module-01.html">Start Learning →</a>
+        </article>
 
-  <div class="lesson">
-    <div class="lesson-number">MODULE 05</div>
-    <h3>Mechanical Fault Finding</h3>
-    <ul>
-      <li>Identify abnormal vibration.</li>
-      <li>Investigate overheating bearings.</li>
-      <li>Understand mechanical wear.</li>
-      <li>Identify misalignment and imbalance.</li>
-      <li>Apply systematic troubleshooting.</li>
-    </ul>
-  </div>
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 02</span>
+          <h3>Mechanical Components & Machine Elements</h3>
+          <p>Bearings, seals, shafts, fasteners, couplings and mechanical components.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
 
-</section>
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 03</span>
+          <h3>Underground Mining Machinery</h3>
+          <p>LHD loaders, drilling machines, rock bolters, shaft systems and mine equipment.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
 
-<section class="feature">
-  <h2>Engineering Beyond the Basics</h2>
-  <p>
-    MECHWISE aims to connect theoretical engineering knowledge
-    with real industrial applications. Learn how machines work,
-    why components fail, how faults are diagnosed and how
-    maintenance decisions are made.
-  </p>
-</section>
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 04</span>
+          <h3>Mineral Processing Equipment</h3>
+          <p>Crushers, ball mills, flotation cells, screens, thickeners and slurry systems.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
 
-<footer>
-  MECHWISE © 2026 | ENGINEERING KNOWLEDGE. PRACTICAL EXCELLENCE.
-</footer>
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 05</span>
+          <h3>Smelting Operations & Equipment</h3>
+          <p>Furnaces, converters, tapping systems, slag handling and furnace mechanisms.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 06</span>
+          <h3>Refinery Operations & Equipment</h3>
+          <p>Electrolytic cells, cathode stripping, anode handling, pumps and filtration.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 07</span>
+          <h3>Hydraulics & Pneumatics</h3>
+          <p>Hydraulic circuits, pumps, valves, cylinders, compressors and pneumatic systems.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 08</span>
+          <h3>Drives & Power Transmission</h3>
+          <p>Gearboxes, belts, chains, couplings, gears and power transmission systems.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 09</span>
+          <h3>Electrical & Instrumentation Fundamentals</h3>
+          <p>Electric motors, starters, sensors, transmitters and control systems.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 10</span>
+          <h3>Maintenance & Reliability Engineering</h3>
+          <p>Preventative maintenance, vibration analysis, alignment and failure analysis.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 11</span>
+          <h3>Welding, Fabrication & Machining</h3>
+          <p>Welding processes, workshop machines, fabrication and machining operations.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 12</span>
+          <h3>Engineering Drawings & Calculations</h3>
+          <p>Technical drawings, tolerances, dimensions, formulas and engineering calculations.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 13</span>
+          <h3>Safety, Rigging & Lifting</h3>
+          <p>Industrial safety, lifting equipment, rigging, inspections and safe work practices.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 14</span>
+          <h3>Practical Overhauling & Fault Finding</h3>
+          <p>Machine dismantling, inspections, assembly, troubleshooting and repairs.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+        <article class="department-card">
+          <span class="department-number">DEPARTMENT 15</span>
+          <h3>Trade Test & Professional Development</h3>
+          <p>Artisan assessments, practical exercises, trade test preparation and career development.</p>
+          <a class="department-link" href="#coming-soon">Explore Department →</a>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <section class="feature" id="coming-soon">
+    <h2>Learn Beyond the Textbook</h2>
+    <p>
+      MECHWISE is being developed to include technical drawings,
+      machine photographs, 3D illustrations, interactive learning,
+      practical demonstrations and engineering assessments.
+    </p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 MECHWISE. Engineering Knowledge Without Limits.</p>
+    <p>Built for the next generation of engineering professionals.</p>
+  </footer>
 
 </body>
 </html>
