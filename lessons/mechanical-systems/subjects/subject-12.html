@@ -1,1 +1,156 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subject 12 | Engineering Safety and Maintenance Principles — MECHWISE</title>
+<style>
+:root{--bg:#07111f;--p:#101f32;--p2:#142942;--b:#168cff;--c:#55c8ff;--t:#eaf3ff;--m:#a8bad0;--l:#29415c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.65 Arial}header{padding:28px 6%;background:linear-gradient(120deg,#0c2542,#07111f);border-bottom:1px solid var(--l)}header small{color:var(--c);letter-spacing:2px}h1{font-size:clamp(28px,5vw,43px);line-height:1.15}.muted{color:var(--m)}.layout{display:grid;grid-template-columns:250px 1fr;max-width:1450px;margin:auto}.side{padding:18px;border-right:1px solid var(--l);position:sticky;top:0;height:100vh;overflow:auto}.side a{display:block;padding:7px 9px;color:var(--m);text-decoration:none;font-size:14px}.side a:hover{background:var(--p2);color:white}.side b{display:block;color:var(--c);margin:14px 5px 4px;font-size:12px}main{padding:25px;min-width:0}.card{background:var(--p);border:1px solid var(--l);border-radius:12px;padding:21px;margin-bottom:20px}.card h2{color:var(--c);margin-top:0}.card h3{color:#d9ebff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}.tile{background:var(--p2);padding:15px;border-radius:8px;border:1px solid var(--l)}.formula{background:#06101c;border-left:4px solid var(--b);padding:12px;margin:12px 0;font-family:Consolas,monospace}.warn{background:#302719;border-left:4px solid #ffb84d;padding:13px;margin:14px 0}.note{background:#102b2b;border-left:4px solid #50d6a0;padding:13px;margin:14px 0}figure{background:#081725;padding:12px;border-radius:8px;margin:16px 0}figure img{width:100%;max-height:370px;object-fit:contain;background:white}figcaption{font-size:13px;color:var(--m)}table{width:100%;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid var(--l);padding:9px;min-width:135px;text-align:left}th{background:var(--p2)}.quiz-q{padding:12px 0;border-bottom:1px solid var(--l)}.quiz-q label{display:block;color:var(--m);padding:4px}button{background:var(--b);color:white;border:0;border-radius:7px;padding:12px 18px;cursor:pointer;font-weight:bold}.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:18px 0}.nav a{background:var(--p2);padding:10px 14px;border-radius:7px;text-decoration:none;color:var(--c)}@media(max-width:850px){.layout{display:block}.side{position:relative;height:auto;border:0;border-bottom:1px solid var(--l);display:grid;grid-template-columns:repeat(2,1fr)}.side b{grid-column:1/-1}main{padding:13px}.card{padding:16px}}
+</style>
+</head>
+<body>
+<header><small>MECHWISE • DEPARTMENT 01 • SUBJECT 12</small><h1>Engineering Safety and Maintenance Principles</h1><p>Develop the safety knowledge, maintenance discipline and reliability principles required to maintain industrial machinery in underground mining, mineral processing, smelting and refinery operations.</p></header>
+<div class="layout">
+<aside class="side"><b>Lesson contents</b>
+<a href="#outcomes">Learning outcomes</a><a href="#hazards">Hazards and risk</a><a href="#controls">Hierarchy of controls</a><a href="#isolation">Isolation and LOTO</a><a href="#highrisk">High-risk work</a><a href="#maintenance">Maintenance types</a><a href="#reliability">Reliability measures</a><a href="#condition">Condition monitoring</a><a href="#faultfinding">Fault-finding</a><a href="#planning">Planning and records</a><a href="#workflow">Fitter workflow</a><a href="#calculations">Calculations</a><a href="#quiz">Assessment</a>
+<b>Navigation</b><a href="subject-11.html">← Industrial Machinery</a><a href="../module-01.html">Department 01 overview</a>
+</aside>
+<main>
+<section class="card" id="outcomes"><h2>1. Learning outcomes</h2><ul><li>Identify workplace hazards and assess risk.</li><li>Apply the hierarchy of controls and safe isolation principles.</li><li>Recognise high-risk work activities and their control requirements.</li><li>Distinguish corrective, preventive, predictive and condition-based maintenance.</li><li>Calculate basic reliability, availability, MTBF, MTTR and OEE measures.</li><li>Understand inspection, lubrication, alignment, vibration monitoring and root cause analysis.</li><li>Follow a structured mechanical maintenance workflow.</li></ul></section>
+
+<section class="card" id="hazards"><h2>2. Safety culture, hazards and risk assessment</h2>
+<p>A hazard is something with the potential to cause harm. Risk considers the likelihood of harm and the severity of its consequences. A safe workplace requires everyone to identify hazards, report unsafe conditions and follow approved controls.</p>
+<div class="grid">
+<div class="tile"><b>Mechanical hazards</b><p>Rotating shafts, belts, chains, gears, pinch points, sharp edges and stored mechanical energy.</p></div>
+<div class="tile"><b>Electrical hazards</b><p>Live conductors, damaged cables, unexpected energisation and stored electrical energy.</p></div>
+<div class="tile"><b>Thermal hazards</b><p>Hot furnaces, steam, hot pipes, molten materials and heated components.</p></div>
+<div class="tile"><b>Pressure hazards</b><p>Compressed air, hydraulic systems, steam lines and pressurised vessels.</p></div>
+<div class="tile"><b>Chemical hazards</b><p>Process chemicals, fumes, corrosive substances, dust and harmful gases.</p></div>
+<div class="tile"><b>Work-environment hazards</b><p>Noise, poor lighting, confined spaces, working at heights and underground conditions.</p></div>
+</div>
+<h3>Basic risk assessment sequence</h3><ol><li>Identify the task and work area.</li><li>Identify who may be harmed and how.</li><li>Identify existing controls and assess remaining risk.</li><li>Select additional controls using the hierarchy of controls.</li><li>Communicate the controls to everyone involved.</li><li>Review the assessment if conditions or work scope change.</li></ol>
+<div class="note">Stop and reassess if the actual job differs from the permit, risk assessment or approved work method.</div></section>
+
+<section class="card" id="controls"><h2>3. Hierarchy of controls</h2>
+<p>The hierarchy ranks controls from generally most effective to least effective. PPE is important, but it should not be the only control where stronger controls are reasonably practicable.</p>
+<div class="grid">
+<div class="tile"><b>1. Elimination</b><p>Remove the hazard completely.</p></div>
+<div class="tile"><b>2. Substitution</b><p>Replace a hazardous material or process with a safer alternative.</p></div>
+<div class="tile"><b>3. Engineering controls</b><p>Use physical barriers, guarding, ventilation, interlocks or isolation design.</p></div>
+<div class="tile"><b>4. Administrative controls</b><p>Use procedures, training, permits, signage, supervision and restricted access.</p></div>
+<div class="tile"><b>5. PPE</b><p>Use appropriate personal protective equipment for remaining risks.</p></div>
+</div>
+</section>
+
+<section class="card" id="isolation"><h2>4. Lockout/tagout and zero-energy verification</h2>
+<p>Isolation prevents unexpected release of hazardous energy while work is being carried out. Energy sources may include electrical, mechanical, hydraulic, pneumatic, gravitational, thermal, chemical and stored process pressure.</p>
+<h3>General isolation principles</h3><ol><li>Identify the equipment and all energy sources using approved documentation.</li><li>Inform affected personnel and obtain the required authorisation.</li><li>Shut down the equipment using the approved procedure.</li><li>Isolate every relevant energy source at the designated isolation points.</li><li>Apply personal locks, tags and group-isolation arrangements according to site rules.</li><li>Release or restrain stored energy using approved procedures.</li><li>Verify isolation using the authorised test method, including try-start where specified and safe.</li><li>Confirm a safe zero-energy condition before work begins.</li><li>Maintain control of locks and isolation status throughout the job.</li><li>Before returning equipment to service, account for personnel and tools, reinstall guards and follow the formal handback procedure.</li></ol>
+<div class="warn"><b>Critical:</b> A stop button is not an energy-isolating device. Never assume a machine is safe because it has stopped. Never remove another person's lock. Site-specific isolation procedures and legal requirements take precedence over this general learning summary.</div>
+</section>
+
+<section class="card" id="highrisk"><h2>5. High-risk maintenance activities</h2>
+<div class="grid">
+<div class="tile"><h3>Confined spaces</h3><p>Require a formal assessment, authorisation, atmospheric testing, ventilation, communication, standby and rescue arrangements as applicable.</p></div>
+<div class="tile"><h3>Working at heights</h3><p>Use approved access systems, fall prevention or protection, inspected equipment and rescue arrangements.</p></div>
+<div class="tile"><h3>Lifting and rigging</h3><p>Use approved lifting plans, certified equipment, competent personnel, load control and exclusion zones.</p></div>
+<div class="tile"><h3>Hot work</h3><p>Control ignition sources, combustibles, gas risks, fire protection and required permits and monitoring.</p></div>
+<div class="tile"><h3>Pressure systems</h3><p>Isolate, depressurise and verify safe conditions before opening. Use approved pressure-system procedures.</p></div>
+<div class="tile"><h3>Rotating machinery</h3><p>Control entanglement and contact risks with isolation, guards and safe work arrangements.</p></div>
+<div class="tile"><h3>Chemical work</h3><p>Use safety data sheets, compatible PPE, handling procedures, spill controls and emergency arrangements.</p></div>
+<div class="tile"><h3>Furnace work</h3><p>Control heat, molten material, process gas, cooling systems and stored thermal energy under site-specific procedures.</p></div>
+<div class="tile"><h3>Underground mine work</h3><p>Consider ground conditions, ventilation, mobile machinery, restricted access, water, communication and emergency arrangements.</p></div>
+</div>
+<figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Personal%20protective%20equipment.jpg" alt="Personal protective equipment" onerror="this.style.display='none'"><figcaption>PPE image reference. See <a href="https://commons.wikimedia.org/wiki/Category:Personal_protective_equipment" target="_blank" rel="noopener">PPE photographs</a>. Select PPE based on the actual hazard assessment and site rules.</figcaption></figure>
+</section>
+
+<section class="card" id="maintenance"><h2>6. Types of maintenance</h2>
+<div class="grid">
+<div class="tile"><b>Corrective maintenance</b><p>Repairing a fault after it has been identified. It may be planned or unplanned.</p></div>
+<div class="tile"><b>Breakdown maintenance</b><p>Repair after equipment has failed and stopped performing its required function.</p></div>
+<div class="tile"><b>Preventive maintenance</b><p>Scheduled work at defined time or usage intervals to reduce the likelihood of failure.</p></div>
+<div class="tile"><b>Predictive maintenance</b><p>Uses condition data and analysis to estimate developing faults and plan intervention.</p></div>
+<div class="tile"><b>Condition-based maintenance</b><p>Maintenance is triggered when monitored condition reaches a defined threshold.</p></div>
+<div class="tile"><b>Shutdown maintenance</b><p>Planned work carried out during an approved outage or shutdown window.</p></div>
+</div>
+<h3>Examples in a plant</h3><ul><li>Replacing a damaged conveyor idler after inspection: corrective maintenance.</li><li>Changing lubricant according to an approved schedule: preventive maintenance.</li><li>Investigating a rising bearing vibration trend: predictive or condition-based maintenance.</li><li>Overhauling a pump during a planned plant outage: shutdown maintenance.</li></ul>
+</section>
+
+<section class="card" id="reliability"><h2>7. Reliability, availability and maintainability</h2>
+<p>Reliability is the ability of equipment to perform its required function for a stated period under stated conditions. Availability describes the proportion of time equipment is capable of operating when required. Maintainability describes how readily it can be restored after failure.</p>
+<div class="formula">MTBF = Total operating time ÷ Number of failures</div>
+<div class="formula">MTTR = Total repair time ÷ Number of repairs</div>
+<div class="formula">Availability = MTBF ÷ (MTBF + MTTR) × 100%</div>
+<p>These simple formulas assume the relevant operating and repair-time definitions are consistent. Real site reporting may use planned time, downtime categories and other adjustments.</p>
+<h3>Overall equipment effectiveness (OEE)</h3>
+<div class="formula">OEE = Availability × Performance × Quality</div>
+<p>Use the three factors as decimals when multiplying, then convert the result to a percentage. Availability measures operating time compared with planned production time; performance compares actual output rate with the ideal rate; quality compares good output with total output.</p>
+</section>
+
+<section class="card" id="condition"><h2>8. Condition monitoring and inspection</h2>
+<div class="grid">
+<div class="tile"><b>Vibration analysis</b><p>Can help identify imbalance, misalignment, looseness, bearing defects and gear-related problems.</p></div>
+<div class="tile"><b>Thermography</b><p>Uses infrared temperature patterns to identify abnormal heating, subject to correct measurement conditions.</p></div>
+<div class="tile"><b>Ultrasonic inspection</b><p>Can detect certain leaks, bearing lubrication conditions and other high-frequency phenomena.</p></div>
+<div class="tile"><b>Oil analysis</b><p>Can reveal contamination, wear particles, lubricant degradation and other changes.</p></div>
+<div class="tile"><b>Visual inspection</b><p>Identifies leakage, cracks, corrosion, loose fasteners, damage and abnormal operating conditions.</p></div>
+<div class="tile"><b>NDT</b><p>Non-destructive testing methods can inspect materials without damaging the component, using qualified procedures and personnel.</p></div>
+</div>
+<h3>Mechanical inspection points</h3><ul><li><b>Pumps:</b> leakage, pressure/flow trend, vibration, bearing temperature, coupling condition and lubrication.</li><li><b>Gearboxes:</b> oil condition and level, leakage, noise, vibration, temperature and mounting condition.</li><li><b>Conveyors:</b> belt tracking, idlers, pulleys, guards, take-up, drive and structural condition.</li><li><b>Boilers:</b> feedwater equipment, pumps, fans, valves and pressure-system inspections by authorised personnel.</li><li><b>Ball mills:</b> lubrication system, bearing temperature, vibration, gear condition, liners and fasteners.</li></ul>
+</section>
+
+<section class="card" id="faultfinding"><h2>9. Fault-finding and root cause analysis</h2>
+<p>Fault-finding is a structured process of identifying the cause of a problem rather than simply treating its symptom.</p>
+<h3>Basic fault-finding method</h3><ol><li>Confirm the reported symptom and operating conditions.</li><li>Check machine history, alarms, trends and previous maintenance records.</li><li>Identify possible causes using the equipment's design and process information.</li><li>Assess risk and isolate equipment before intrusive inspection.</li><li>Collect evidence through approved measurements and inspections.</li><li>Identify the most likely cause and verify it.</li><li>Correct the fault using approved parts and procedures.</li><li>Test safely, document results and monitor performance.</li></ol>
+<h3>Five Whys</h3><p>Ask why the failure happened, then why that cause occurred, continuing until the underlying system or process cause is identified. The method should be evidence-based, not used to blame an individual.</p>
+<h3>Fishbone analysis</h3><p>Group possible causes into categories such as machine, method, material, measurement, people and environment. Investigate each relevant category.</p>
+<div class="note"><b>Example:</b> A pump has low flow. Possible areas to investigate include suction conditions, blockage, air ingress, speed, impeller condition, valve position, system resistance and measurement accuracy. Do not assume the pump itself is defective before checking the whole system.</div>
+</section>
+
+<section class="card" id="planning"><h2>10. Maintenance planning, work orders and documentation</h2>
+<p>Good maintenance requires more than completing a repair. Work must be planned, controlled, recorded and handed over.</p>
+<ul><li><b>Work order:</b> describes the asset, task, priority, scope and required resources.</li><li><b>Job card:</b> records work steps, measurements, parts used, labour and findings.</li><li><b>CMMS:</b> computerised maintenance management system used to manage assets, work orders, schedules, spares and history.</li><li><b>Spare parts:</b> must be correctly identified, specified, stored and traceable where required.</li><li><b>Maintenance history:</b> supports repeat-failure analysis and future planning.</li><li><b>Handover:</b> communicates completed work, outstanding defects, isolations and operating restrictions.</li></ul>
+<h3>What a good maintenance record includes</h3><ul><li>Equipment tag and location.</li><li>Date, work order and personnel.</li><li>Fault description and observed evidence.</li><li>Measurements before and after repair.</li><li>Parts and lubricants used.</li><li>Alignment, clearance and torque information where applicable.</li><li>Test results, remaining defects and handover status.</li></ul>
+</section>
+
+<section class="card" id="workflow"><h2>11. The mechanical fitter's maintenance workflow</h2>
+<ol><li><b>Receive the job:</b> understand the work order and plant condition.</li><li><b>Prepare:</b> drawings, manuals, tools, spares, permits, PPE and lifting equipment.</li><li><b>Make safe:</b> isolate, lock out, release stored energy and verify zero energy.</li><li><b>Inspect:</b> examine the equipment and record the original condition.</li><li><b>Repair:</b> replace or repair components using correct procedures and specifications.</li><li><b>Verify:</b> check clearances, fits, alignment, lubrication, fasteners and guards.</li><li><b>Test:</b> complete authorised inspections and controlled functional testing.</li><li><b>Hand over:</b> communicate the status and complete maintenance records.</li></ol>
+<div class="warn">The equipment must not be returned to operation until the responsible authority has confirmed that the work area is clear, personnel are safe, guards are restored and the approved return-to-service process is complete.</div>
+</section>
+
+<section class="card" id="calculations"><h2>12. Worked reliability calculations</h2>
+<h3>Example 1 — MTBF</h3><p>A machine operates for 600 hours and experiences 3 failures.</p><div class="formula">MTBF = 600 ÷ 3 = 200 operating hours</div>
+<h3>Example 2 — MTTR</h3><p>Total repair time for those failures is 15 hours.</p><div class="formula">MTTR = 15 ÷ 3 = 5 hours</div>
+<h3>Example 3 — Availability</h3><div class="formula">Availability = 200 ÷ (200 + 5) × 100 = 97.56%</div>
+<h3>Example 4 — OEE</h3><p>Availability = 90%, performance = 95%, quality = 98%.</p><div class="formula">OEE = 0.90 × 0.95 × 0.98 × 100 = 83.79%</div>
+<h3>Example 5 — Downtime</h3><p>A machine was planned to operate for 10 hours but was unavailable for 1.5 hours.</p><div class="formula">Operating time = 10 − 1.5 = 8.5 hours<br>Time availability = 8.5 ÷ 10 × 100 = 85%</div>
+</section>
+
+<section class="card" id="quiz"><h2>13. Knowledge assessment</h2><p class="muted">Choose one answer for each question.</p><form><div id="qs"></div><button type="button" onclick="mark()">Mark my answers</button><p id="result" aria-live="polite"></p></form></section>
+<div class="nav"><a href="subject-11.html">← Introduction to Industrial Machinery</a><a href="../module-01.html">Return to Department 01 →</a></div>
+</main></div>
+<script>
+const data=[
+["What is a hazard?",["Something with potential to cause harm","A completed maintenance job","A machine's serial number"],0],
+["Which control is generally highest in the hierarchy?",["Elimination","PPE","Warning signs"],0],
+["Is a stop button an energy-isolating device?",["Yes, always","No","Only on pumps"],1],
+["What must happen before intrusive maintenance?",["Approved isolation and zero-energy verification","Only tell the operator","Remove the machine guard while running"],0],
+["What does LOTO stand for?",["Lockout/tagout","Lift-off/take-over","Level-operation/turn-on"],0],
+["Which is a form of stored energy?",["Trapped hydraulic pressure","A clean workshop floor","A completed job card"],0],
+["What is preventive maintenance?",["Scheduled maintenance intended to reduce failure likelihood","Repair only after a breakdown","Ignoring inspection results"],0],
+["What is condition-based maintenance?",["Maintenance triggered by monitored equipment condition","Maintenance performed only every decade","Maintenance without inspection"],0],
+["What does MTBF measure?",["Mean time between failures","Maximum torque before failure","Mean temperature before flow"],0],
+["What does MTTR measure?",["Mean time to repair","Maximum time to run","Mean torque to rotate"],0],
+["What is the availability formula used in this lesson?",["MTBF ÷ (MTBF + MTTR)","MTTR ÷ MTBF","MTBF × MTTR"],0],
+["What are the three OEE factors?",["Availability, performance and quality","Speed, torque and pressure","Cost, labour and stock"],0],
+["What can vibration analysis help identify?",["Misalignment and bearing problems","Chemical concentration only","Electrical tariff"],0],
+["What is thermography used for?",["Detecting temperature patterns","Measuring thread pitch","Checking shaft length"],0],
+["What is the purpose of root cause analysis?",["Identify underlying causes of failure","Find someone to blame","Replace parts without investigation"],0],
+["What does a CMMS help manage?",["Maintenance assets and work orders","Only employee attendance","Only machine speed"],0],
+["What should be recorded after maintenance?",["Work performed, parts, measurements and test results","Only the fitter's name","Nothing if the machine runs"],0],
+["What must be checked before returning equipment to service?",["Personnel clear, guards restored and formal handback completed","Only the start button","Only the motor colour"],0]
+];
+const box=document.getElementById("qs");data.forEach((q,i)=>{let d=document.createElement("div");d.className="quiz-q";d.innerHTML="<b>"+(i+1)+". "+q[0]+"</b>"+q[1].map((v,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+v+"</label>").join("");box.appendChild(d)});
+function mark(){let n=0;data.forEach((q,i)=>{let a=document.querySelector('input[name="q'+i+'"]:checked');if(a&&+a.value===q[2])n++});document.getElementById("result").textContent="Score: "+n+"/"+data.length+". "+(n>=15?"Excellent.":n>=12?"Good work — revise the topics you missed.":"Review the safety and maintenance principles and try again.");}
+</script>
+</body></html>
+
