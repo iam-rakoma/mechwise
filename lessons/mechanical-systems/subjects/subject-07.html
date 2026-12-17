@@ -3,97 +3,66 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Subject 07 | Workshop Practice and Tools — MECHWISE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subject 07 | Basic Fluid Mechanics | MECHWISE</title>
 <style>
-:root{
---bg:#07111f;--panel:#101e30;--panel2:#15263a;
---blue:#168bff;--cyan:#36c5ef;--white:#eef5ff;
---muted:#a6b6ca;--line:#29415d;--green:#42d6a4;
-}
+:root{--bg:#07111f;--panel:#101f32;--panel2:#172b42;--blue:#168bff;--cyan:#43c9ed;--white:#edf5ff;--muted:#a9bbd0;--line:#2b4562;--orange:#f5a05a}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--white);
-font-family:Arial,Helvetica,sans-serif;line-height:1.7}
-header{background:linear-gradient(120deg,#07111f,#102e50);
-padding:35px 20px;border-bottom:1px solid var(--line)}
-.header-inner{max-width:1150px;margin:auto}
-.brand{color:var(--cyan);font-weight:bold;letter-spacing:4px}
-header h1{font-size:clamp(27px,5vw,43px);line-height:1.2;margin:12px 0}
-header p{color:var(--muted);max-width:780px}
-nav{background:#0c1929;padding:12px 20px;border-bottom:1px solid var(--line)}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.75}
+header{padding:36px 20px;background:linear-gradient(120deg,#07111f,#12395c);border-bottom:1px solid var(--line)}
+.wrap{max-width:1180px;margin:auto}
+.brand{color:var(--cyan);letter-spacing:4px;font-weight:bold}
+header h1{font-size:clamp(28px,5vw,44px);line-height:1.2}
+header p{color:var(--muted);max-width:850px}
+nav{padding:13px 20px;background:#0c1929;border-bottom:1px solid var(--line)}
 nav a{color:var(--cyan);text-decoration:none;margin-right:18px;font-size:13px}
-.layout{max-width:1150px;margin:auto;padding:24px 18px;
-display:grid;grid-template-columns:240px minmax(0,1fr);gap:25px}
-.sidebar{align-self:start;position:sticky;top:15px;background:var(--panel);
-border:1px solid var(--line);border-radius:12px;padding:17px}
-.sidebar h3{color:var(--cyan);font-size:14px}
-.sidebar a{display:block;color:var(--muted);text-decoration:none;
-padding:7px 0;font-size:13px;border-bottom:1px solid #20334a}
-.sidebar a:hover{color:white}
+.layout{max-width:1180px;margin:auto;padding:22px 17px;display:grid;grid-template-columns:245px 1fr;gap:22px}
+aside{position:sticky;top:12px;align-self:start;background:var(--panel);padding:16px;border:1px solid var(--line);border-radius:12px}
+aside a{display:block;color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:1px solid #20354d;font-size:13px}
+aside a:hover{color:var(--cyan)}
 main{min-width:0}
-section{background:var(--panel);border:1px solid var(--line);
-border-radius:13px;padding:24px;margin-bottom:22px}
-h2{color:var(--cyan);font-size:23px;margin-top:0}
-h3{color:#d7eaff;margin-top:25px}
-h4{color:var(--cyan);margin-bottom:5px}
-p,li{color:#d1dceb}
-.muted,.caption{color:var(--muted)}
-.caption{font-size:12px;margin-top:7px}
-.photo{width:100%;height:auto;max-height:480px;object-fit:contain;
-background:#e8edf3;border-radius:9px;border:1px solid var(--line)}
-.figure{margin:20px 0;background:#0a1727;padding:13px;
-border:1px solid var(--line);border-radius:10px}
-.figure img{display:block;margin:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.card{background:var(--panel2);border:1px solid var(--line);
-border-radius:10px;padding:15px}
+section{background:var(--panel);padding:23px;border:1px solid var(--line);border-radius:13px;margin-bottom:20px}
+h2{color:var(--cyan);margin-top:0;font-size:24px}
+h3{color:#dceaff;margin-top:24px}
+h4{color:var(--cyan)}
+p,li{color:#d1deec}
+.caption,.muted{color:var(--muted)}
+.figure{background:#091725;padding:13px;border:1px solid var(--line);border-radius:10px;margin:20px 0}
+.figure img{width:100%;max-height:470px;object-fit:contain;background:#edf2f6;border-radius:7px}
+.caption{font-size:12px;margin-top:8px}
+.figure a{color:var(--cyan);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.card{background:var(--panel2);padding:15px;border:1px solid var(--line);border-radius:9px}
 .card h3{margin-top:0}
-.callout{background:#102b42;border-left:4px solid var(--blue);
-padding:14px 17px;border-radius:6px;margin:18px 0}
-.warning{background:#38251b;border-left:4px solid #f0a34a;
-padding:14px 17px;border-radius:6px;margin:18px 0}
-.good{background:#102e2b;border-left:4px solid var(--green);
-padding:14px 17px;border-radius:6px;margin:18px 0}
-.formula{background:#071522;padding:15px;border-radius:8px;
-border:1px solid var(--line);font-family:monospace;color:#80d8ff;
-font-size:16px;overflow-wrap:anywhere}
+.formula{background:#061522;border:1px solid #25435e;padding:14px;border-radius:8px;color:#79d8ff;font-family:monospace;font-size:16px;overflow-wrap:anywhere}
+.callout{background:#102b43;border-left:4px solid var(--blue);padding:14px;margin:18px 0;border-radius:6px}
+.warning{background:#39261a;border-left:4px solid var(--orange);padding:14px;margin:18px 0;border-radius:6px}
 table{width:100%;border-collapse:collapse;margin:15px 0;font-size:14px}
-th,td{padding:11px;border:1px solid var(--line);text-align:left}
-th{background:#18324e;color:var(--cyan)}
-td{color:#d1dceb}
-.diagram{width:100%;height:auto;background:#f5f8fc;border-radius:8px}
-.diagram text{font-family:Arial,sans-serif;fill:#15283d}
-.diagram .line{stroke:#15283d;stroke-width:3;fill:none}
-.diagram .blue{stroke:#087bd4;stroke-width:4;fill:none}
-.diagram .part{fill:#d5e7f5;stroke:#15283d;stroke-width:2}
-.quiz-question{padding:13px;margin:12px 0;background:#0b1929;
-border-radius:8px;border:1px solid var(--line)}
-.quiz-question label{display:block;color:#d1dceb;margin:7px 0;cursor:pointer}
-button{background:var(--blue);border:0;color:white;padding:12px 20px;
-border-radius:7px;font-weight:bold;cursor:pointer}
-button:hover{background:#086dcc}
-.result{font-weight:bold;color:var(--green);margin-top:15px}
-footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--line)}
-@media(max-width:800px){
-.layout{grid-template-columns:1fr}
-.sidebar{position:relative;top:0}
-.sidebar nav{columns:2}
-section{padding:17px}
-}
+td,th{padding:10px;border:1px solid var(--line);text-align:left}
+th{background:#183652;color:var(--cyan)}
+.diagram{width:100%;height:auto;background:#f3f7fb;border-radius:8px;margin:12px 0}
+.diagram text{font-family:Arial,sans-serif;fill:#152c42}
+.diagram .line{stroke:#152c42;stroke-width:3;fill:none}
+.diagram .flow{stroke:#087bd4;stroke-width:5;fill:none}
+.diagram .hot{stroke:#e65c32;stroke-width:4;fill:none}
+.diagram .part{fill:#dceaf5;stroke:#152c42;stroke-width:2}
+.quiz{background:#0b1a2a;padding:13px;margin:12px 0;border-radius:8px}
+.quiz label{display:block;color:#d2dfed;margin:7px 0}
+button{background:var(--blue);color:white;border:0;padding:12px 20px;border-radius:7px;font-weight:bold;cursor:pointer}
+.result{color:#5fe1b1;font-weight:bold;margin-top:15px}
+footer{text-align:center;color:var(--muted);padding:30px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}aside{position:relative}section{padding:17px}}
 </style>
 </head>
 <body>
 
 <header>
-<div class="header-inner">
+<div class="wrap">
 <div class="brand">MECHWISE ENGINEERING ACADEMY</div>
-<h1>07. Workshop Practice and Tools</h1>
-<p>Develop practical workshop knowledge, learn to select and use engineering tools,
-measure components accurately, perform fitting operations and work safely in an
-industrial maintenance environment.</p>
-<p><strong>Department:</strong> Mechanical Engineering Fundamentals |
-<strong>Level:</strong> Foundation to Artisan Development</p>
+<h1>07. Basic Fluid Mechanics</h1>
+<p>Understand liquids, gases, fluid properties, pressure, flow, pipelines,
+hydraulic systems, centrifugal pumps and industrial fluid handling.</p>
+<p><strong>Department 01:</strong> Mechanical Engineering Fundamentals</p>
 </div>
 </header>
 
@@ -105,771 +74,796 @@ industrial maintenance environment.</p>
 </nav>
 
 <div class="layout">
-
-<aside class="sidebar">
+<aside>
 <h3>LESSON CONTENTS</h3>
 <a href="#intro">1. Introduction</a>
-<a href="#safety">2. Workshop Safety</a>
-<a href="#handtools">3. Hand Tools</a>
-<a href="#measuring">4. Measuring Instruments</a>
-<a href="#marking">5. Marking Out</a>
-<a href="#bench">6. Bench Work</a>
-<a href="#cutting">7. Cutting and Filing</a>
-<a href="#drilling">8. Drilling and Tapping</a>
-<a href="#grinding">9. Grinding</a>
-<a href="#machines">10. Workshop Machines</a>
-<a href="#toolcare">11. Tool Inspection and Care</a>
-<a href="#industrial">12. Industrial Applications</a>
-<a href="#practical">13. Practical Exercises</a>
-<a href="#faults">14. Fault Identification</a>
-<a href="#assessment">15. Assessment</a>
+<a href="#fluids">2. Liquids and Gases</a>
+<a href="#properties">3. Fluid Properties</a>
+<a href="#pressure">4. Pressure</a>
+<a href="#hydrostatics">5. Hydrostatics</a>
+<a href="#flow">6. Fluid Flow</a>
+<a href="#continuity">7. Continuity Equation</a>
+<a href="#bernoulli">8. Bernoulli Principle</a>
+<a href="#losses">9. Flow Resistance</a>
+<a href="#pipes">10. Pipe Systems</a>
+<a href="#pumps">11. Centrifugal Pumps</a>
+<a href="#pumpcurves">12. Pump Performance</a>
+<a href="#hydraulics">13. Hydraulic Systems</a>
+<a href="#pneumatics">14. Pneumatics</a>
+<a href="#calculations">15. Calculations</a>
+<a href="#industry">16. Industrial Applications</a>
+<a href="#assessment">17. Assessment</a>
 </aside>
 
 <main>
 
 <section id="intro">
-<h2>1. Introduction to Workshop Practice</h2>
-<p>A mechanical workshop is where engineering theory becomes practical work.
-Mechanical fitters use hand tools, measuring instruments, workshop machines and
-specialised equipment to manufacture, assemble, inspect, repair and maintain
-mechanical components.</p>
+<h2>1. Introduction to Fluid Mechanics</h2>
+<p>Fluid mechanics is the branch of engineering that studies liquids and gases
+at rest and in motion. It explains how fluids behave under pressure, how they
+flow through pipes and how machines transfer energy to fluids.</p>
+
+<p>Fluid mechanics is essential for mechanical fitters working with pumps,
+pipelines, hydraulic equipment, pneumatic systems, compressors and industrial
+process equipment.</p>
 
 <div class="figure">
-<img class="photo"
-src="https://commons.wikimedia.org/wiki/Special:FilePath/Close-up_of_the_tools_in_a_workshop_sorted_by_size.jpg"
-alt="Real workshop hand tools arranged by size">
-<div class="caption">Real workshop photograph: hand tools arranged in a workshop.
-Source: Wikimedia Commons, Shixart1985.</div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Centrifugal_pump.jpg"
+alt="Centrifugal industrial pump" onerror="this.style.display='none'">
+<p class="caption">Centrifugal pump photograph reference. Source: Wikimedia Commons.</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Centrifugal_pumps" target="_blank">View centrifugal pump photographs</a>
 </div>
 
 <h3>Learning outcomes</h3>
-<p>After completing this subject, you should be able to:</p>
 <ul>
-<li>Identify common workshop tools and explain their applications.</li>
-<li>Select suitable tools for mechanical fitting operations.</li>
-<li>Use measuring instruments correctly and understand measurement accuracy.</li>
-<li>Perform marking out, cutting, filing, drilling and tapping operations.</li>
-<li>Understand the basic operation of common workshop machines.</li>
-<li>Apply workshop safety and correct housekeeping procedures.</li>
-<li>Inspect tools and recognise damaged or unsuitable equipment.</li>
-<li>Relate workshop operations to pumps, gearboxes, conveyors and industrial machinery.</li>
+<li>Differentiate liquids from gases.</li>
+<li>Explain density, viscosity and specific gravity.</li>
+<li>Calculate pressure and hydrostatic pressure.</li>
+<li>Understand flow rate and fluid velocity.</li>
+<li>Apply the continuity equation.</li>
+<li>Understand Bernoulli's principle.</li>
+<li>Identify friction and minor losses in pipelines.</li>
+<li>Understand centrifugal pump construction and operation.</li>
+<li>Explain basic hydraulic and pneumatic systems.</li>
+<li>Perform practical industrial fluid calculations.</li>
 </ul>
-
-<div class="callout">
-<strong>Mechanical fitter's principle:</strong> Correct tool selection, accurate
-measurement and safe working procedures are essential for reliable maintenance.
-</div>
 </section>
 
-<section id="safety">
-<h2>2. Workshop Safety and Housekeeping</h2>
-<p>Workshop operations involve rotating machinery, sharp edges, heavy components,
-electrical equipment, hot surfaces, noise and abrasive materials. A small mistake
-can cause serious injury.</p>
+<section id="fluids">
+<h2>2. Understanding Liquids and Gases</h2>
+<p>A fluid is a substance that continuously deforms when subjected to shear
+stress. Fluids include liquids and gases.</p>
 
-<h3>2.1 Personal protective equipment</h3>
 <div class="grid">
-<div class="card"><h3>Safety boots</h3><p>Protect feet against falling components, sharp objects and workshop hazards.</p></div>
-<div class="card"><h3>Safety glasses</h3><p>Protect eyes against flying particles, chips and dust.</p></div>
-<div class="card"><h3>Hearing protection</h3><p>Reduces exposure to excessive workshop noise.</p></div>
-<div class="card"><h3>Overalls</h3><p>Protect the body against dirt, minor abrasion and workplace contamination.</p></div>
-<div class="card"><h3>Face shield</h3><p>Provides additional facial protection during approved grinding operations.</p></div>
-<div class="card"><h3>Suitable gloves</h3><p>Protect hands during suitable handling tasks when risk assessment permits.</p></div>
+<div class="card">
+<h3>Liquids</h3>
+<ul>
+<li>Have a relatively fixed volume.</li>
+<li>Take the shape of their container.</li>
+<li>Are generally difficult to compress.</li>
+<li>Can develop a free surface.</li>
+<li>Examples: water, oil and process slurry.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Gases</h3>
+<ul>
+<li>Expand to fill available space.</li>
+<li>Are readily compressible.</li>
+<li>Do not have a fixed volume.</li>
+<li>Can be stored under pressure.</li>
+<li>Examples: air, nitrogen and steam.</li>
+</ul>
+</div>
 </div>
 
-<h3>2.2 General workshop rules</h3>
+<h3>Fluid applications in industry</h3>
 <ul>
-<li>Keep floors, walkways and emergency exits clear.</li>
-<li>Use the correct tool for the operation.</li>
-<li>Inspect tools before use.</li>
-<li>Secure workpieces properly.</li>
-<li>Never operate equipment without the required training and authorisation.</li>
-<li>Do not remove machine guards.</li>
-<li>Report damaged tools, cables, guards and equipment.</li>
-<li>Clean oil and grease spills immediately using approved procedures.</li>
-<li>Return tools to their designated storage locations.</li>
+<li>Water pumping and dewatering.</li>
+<li>Slurry transportation in mineral processing.</li>
+<li>Hydraulic cylinders and motors.</li>
+<li>Compressed-air tools and controls.</li>
+<li>Cooling-water circulation.</li>
+<li>Lubrication and oil circulation.</li>
+<li>Steam distribution.</li>
 </ul>
+</section>
+
+<section id="properties">
+<h2>3. Properties of Fluids</h2>
+
+<h3>3.1 Density</h3>
+<p>Density is the mass of a substance per unit volume.</p>
+<div class="formula">ρ = m / V</div>
+<p>Where ρ is density in kg/m³, m is mass in kg and V is volume in m³.</p>
+<p><strong>Example:</strong> A liquid has a mass of 200 kg and occupies
+0.25 m³.</p>
+<div class="formula">ρ = 200 / 0.25 = 800 kg/m³</div>
+
+<h3>3.2 Specific gravity</h3>
+<p>Specific gravity is the ratio of the density of a substance to the density
+of a reference substance. For liquids, water is commonly used.</p>
+<div class="formula">SG = Density of liquid / Density of water</div>
+<p>Specific gravity has no unit.</p>
+
+<h3>3.3 Viscosity</h3>
+<p>Viscosity describes a fluid's resistance to flow or deformation.</p>
+<div class="grid">
+<div class="card"><h3>High viscosity</h3><p>Thicker fluid that resists movement more strongly, such as heavy oil.</p></div>
+<div class="card"><h3>Low viscosity</h3><p>Fluid that flows more easily, such as water compared with heavy oil.</p></div>
+</div>
+
+<div class="figure">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Viscosity.svg"
+alt="Viscosity diagram" onerror="this.style.display='none'">
+<p class="caption">Viscosity illustration reference.</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Viscosity" target="_blank">View viscosity diagrams</a>
+</div>
+
+<h3>3.4 Dynamic and kinematic viscosity</h3>
+<div class="formula">
+Dynamic viscosity: μ
+<br>
+Kinematic viscosity: ν = μ / ρ
+</div>
+<p>Dynamic viscosity is measured in Pa·s. Kinematic viscosity is measured
+in m²/s.</p>
+
+<h3>3.5 Compressibility</h3>
+<p>Compressibility describes how much a fluid's volume changes when pressure
+changes. Gases are generally much more compressible than liquids.</p>
+
+<h3>3.6 Temperature effects</h3>
+<p>For many liquids, viscosity decreases as temperature increases. For gases,
+viscosity generally increases with temperature. Always use the manufacturer's
+fluid data for actual equipment selection.</p>
+</section>
+
+<section id="pressure">
+<h2>4. Fluid Pressure</h2>
+<p>Pressure is the force exerted perpendicular to a surface per unit area.</p>
+<div class="formula">P = F / A</div>
+<p>SI unit: Pascal (Pa), where 1 Pa = 1 N/m².</p>
+
+<h3>Pressure units</h3>
+<table>
+<tr><th>Unit</th><th>Relationship</th></tr>
+<tr><td>1 kPa</td><td>1,000 Pa</td></tr>
+<tr><td>1 MPa</td><td>1,000,000 Pa</td></tr>
+<tr><td>1 bar</td><td>100,000 Pa</td></tr>
+<tr><td>1 atmosphere</td><td>Approximately 101,325 Pa</td></tr>
+</table>
+
+<h3>Example: Pressure calculation</h3>
+<p>A force of 2,000 N acts on an area of 0.05 m².</p>
+<div class="formula">
+P = 2000 / 0.05
+<br>
+P = 40,000 Pa = 40 kPa
+</div>
+
+<h3>Atmospheric, gauge and absolute pressure</h3>
+<ul>
+<li><strong>Atmospheric pressure:</strong> Pressure exerted by the surrounding atmosphere.</li>
+<li><strong>Gauge pressure:</strong> Pressure measured relative to atmospheric pressure.</li>
+<li><strong>Absolute pressure:</strong> Pressure measured relative to a perfect vacuum.</li>
+</ul>
+<div class="formula">Absolute pressure = Gauge pressure + Atmospheric pressure</div>
 
 <div class="warning">
-<strong>Important rotating machinery warning:</strong> Do not wear gloves near
-exposed rotating spindles, drills, lathes or similar equipment. Gloves can become
-caught and pull hands into machinery. Follow the machine's risk assessment and
-site safety procedure.
+Always distinguish gauge pressure from absolute pressure. Gas-law calculations
+and many thermodynamic equations require absolute pressure.
 </div>
-
-<h3>2.3 Lockout and isolation</h3>
-<p>Before maintenance or repair work on machinery, identify all energy sources and
-follow the authorised isolation and lockout/tagout procedure.</p>
-<ol>
-<li>Identify electrical, mechanical, hydraulic, pneumatic and stored energy sources.</li>
-<li>Notify affected personnel and obtain authorisation.</li>
-<li>Shut down equipment using the approved procedure.</li>
-<li>Isolate and lock out the relevant energy sources.</li>
-<li>Release or restrain stored energy safely.</li>
-<li>Verify the equipment is in a safe zero-energy state before work begins.</li>
-</ol>
-<div class="callout">Never assume a machine is safe merely because its motor has stopped.</div>
 </section>
 
-<section id="handtools">
-<h2>3. Hand Tools and Their Applications</h2>
-<p>Hand tools are manually operated tools used for loosening, tightening, striking,
-cutting, shaping, gripping and assembling mechanical components.</p>
+<section id="hydrostatics">
+<h2>5. Hydrostatics: Fluids at Rest</h2>
+<p>Hydrostatics studies fluids that are not flowing. Pressure in a stationary
+liquid increases with depth.</p>
 
-<div class="figure">
-<img class="photo"
-src="https://commons.wikimedia.org/wiki/Special:FilePath/Close-up_of_the_tools_in_a_workshop_sorted_by_size.jpg"
-alt="Workshop hand tools">
-<div class="caption">Workshop hand tools. Source: Wikimedia Commons.</div>
-</div>
-
-<h3>3.1 Spanners and wrenches</h3>
-<div class="grid">
-<div class="card">
-<h3>Open-ended spanner</h3>
-<p>Has open jaws that grip two opposite flats of a nut or bolt.</p>
-<p><strong>Application:</strong> Fasteners in accessible locations.</p>
-</div>
-<div class="card">
-<h3>Ring spanner</h3>
-<p>Surrounds the nut or bolt head, generally providing better contact than an open-ended spanner.</p>
-<p><strong>Application:</strong> Tightening and loosening fasteners.</p>
-</div>
-<div class="card">
-<h3>Combination spanner</h3>
-<p>Combines an open end and a ring end in one tool.</p>
-<p><strong>Application:</strong> General fitting and maintenance.</p>
-</div>
-<div class="card">
-<h3>Adjustable wrench</h3>
-<p>Has a movable jaw for different fastener sizes.</p>
-<p><strong>Application:</strong> General maintenance where an exact-size spanner is unavailable.</p>
-</div>
-<div class="card">
-<h3>Socket and ratchet</h3>
-<p>A socket surrounds a fastener and connects to a ratchet handle.</p>
-<p><strong>Application:</strong> Fasteners in restricted spaces.</p>
-</div>
-<div class="card">
-<h3>Torque wrench</h3>
-<p>Applies a specified tightening torque.</p>
-<p><strong>Application:</strong> Critical bolted joints and equipment assembly.</p>
-</div>
-</div>
-
-<h3>3.2 Striking tools</h3>
-<ul>
-<li><strong>Ball-peen hammer:</strong> Used in metalworking, riveting and striking suitable punches.</li>
-<li><strong>Soft-faced hammer:</strong> Reduces damage to components during controlled assembly.</li>
-<li><strong>Cross-peen hammer:</strong> Used for certain metalworking operations.</li>
-<li><strong>Drift punch:</strong> Used to assist alignment or removal of suitable pins.</li>
-<li><strong>Centre punch:</strong> Creates a small indentation to guide a drill.</li>
-</ul>
-
-<h3>3.3 Cutting and gripping tools</h3>
-<ul>
-<li><strong>Hacksaw:</strong> Cuts metal using a replaceable toothed blade.</li>
-<li><strong>Cold chisel:</strong> Removes material by controlled striking.</li>
-<li><strong>Files:</strong> Remove small amounts of material and finish surfaces.</li>
-<li><strong>Combination pliers:</strong> Grip and manipulate suitable objects.</li>
-<li><strong>Side cutters:</strong> Cut suitable wire and small materials.</li>
-<li><strong>Pipe wrench:</strong> Grips suitable pipes and fittings.</li>
-<li><strong>Screwdrivers:</strong> Tighten and loosen compatible screws.</li>
-</ul>
-
-<h3>3.4 Bench vice</h3>
-<div class="figure">
-<img class="photo"
-src="https://commons.wikimedia.org/wiki/Special:FilePath/Clamping_jaws_of_a_vice_%28vise%29%2C_length_c._15_cm.jpg"
-alt="Real engineer's bench vice">
-<div class="caption">Photograph of an engineer's bench vice. Source: Wikimedia Commons.</div>
-</div>
-
-<p>A bench vice holds a workpiece securely while the fitter performs operations such
-as filing, hacksawing, marking out and certain assembly tasks.</p>
-
-<svg class="diagram" viewBox="0 0 700 300" role="img" aria-label="Bench vice labelled engineering diagram">
-<rect x="100" y="180" width="490" height="25" rx="5" class="part"/>
-<rect x="145" y="105" width="85" height="75" class="part"/>
-<rect x="440" y="105" width="85" height="75" class="part"/>
-<rect x="230" y="130" width="210" height="24" fill="#f0b84e" stroke="#15283d" stroke-width="2"/>
-<rect x="250" y="205" width="180" height="22" class="part"/>
-<circle cx="340" cy="216" r="8" fill="#087bd4"/>
-<path d="M340 216 L340 260 L420 260" class="blue"/>
-<path d="M150 100 L150 55 L60 55" class="line"/>
-<path d="M485 100 L485 55 L620 55" class="line"/>
-<text x="25" y="42" font-size="17">Fixed jaw</text>
-<text x="545" y="42" font-size="17">Movable jaw</text>
-<text x="270" y="119" font-size="15">Workpiece</text>
-<text x="430" y="278" font-size="16">Operating screw</text>
-<text x="260" y="245" font-size="15">Vice body</text>
+<svg class="diagram" viewBox="0 0 700 390">
+<rect x="175" y="50" width="350" height="290" fill="#b8dff4" stroke="#152c42" stroke-width="3"/>
+<rect x="175" y="50" width="350" height="290" fill="#4da8dc" opacity=".32"/>
+<path d="M175 50 H525" class="line"/>
+<path d="M235 95 V155 M215 135 L235 155 L255 135" class="flow"/>
+<path d="M235 175 V235 M215 215 L235 235 L255 215" class="flow"/>
+<path d="M235 255 V315 M215 295 L235 315 L255 295" class="flow"/>
+<text x="365" y="34" text-anchor="middle" font-size="18">Liquid surface</text>
+<text x="365" y="110" text-anchor="middle" font-size="17">Lower pressure</text>
+<text x="365" y="205" text-anchor="middle" font-size="17">Higher pressure</text>
+<text x="365" y="295" text-anchor="middle" font-size="17">Highest pressure</text>
+<text x="560" y="90" font-size="16">Depth</text>
+<text x="560" y="130" font-size="16">increases</text>
 </svg>
-<div class="caption">Teaching diagram showing the basic arrangement of a bench vice. Not a manufacturing drawing.</div>
+<p class="caption">Illustration: pressure increases as depth increases in a stationary liquid.</p>
 
-<h4>Correct use</h4>
-<ol>
-<li>Ensure the vice is firmly secured to the workbench.</li>
-<li>Open the jaws enough to accept the workpiece.</li>
-<li>Position the workpiece securely and protect finished surfaces where necessary.</li>
-<li>Tighten using the handle without excessive force.</li>
-<li>Check that the workpiece cannot move before starting work.</li>
-</ol>
-</section>
-
-<section id="measuring">
-<h2>4. Measuring and Inspection Instruments</h2>
-<p>Accurate measurement is essential when manufacturing, assembling and maintaining
-mechanical equipment. Incorrect measurements can cause excessive clearances,
-misalignment, vibration, leakage and premature component failure.</p>
-
-<h3>4.1 Steel rule</h3>
-<p>A steel rule is used for general linear measurements. It is suitable for
-approximate measurements, but it is less precise than a vernier caliper or micrometer.</p>
-
-<h3>4.2 Vernier caliper</h3>
-<div class="figure">
-<img class="photo"
-src="https://commons.wikimedia.org/wiki/Special:FilePath/Vernier_caliper.jpg"
-alt="Vernier caliper measuring instrument"
-onerror="this.style.display='none'">
-<div class="caption">Vernier caliper reference photograph. If the image is unavailable, consult the linked instrument gallery.</div>
-<a href="https://commons.wikimedia.org/wiki/Category:Vernier_calipers" target="_blank" rel="noopener">View vernier caliper photographs and drawings</a>
-</div>
-
-<p>A vernier caliper measures external dimensions, internal dimensions and depths,
-depending on its design.</p>
+<div class="formula">P = ρgh</div>
+<p>Where:</p>
 <ul>
-<li>Outside jaws: external diameter or thickness.</li>
-<li>Inside jaws: internal diameter or width.</li>
-<li>Depth blade: depth of holes and recesses.</li>
-<li>Main scale: primary measurement.</li>
-<li>Vernier scale: additional measurement resolution.</li>
+<li>ρ = liquid density (kg/m³)</li>
+<li>g = gravitational acceleration (9.81 m/s²)</li>
+<li>h = depth (m)</li>
 </ul>
 
-<h3>4.3 Outside micrometer</h3>
-<div class="figure">
-<img class="photo"
-src="https://commons.wikimedia.org/wiki/Special:FilePath/Micrometer.jpg"
-alt="Outside micrometer reference image"
-onerror="this.style.display='none'">
-<div class="caption">Micrometer reference image. See the instrument gallery if the photograph does not load.</div>
-<a href="https://commons.wikimedia.org/wiki/Category:Micrometers" target="_blank" rel="noopener">View micrometer photographs and technical diagrams</a>
-</div>
-
-<p>An outside micrometer is used for accurate measurement of external dimensions,
-such as shaft diameters, thicknesses and small component dimensions.</p>
-
-<h3>4.4 Other inspection instruments</h3>
-<table>
-<tr><th>Instrument</th><th>Application</th></tr>
-<tr><td>Dial indicator</td><td>Runout, movement, alignment and comparative measurements.</td></tr>
-<tr><td>Feeler gauge</td><td>Measuring small gaps and clearances.</td></tr>
-<tr><td>Bore gauge</td><td>Measuring internal diameters and bore variation.</td></tr>
-<tr><td>Depth gauge</td><td>Measuring depths of holes, recesses and slots.</td></tr>
-<tr><td>Try square</td><td>Checking 90-degree squareness.</td></tr>
-<tr><td>Spirit level</td><td>Checking level and alignment where appropriate.</td></tr>
-<tr><td>Torque wrench</td><td>Applying specified tightening torque.</td></tr>
-</table>
-
-<h3>4.5 Reading a micrometer</h3>
-<p>On a typical metric micrometer with a 0.5 mm screw pitch and 50 thimble
-divisions, each thimble division represents 0.01 mm.</p>
+<p><strong>Example:</strong> Calculate the pressure due to water at a depth
+of 5 m. Use density = 1,000 kg/m³.</p>
 <div class="formula">
-Measurement = Sleeve reading + Thimble reading
+P = 1000 × 9.81 × 5
+<br>
+P = 49,050 Pa = 49.05 kPa
 </div>
-<p><strong>Example:</strong> Sleeve reading = 12.50 mm. Thimble reading = 28 divisions.</p>
-<div class="formula">
-12.50 + (28 × 0.01) = 12.78 mm
-</div>
-<div class="warning">Always check the instrument's resolution, zero error and calibration.
-Different micrometers may have different designs and scales.</div>
 
-<h3>4.6 Measurement procedure</h3>
-<ol>
-<li>Clean the measuring faces and component.</li>
-<li>Inspect the instrument for damage.</li>
-<li>Check zero before measurement.</li>
-<li>Position the instrument correctly.</li>
-<li>Apply the correct measuring force.</li>
-<li>Read the scale at eye level where applicable.</li>
-<li>Repeat the measurement to confirm the result.</li>
-<li>Record the measurement and instrument used.</li>
-</ol>
+<h3>Hydrostatic head</h3>
+<p>Head expresses pressure in terms of the height of a fluid column.</p>
+<div class="formula">H = P / (ρg)</div>
+<p>For water, approximately 10.2 m of water head corresponds to 100 kPa
+of pressure difference, subject to actual density and gravity.</p>
 </section>
 
-<section id="marking">
-<h2>5. Marking-Out Tools and Techniques</h2>
-<p>Marking out transfers dimensions from an engineering drawing to a workpiece
-before cutting, drilling, machining or fabrication.</p>
+<section id="flow">
+<h2>6. Fluid Flow</h2>
+<p>Fluid flow describes the movement of a liquid or gas through a pipe, channel
+or machine.</p>
 
-<h3>Common marking-out tools</h3>
-<ul>
-<li>Scriber — creates fine lines on suitable metal surfaces.</li>
-<li>Centre punch — marks drilling positions.</li>
-<li>Try square — checks and marks right angles.</li>
-<li>Steel rule — measures and assists with straight lines.</li>
-<li>Dividers — mark circles and transfer distances.</li>
-<li>Surface gauge — marks lines at a set height from a reference surface.</li>
-<li>Engineer’s blue — helps identify contact and high spots.</li>
-</ul>
+<h3>6.1 Volume flow rate</h3>
+<p>Volume flow rate is the volume of fluid passing a given section per unit time.</p>
+<div class="formula">Q = V / t</div>
+<p>Common units: m³/s, m³/h and litres/minute.</p>
 
-<h3>Basic marking-out sequence</h3>
-<ol>
-<li>Study the engineering drawing.</li>
-<li>Identify the datum or reference edge.</li>
-<li>Clean and prepare the workpiece.</li>
-<li>Apply marking medium if required.</li>
-<li>Measure and mark the required dimensions.</li>
-<li>Check dimensions and squareness.</li>
-<li>Punch drilling centres where required.</li>
-<li>Inspect the markings before cutting or machining.</li>
-</ol>
+<h3>6.2 Flow velocity</h3>
+<p>Average flow velocity is the volume flow rate divided by the cross-sectional area.</p>
+<div class="formula">v = Q / A</div>
 
-<div class="callout">
-A datum is a reference point, line or surface from which measurements are taken.
-Incorrect datum selection can make an otherwise accurate component dimensionally wrong.
-</div>
-</section>
-
-<section id="bench">
-<h2>6. Bench Work and Fitting Operations</h2>
-<p>Bench fitting involves shaping, adjusting, finishing and assembling components
-using hand tools and measuring instruments.</p>
-
-<h3>Common fitting operations</h3>
+<h3>6.3 Types of flow</h3>
 <div class="grid">
-<div class="card"><h3>Filing</h3><p>Removes small amounts of material and produces a required shape or surface finish.</p></div>
-<div class="card"><h3>Sawing</h3><p>Separates material using a suitable saw and blade.</p></div>
-<div class="card"><h3>Scraping</h3><p>Removes small high spots to improve contact between suitable surfaces.</p></div>
-<div class="card"><h3>Deburring</h3><p>Removes sharp edges and unwanted burrs after machining or cutting.</p></div>
-<div class="card"><h3>Reaming</h3><p>Finishes a previously drilled hole to a more accurate size and finish.</p></div>
-<div class="card"><h3>Assembly</h3><p>Fits components together according to drawings and specifications.</p></div>
+<div class="card"><h3>Laminar flow</h3><p>Fluid moves in relatively orderly layers with limited mixing.</p></div>
+<div class="card"><h3>Turbulent flow</h3><p>Fluid motion contains fluctuations and mixing.</p></div>
+<div class="card"><h3>Transitional flow</h3><p>Flow in the transition between laminar and turbulent behaviour.</p></div>
 </div>
-
-<h3>Surface preparation</h3>
-<p>Before fitting two mating components, inspect the contact surfaces for burrs,
-corrosion, dirt, damage and incorrect dimensions. Do not remove material without
-understanding the required fit and tolerance.</p>
-</section>
-
-<section id="cutting">
-<h2>7. Cutting, Filing and Shaping</h2>
-
-<h3>7.1 Hacksaw operation</h3>
-<p>A hacksaw uses a tensioned toothed blade to cut metal. Select the blade according
-to material, section size and tooth pitch.</p>
-<ul>
-<li>Secure the workpiece in a vice.</li>
-<li>Select a suitable blade and fit it correctly.</li>
-<li>Keep the blade tension within the manufacturer's specification.</li>
-<li>Start the cut carefully and maintain controlled strokes.</li>
-<li>Use the full effective blade length where practical.</li>
-<li>Do not force a blunt or damaged blade.</li>
-</ul>
-
-<h3>7.2 Filing techniques</h3>
-<p>Files are selected according to shape, size and required finish.</p>
-<table>
-<tr><th>File type</th><th>Typical application</th></tr>
-<tr><td>Flat file</td><td>Flat surfaces and edges.</td></tr>
-<tr><td>Round file</td><td>Internal curved surfaces and round openings.</td></tr>
-<tr><td>Half-round file</td><td>Flat and curved surfaces.</td></tr>
-<tr><td>Square file</td><td>Square holes and slots.</td></tr>
-<tr><td>Triangular file</td><td>Angles, corners and selected saw-tooth work.</td></tr>
-</table>
-<div class="warning">Never use a file without a properly fitted handle. A bare tang can
-cause serious hand injuries.</div>
-</section>
-
-<section id="drilling">
-<h2>8. Drilling, Reaming and Tapping</h2>
 
 <div class="figure">
-<img class="photo"
-src="https://commons.wikimedia.org/wiki/Special:FilePath/Drill_press_stands_at_a_workshop_bench_with_tools_on_the_wall_behind_it.jpg"
-alt="Real drill press in an engineering workshop">
-<div class="caption">A real drill press in a metalworking workshop. Source: Wikimedia Commons, Shixart1985.</div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Laminar_and_turbulent_flow.svg"
+alt="Laminar and turbulent flow comparison" onerror="this.style.display='none'">
+<p class="caption">Laminar and turbulent flow comparison diagram.</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Laminar_flow" target="_blank">View flow-pattern illustrations</a>
 </div>
+</section>
 
-<h3>8.1 Drilling machine components</h3>
+<section id="continuity">
+<h2>7. Continuity Equation</h2>
+<p>The continuity equation is based on conservation of mass. For steady flow
+of an incompressible fluid, the volume flow rate remains constant through
+a pipe when there are no branches or leaks.</p>
+<div class="formula">A₁v₁ = A₂v₂</div>
+<p>Where A is cross-sectional area and v is average velocity.</p>
+
+<svg class="diagram" viewBox="0 0 700 260">
+<path d="M40 75 H245 L330 105 H470 L555 75 H660 V185 H555 L470 155 H330 L245 185 H40 Z" fill="#c5e3f4" stroke="#152c42" stroke-width="3"/>
+<path d="M70 130 H620 M595 110 L620 130 L595 150" class="flow"/>
+<text x="135" y="55" text-anchor="middle" font-size="18">Large area</text>
+<text x="390" y="90" text-anchor="middle" font-size="18">Smaller area</text>
+<text x="135" y="220" text-anchor="middle" font-size="16">Lower velocity</text>
+<text x="390" y="220" text-anchor="middle" font-size="16">Higher velocity</text>
+</svg>
+<p class="caption">Teaching diagram of flow through a reducing pipe.</p>
+
+<p><strong>Example:</strong> A pipe carries 0.02 m³/s of water through an area
+of 0.01 m². Calculate average velocity.</p>
+<div class="formula">v = 0.02 / 0.01 = 2 m/s</div>
+</section>
+
+<section id="bernoulli">
+<h2>8. Bernoulli's Principle</h2>
+<p>Bernoulli's equation relates pressure energy, kinetic energy and elevation
+energy along a streamline for ideal steady incompressible flow, with no
+significant energy added or removed between the points.</p>
+<div class="formula">
+P/(ρg) + v²/(2g) + z = Constant
+</div>
+<p>The three terms represent:</p>
 <ul>
-<li>Base — supports the machine.</li>
-<li>Column — supports the head and table.</li>
-<li>Table — supports the workpiece or vice.</li>
-<li>Motor — supplies rotational power.</li>
-<li>Spindle — rotates the drill chuck or tool holder.</li>
-<li>Chuck — holds compatible drill bits.</li>
-<li>Feed handle — controls movement of the drill into the workpiece.</li>
+<li>Pressure head: P/(ρg)</li>
+<li>Velocity head: v²/(2g)</li>
+<li>Elevation head: z</li>
 </ul>
 
-<h3>8.2 Basic drilling procedure</h3>
-<ol>
-<li>Read the drawing and confirm the hole position.</li>
-<li>Select the correct drill size and material.</li>
-<li>Secure the workpiece using an appropriate vice or fixture.</li>
-<li>Fit the drill correctly and remove the chuck key.</li>
-<li>Set the correct speed and cutting conditions for the material and drill.</li>
-<li>Check guards and safety arrangements.</li>
-<li>Drill using controlled feed.</li>
-<li>Stop the machine before measuring or removing swarf.</li>
-<li>Deburr and inspect the finished hole.</li>
-</ol>
+<div class="figure">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/BernoullisLawDerivationDiagram.svg"
+alt="Bernoulli principle diagram" onerror="this.style.display='none'">
+<p class="caption">Bernoulli principle reference diagram.</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Bernoulli%27s_principle" target="_blank">View Bernoulli diagrams</a>
+</div>
 
-<h3>8.3 Tapping internal threads</h3>
-<p>Tapping produces an internal screw thread in a previously drilled hole.</p>
-<ol>
-<li>Determine the thread specification.</li>
-<li>Select the correct tapping drill size from an approved reference.</li>
-<li>Drill the hole to the specified depth.</li>
-<li>Chamfer the hole entrance where required.</li>
-<li>Apply suitable cutting fluid.</li>
-<li>Start the tap square to the workpiece.</li>
-<li>Turn using the correct tap wrench and controlled technique.</li>
-<li>Withdraw and clean the tap according to the procedure.</li>
-<li>Inspect the thread with a suitable gauge or mating fastener.</li>
-</ol>
+<p>In a real pump and pipeline, friction, turbulence and machinery alter the
+mechanical energy. The extended energy equation must account for pump head,
+turbine head and losses.</p>
 
 <div class="callout">
-For metric ISO coarse threads, a common preliminary estimate is:
-<strong>Tap drill diameter ≈ major diameter − pitch.</strong>
-Always verify the actual drill size using the applicable thread chart.
+Bernoulli's principle does not mean pressure always decreases whenever velocity
+increases in every real system. Elevation, energy input, losses and flow conditions
+must also be considered.
 </div>
 </section>
 
-<section id="grinding">
-<h2>9. Grinding and Abrasive Tools</h2>
+<section id="losses">
+<h2>9. Flow Resistance and Pressure Losses</h2>
+<p>As fluid moves through a pipe, energy is lost due to friction and disturbances.
+These losses can reduce flow rate and pressure available at equipment.</p>
+
+<h3>9.1 Major losses</h3>
+<p>Major losses occur due to friction along the length of a pipe.</p>
+<div class="formula">
+hᶠ = f × (L/D) × (v²/2g)
+</div>
+<p>Darcy-Weisbach equation:</p>
+<ul>
+<li>hᶠ = friction head loss (m)</li>
+<li>f = Darcy friction factor</li>
+<li>L = pipe length (m)</li>
+<li>D = internal pipe diameter (m)</li>
+<li>v = average velocity (m/s)</li>
+</ul>
+
+<h3>9.2 Minor losses</h3>
+<p>Minor losses arise from fittings and changes in flow direction or area.</p>
+<ul>
+<li>Elbows and bends.</li>
+<li>Tees and reducers.</li>
+<li>Valves.</li>
+<li>Entrances and exits.</li>
+<li>Sudden expansions and contractions.</li>
+</ul>
+<div class="formula">hₘ = K × (v²/2g)</div>
+<p>K is the loss coefficient for the fitting or component.</p>
+
+<h3>Industrial symptoms of excessive losses</h3>
+<ul>
+<li>Reduced flow at the discharge.</li>
+<li>Higher pressure drop through a filter or pipeline.</li>
+<li>Increased energy consumption.</li>
+<li>Noise and vibration.</li>
+<li>Unstable pump operation.</li>
+</ul>
+</section>
+
+<section id="pipes">
+<h2>10. Industrial Pipe Systems</h2>
+<p>Pipe systems transport liquids and gases between equipment and process areas.</p>
 
 <div class="figure">
-<img class="photo"
-src="https://commons.wikimedia.org/wiki/Special:FilePath/Machinists_grinding_workpieces_on_a_bench_grinder..jpg"
-alt="Machinists using a bench grinder">
-<div class="caption">Machinists using a bench grinder. Source: Wikimedia Commons, Kabelo Bokaba.</div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pipeline.jpg"
+alt="Industrial pipeline installation" onerror="this.style.display='none'">
+<p class="caption">Industrial pipeline photograph reference.</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Industrial_pipelines" target="_blank">View industrial pipeline photographs</a>
 </div>
 
-<p>A bench grinder uses rotating abrasive wheels for suitable grinding, sharpening
-and surface preparation operations.</p>
+<h3>Pipe-system components</h3>
+<table>
+<tr><th>Component</th><th>Function</th></tr>
+<tr><td>Pipe</td><td>Provides a passage for fluid.</td></tr>
+<tr><td>Elbow</td><td>Changes flow direction.</td></tr>
+<tr><td>Tee</td><td>Branches or combines flow.</td></tr>
+<tr><td>Reducer</td><td>Changes pipe diameter.</td></tr>
+<tr><td>Isolation valve</td><td>Stops or permits flow.</td></tr>
+<tr><td>Control valve</td><td>Regulates flow or pressure according to its design.</td></tr>
+<tr><td>Strainer/filter</td><td>Removes or captures unwanted particles.</td></tr>
+<tr><td>Pressure gauge</td><td>Indicates pressure at its connection point.</td></tr>
+</table>
 
-<h3>Important grinder components</h3>
+<h3>Pipe-system inspection</h3>
 <ul>
-<li>Electric motor and spindle.</li>
-<li>Abrasive grinding wheel.</li>
-<li>Wheel guards.</li>
-<li>Adjustable work rest.</li>
-<li>Eye protection arrangements and spark deflector where fitted.</li>
-<li>On/off control and emergency stop where provided.</li>
+<li>Inspect supports and anchors.</li>
+<li>Check flanges and joints for leakage.</li>
+<li>Inspect corrosion and external damage.</li>
+<li>Verify valve position and identification.</li>
+<li>Check for blockage and excessive pressure drop.</li>
+<li>Follow approved isolation and pressure-testing procedures.</li>
+</ul>
+</section>
+
+<section id="pumps">
+<h2>11. Centrifugal Pumps</h2>
+<p>A centrifugal pump is a rotating machine that transfers mechanical energy
+from a driver to a liquid through an impeller, increasing the liquid's
+mechanical energy so it can flow through a system.</p>
+
+<div class="figure">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Centrifugal_pump.svg"
+alt="Centrifugal pump cross-section" onerror="this.style.display='none'">
+<p class="caption">Centrifugal pump diagram reference. Consult the source collection if the image is unavailable.</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Centrifugal_pumps" target="_blank">Centrifugal pump images and diagrams</a>
+</div>
+
+<h3>11.1 Main components</h3>
+<ul>
+<li><strong>Impeller:</strong> Rotating component that transfers energy to the fluid.</li>
+<li><strong>Casing:</strong> Contains the liquid and guides flow towards the discharge.</li>
+<li><strong>Shaft:</strong> Transmits torque from the driver to the impeller.</li>
+<li><strong>Bearings:</strong> Support the rotating shaft.</li>
+<li><strong>Mechanical seal or packing:</strong> Controls leakage around the shaft.</li>
+<li><strong>Suction nozzle:</strong> Fluid enters the pump.</li>
+<li><strong>Discharge nozzle:</strong> Pressurised fluid leaves the pump.</li>
+<li><strong>Coupling:</strong> Connects the pump shaft to the driver.</li>
 </ul>
 
-<h3>Grinding safety</h3>
-<ul>
-<li>Inspect the wheel before use and follow the manufacturer's inspection procedure.</li>
-<li>Confirm the wheel is suitable for the machine, material and operating speed.</li>
-<li>Never operate above the wheel's rated maximum speed.</li>
-<li>Ensure guards and work rests are correctly fitted and adjusted.</li>
-<li>Use the required eye and face protection.</li>
-<li>Keep hands clear of the rotating wheel.</li>
-<li>Do not side-grind on a wheel unless it is specifically designed for that operation.</li>
-<li>Stand clear during start-up as required by the site procedure.</li>
-<li>Do not use a damaged or suspect wheel.</li>
-</ul>
+<h3>11.2 Operating principle</h3>
+<ol>
+<li>The pump and suction system are prepared according to the manufacturer's procedure.</li>
+<li>Fluid enters through the suction nozzle.</li>
+<li>The rotating impeller transfers mechanical energy to the fluid.</li>
+<li>Fluid moves outward through the impeller passages.</li>
+<li>The casing converts part of the fluid's velocity energy into pressure energy.</li>
+<li>Fluid leaves through the discharge nozzle.</li>
+</ol>
+
+<h3>11.3 Pump classifications</h3>
+<div class="grid">
+<div class="card"><h3>End-suction pump</h3><p>Common centrifugal pump arrangement with axial suction entry.</p></div>
+<div class="card"><h3>Split-case pump</h3><p>Housing divides to allow access to internal components in suitable designs.</p></div>
+<div class="card"><h3>Vertical pump</h3><p>Uses a vertical shaft or vertical pump arrangement.</p></div>
+<div class="card"><h3>Submersible pump</h3><p>Designed to operate while submerged in the pumped liquid.</p></div>
+<div class="card"><h3>Slurry pump</h3><p>Designed for abrasive or solids-containing mixtures.</p></div>
+<div class="card"><h3>Multistage pump</h3><p>Uses multiple impellers to develop higher head.</p></div>
+</div>
+
+<h3>11.4 Priming and suction</h3>
+<p>Many conventional centrifugal pumps require the casing and suction line to
+be filled with liquid before starting. Some specially designed pumps are
+self-priming or use other arrangements.</p>
+
 <div class="warning">
-Grinding wheels can fail catastrophically. Wheel mounting, inspection, balancing
-and testing must follow manufacturer instructions and authorised workshop procedures.
+Never operate a pump dry unless the manufacturer explicitly permits the
+operating condition. Dry running can damage seals, bearings and other components.
+Never open a pump or loosen pressure-containing connections before approved
+isolation, depressurisation and verification.
 </div>
+
+<h3>11.5 Common pump faults</h3>
+<table>
+<tr><th>Fault</th><th>Possible causes</th></tr>
+<tr><td>No discharge</td><td>Loss of prime, blocked suction, wrong rotation, closed valve or air ingress.</td></tr>
+<tr><td>Low flow</td><td>Blocked filter, worn impeller, system resistance or incorrect operating point.</td></tr>
+<tr><td>Low pressure/head</td><td>Impeller wear, incorrect speed, gas in liquid or system problems.</td></tr>
+<tr><td>Excessive vibration</td><td>Misalignment, imbalance, cavitation, bearing faults or loose mounting.</td></tr>
+<tr><td>Seal leakage</td><td>Seal damage, incorrect installation or unsuitable operating conditions.</td></tr>
+<tr><td>Bearing overheating</td><td>Lubrication problems, misalignment, contamination or excessive loading.</td></tr>
+</table>
 </section>
 
-<section id="machines">
-<h2>10. Workshop Machines and Their Operation</h2>
-<p>Workshop machines perform operations that may be difficult, inaccurate or
-inefficient using hand tools alone.</p>
+<section id="pumpcurves">
+<h2>12. Pump Performance and Cavitation</h2>
 
-<div class="grid">
-<div class="card">
-<h3>Drilling machine</h3>
-<p>Produces holes using rotating drill bits.</p>
-<p><strong>Operations:</strong> Drilling, countersinking and compatible reaming operations.</p>
-</div>
-<div class="card">
-<h3>Centre lathe</h3>
-<p>Rotates the workpiece against a cutting tool.</p>
-<p><strong>Operations:</strong> Turning, facing, boring and threading.</p>
-</div>
-<div class="card">
-<h3>Milling machine</h3>
-<p>Uses a rotating multi-point cutter to remove material.</p>
-<p><strong>Operations:</strong> Slots, keyways, flats and profiles.</p>
-</div>
-<div class="card">
-<h3>Pedestal grinder</h3>
-<p>Uses abrasive wheels for approved grinding operations.</p>
-</div>
-<div class="card">
-<h3>Hydraulic press</h3>
-<p>Applies controlled force using hydraulic pressure.</p>
-<p><strong>Applications:</strong> Press fitting and component removal with suitable tooling.</p>
-</div>
-<div class="card">
-<h3>Power saw</h3>
-<p>Uses a powered cutting blade to cut suitable materials.</p>
-</div>
-</div>
+<h3>12.1 Pump head</h3>
+<p>Pump head expresses the energy added to a fluid per unit weight, commonly
+expressed in metres of the pumped liquid.</p>
+<p>The developed differential pressure is related to head by:</p>
+<div class="formula">ΔP = ρgH</div>
 
-<h3>Machine selection</h3>
-<p>Choose a machine based on the material, component geometry, tolerance, surface
-finish, available tooling, machine capacity and operator competence.</p>
+<h3>12.2 Flow and head relationship</h3>
+<p>A centrifugal pump's head generally changes as flow changes. The pump
+performance curve describes this relationship at a specified speed and impeller
+diameter.</p>
 
 <div class="figure">
-<img class="photo"
-src="https://commons.wikimedia.org/wiki/Special:FilePath/Bench_Detail_%283965187228%29.jpg"
-alt="Engineering machine shop with workshop machines">
-<div class="caption">Machine-shop equipment including a drill press and grinding equipment.
-Source: Wikimedia Commons.</div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pump_characteristic_curve.svg"
+alt="Centrifugal pump performance curve" onerror="this.style.display='none'">
+<p class="caption">Pump performance curve reference. Check the linked collection for additional examples.</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Pump_performance_curves" target="_blank">View pump characteristic curves</a>
+</div>
+
+<h3>12.3 System curve and operating point</h3>
+<p>The system curve describes the head required by the pipeline system at
+different flow rates. The pump operating point occurs where the pump curve
+intersects the system curve.</p>
+
+<h3>12.4 Cavitation</h3>
+<p>Cavitation occurs when local liquid pressure falls sufficiently low for vapour
+cavities to form. When these cavities enter higher-pressure regions, they collapse
+and can damage pump surfaces.</p>
+
+<h4>Possible symptoms</h4>
+<ul>
+<li>Crackling or gravel-like noise.</li>
+<li>Vibration.</li>
+<li>Reduced flow and performance.</li>
+<li>Impeller surface damage.</li>
+<li>Unstable operation.</li>
+</ul>
+
+<h4>Possible contributing conditions</h4>
+<ul>
+<li>Insufficient available suction head.</li>
+<li>Excessive suction-line losses.</li>
+<li>High liquid temperature.</li>
+<li>Blocked suction filters or strainers.</li>
+<li>Incorrect pump selection or operating conditions.</li>
+</ul>
+
+<div class="callout">
+NPSH available must be greater than the pump's NPSH required by an appropriate
+margin specified by the pump manufacturer and system design. NPSH is not simply
+the suction pressure gauge reading.
 </div>
 </section>
 
-<section id="toolcare">
-<h2>11. Tool Inspection, Maintenance and Storage</h2>
-<p>Tools must be maintained to ensure accuracy, reliability and safety.</p>
+<section id="hydraulics">
+<h2>13. Basic Hydraulic Systems</h2>
+<p>Hydraulics uses pressurised liquid to transmit power and control movement.
+Industrial systems commonly use hydraulic oil.</p>
 
-<h3>Inspection checklist</h3>
-<ul>
-<li>Check spanners for cracks, deformation and worn jaws.</li>
-<li>Check hammer heads for looseness and handles for damage.</li>
-<li>Check screwdriver tips for wear and damage.</li>
-<li>Check files for broken teeth and secure handles.</li>
-<li>Check measuring instruments for zero error and calibration status.</li>
-<li>Check electrical tools, cables, plugs and guards.</li>
-<li>Check grinding wheels and machine guarding.</li>
-</ul>
-
-<h3>Storage and care</h3>
-<ul>
-<li>Clean tools after use.</li>
-<li>Keep measuring instruments protected from impact and contamination.</li>
-<li>Store tools in their designated locations.</li>
-<li>Protect precision surfaces against corrosion.</li>
-<li>Report damaged tools and remove unsafe equipment from service.</li>
-<li>Maintain calibration records for instruments where required.</li>
-</ul>
-</section>
-
-<section id="industrial">
-<h2>12. Workshop Practice in Mining, Smelting and Refinery</h2>
-<p>Workshop skills are directly applied to industrial maintenance. The same
-fundamental operations are used when repairing pumps, gearboxes, conveyors,
-fans, crushers and furnace auxiliary equipment.</p>
-
-<h3>12.1 Underground mining machinery</h3>
-<ul>
-<li>Manufacturing or replacing brackets and mounting plates.</li>
-<li>Inspecting and measuring loader pins and bushes.</li>
-<li>Repairing suitable guards and support structures.</li>
-<li>Preparing components for maintenance of underground drilling equipment.</li>
-<li>Measuring shafts and checking mechanical clearances.</li>
-</ul>
-
-<h3>12.2 Mineral processing equipment</h3>
-<ul>
-<li>Measuring crusher and conveyor components.</li>
-<li>Preparing fasteners and mechanical fittings.</li>
-<li>Inspecting pump shafts, sleeves and bearing housings.</li>
-<li>Checking dimensions of fabricated supports and guards.</li>
-<li>Preparing components for ball mill and vibrating screen maintenance.</li>
-</ul>
-
-<h3>12.3 Smelting operations</h3>
-<ul>
-<li>Manufacturing and fitting furnace mechanism components.</li>
-<li>Inspecting blower and fan assemblies.</li>
-<li>Measuring mechanical parts used in charging and tilting mechanisms.</li>
-<li>Preparing mechanical brackets and support structures.</li>
-<li>Maintaining auxiliary equipment using approved isolation procedures.</li>
-</ul>
-
-<h3>12.4 Refinery operations</h3>
-<ul>
-<li>Measuring pump and gearbox components.</li>
-<li>Preparing replacement brackets and mechanical fittings.</li>
-<li>Inspecting shaft and coupling dimensions.</li>
-<li>Maintaining filtration and electrolyte circulation equipment.</li>
-<li>Preparing mechanical components for overhead crane maintenance.</li>
-</ul>
-</section>
-
-<section id="practical">
-<h2>13. Practical Workshop Exercises</h2>
-
-<h3>Exercise 1: Identify hand tools</h3>
-<p>Identify at least 15 workshop tools. Record each tool's name, application,
-condition and safety considerations.</p>
-
-<h3>Exercise 2: Measurement practice</h3>
-<p>Measure a suitable cylindrical component using a vernier caliper and an outside
-micrometer. Compare the readings and record the difference.</p>
-
-<h3>Exercise 3: Marking and drilling</h3>
-<p>Using an approved drawing, mark out a simple metal plate, identify hole centres,
-secure the plate and complete the drilling operation under supervision.</p>
-
-<h3>Exercise 4: Bench fitting</h3>
-<p>Secure a suitable workpiece in a vice, file a specified surface and inspect its
-dimensions and finish.</p>
-
-<h3>Exercise 5: Mechanical component inspection</h3>
-<p>Inspect a decommissioned shaft, coupling or bearing housing. Record visible
-damage, measure suitable dimensions and compare results with the engineering drawing
-or approved specification.</p>
-
-<h3>Exercise 6: Workshop maintenance report</h3>
-<p>Prepare a short report covering the tools used, measurements taken, safety
-controls, defects identified and recommended corrective actions.</p>
-
-<div class="good">
-<strong>Practical learning standard:</strong> Exercises involving powered machines,
-grinding, lifting or industrial equipment must be completed under the supervision
-of an authorised competent person.
+<div class="figure">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hydraulic_circuit.svg"
+alt="Hydraulic circuit schematic" onerror="this.style.display='none'">
+<p class="caption">Hydraulic circuit reference schematic.</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Hydraulic_schematics" target="_blank">View hydraulic circuit diagrams</a>
 </div>
+
+<h3>Main components</h3>
+<ul>
+<li>Reservoir — stores hydraulic fluid.</li>
+<li>Pump — supplies fluid flow.</li>
+<li>Pressure-relief valve — limits pressure according to its setting.</li>
+<li>Directional control valve — directs flow.</li>
+<li>Actuator — converts hydraulic energy into mechanical movement.</li>
+<li>Filter — removes contamination.</li>
+<li>Pipes and hoses — carry hydraulic fluid.</li>
+</ul>
+
+<h3>Hydraulic force</h3>
+<div class="formula">F = P × A</div>
+<p>Where F is force in newtons, P is pressure in pascals and A is piston area
+in square metres.</p>
+
+<p><strong>Example:</strong> A hydraulic cylinder has a piston area of 0.005 m²
+and operates at 5 MPa.</p>
+<div class="formula">
+F = 5,000,000 × 0.005
+<br>
+F = 25,000 N = 25 kN
+</div>
+
+<h3>Hydraulic jack principle</h3>
+<p>Pascal's principle states that a pressure change applied to a confined fluid
+is transmitted throughout the fluid and to the container walls.</p>
+
+<svg class="diagram" viewBox="0 0 700 320">
+<rect x="75" y="150" width="180" height="110" fill="#c9e5f4" stroke="#152c42" stroke-width="3"/>
+<rect x="420" y="75" width="190" height="185" fill="#c9e5f4" stroke="#152c42" stroke-width="3"/>
+<rect x="125" y="105" width="80" height="45" fill="#a8b9c8" stroke="#152c42" stroke-width="3"/>
+<rect x="475" y="35" width="80" height="40" fill="#a8b9c8" stroke="#152c42" stroke-width="3"/>
+<path d="M165 105 V50 M145 70 L165 50 L185 70" class="flow"/>
+<path d="M515 35 V10 M495 25 L515 10 L535 25" class="flow"/>
+<path d="M255 205 H420" class="flow"/>
+<text x="165" y="292" text-anchor="middle" font-size="18">Small piston</text>
+<text x="515" y="292" text-anchor="middle" font-size="18">Large piston</text>
+<text x="350" y="190" text-anchor="middle" font-size="15">Confined fluid</text>
+</svg>
+<p class="caption">Simplified hydraulic press principle illustration.</p>
 </section>
 
-<section id="faults">
-<h2>14. Workshop Fault Identification</h2>
+<section id="pneumatics">
+<h2>14. Basic Pneumatic Systems</h2>
+<p>Pneumatics uses compressed air to transmit power and operate equipment.</p>
+
+<div class="figure">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pneumatic_circuit.svg"
+alt="Pneumatic circuit diagram" onerror="this.style.display='none'">
+<p class="caption">Pneumatic circuit reference diagram.</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Pneumatic_schematics" target="_blank">View pneumatic circuit drawings</a>
+</div>
+
+<h3>Main components</h3>
+<ul>
+<li>Air compressor — supplies compressed air.</li>
+<li>Air receiver — stores compressed air.</li>
+<li>Dryer — reduces moisture.</li>
+<li>Filter — removes particles and contaminants.</li>
+<li>Regulator — controls downstream pressure.</li>
+<li>Lubricator — supplies lubricant where the equipment requires it.</li>
+<li>Directional valve — controls airflow direction.</li>
+<li>Air cylinder — converts pneumatic energy into linear movement.</li>
+</ul>
+
+<h3>Hydraulics compared with pneumatics</h3>
 <table>
-<tr><th>Problem</th><th>Possible cause</th><th>Correct response</th></tr>
-<tr><td>Incorrect measurement</td><td>Dirty faces, zero error or incorrect reading</td><td>Clean, check zero and repeat measurement.</td></tr>
-<tr><td>Damaged bolt head</td><td>Incorrect spanner or worn tool</td><td>Use the correct tool and inspect the fastener.</td></tr>
-<tr><td>Oversized drilled hole</td><td>Incorrect drill size, movement or runout</td><td>Inspect setup and verify tooling.</td></tr>
-<tr><td>Broken tap</td><td>Misalignment, excessive force or poor lubrication</td><td>Stop and investigate; use an approved removal method.</td></tr>
-<tr><td>Rough filed surface</td><td>Incorrect file selection or poor technique</td><td>Choose a suitable file and improve controlled strokes.</td></tr>
-<tr><td>Grinding wheel vibration</td><td>Damage, imbalance or mounting problem</td><td>Stop the machine and report for inspection.</td></tr>
-<tr><td>Loose workpiece</td><td>Incorrect clamping or unsuitable fixture</td><td>Stop and secure the workpiece correctly.</td></tr>
+<tr><th>Hydraulics</th><th>Pneumatics</th></tr>
+<tr><td>Uses liquid, usually oil.</td><td>Uses compressed gas, usually air.</td></tr>
+<tr><td>Suitable for high forces.</td><td>Commonly used for faster, lighter-duty actuation.</td></tr>
+<tr><td>Fluid is relatively incompressible.</td><td>Air is compressible.</td></tr>
+<tr><td>Requires fluid containment and leak control.</td><td>Requires compressed-air quality and moisture control.</td></tr>
 </table>
+
+<div class="warning">
+Compressed air can cause serious injuries. Never direct compressed air at
+your body or another person. Depressurise equipment using approved procedures
+before disconnecting lines or performing maintenance.
+</div>
+</section>
+
+<section id="calculations">
+<h2>15. Worked Fluid Mechanics Calculations</h2>
+
+<h3>Example 1: Density</h3>
+<p>Mass = 150 kg; volume = 0.2 m³.</p>
+<div class="formula">ρ = 150 / 0.2 = 750 kg/m³</div>
+
+<h3>Example 2: Pressure</h3>
+<p>Force = 4,000 N; area = 0.08 m².</p>
+<div class="formula">P = 4000 / 0.08 = 50,000 Pa</div>
+
+<h3>Example 3: Flow rate</h3>
+<p>A tank receives 2 m³ of water in 100 seconds.</p>
+<div class="formula">Q = 2 / 100 = 0.02 m³/s</div>
+
+<h3>Example 4: Velocity in a pipe</h3>
+<p>Flow rate = 0.015 m³/s; pipe area = 0.005 m².</p>
+<div class="formula">v = 0.015 / 0.005 = 3 m/s</div>
+
+<h3>Example 5: Hydraulic force</h3>
+<p>Pressure = 8 MPa; piston area = 0.004 m².</p>
+<div class="formula">
+F = 8,000,000 × 0.004
+<br>
+F = 32,000 N = 32 kN
+</div>
+
+<h3>Example 6: Pump hydraulic power</h3>
+<p>A pump delivers water at 0.02 m³/s against a differential head of 30 m.
+Assume water density of 1,000 kg/m³.</p>
+<div class="formula">
+Pfluid = ρgQH
+<br>
+= 1000 × 9.81 × 0.02 × 30
+<br>
+= 5,886 W = 5.886 kW
+</div>
+<p>This is hydraulic power delivered to the fluid. Actual input power must be
+higher because of pump and drive losses.</p>
+
+<h3>Example 7: Pump efficiency</h3>
+<p>Hydraulic output power is 5.886 kW and shaft input power is 8 kW.</p>
+<div class="formula">η = (5.886 / 8) × 100 = 73.6%</div>
+</section>
+
+<section id="industry">
+<h2>16. Industrial Applications</h2>
+
+<h3>Underground mining</h3>
+<ul>
+<li>Mine dewatering pumps.</li>
+<li>Hydraulic systems on underground loaders.</li>
+<li>Compressed-air supply to underground equipment.</li>
+<li>Ventilation and cooling-air systems.</li>
+<li>Hydraulic rock support and drilling equipment.</li>
+</ul>
+
+<h3>Mineral processing</h3>
+<ul>
+<li>Slurry transfer pumps.</li>
+<li>Ball mill lubrication systems.</li>
+<li>Flotation process-water circulation.</li>
+<li>Thickener underflow pumping.</li>
+<li>Hydrocyclone feed systems.</li>
+<li>Filter and filter-press hydraulic systems.</li>
+</ul>
+
+<h3>Smelting operations</h3>
+<ul>
+<li>Furnace cooling-water systems.</li>
+<li>Hydraulic furnace tilting equipment.</li>
+<li>Slag handling hydraulic systems.</li>
+<li>Cooling-water circulation pumps.</li>
+<li>Compressed air for approved industrial processes.</li>
+</ul>
+
+<h3>Refinery operations</h3>
+<ul>
+<li>Electrolyte circulation pumps.</li>
+<li>Cooling-water and heat exchanger circuits.</li>
+<li>Filtration and transfer pumps.</li>
+<li>Hydraulic overhead-crane equipment.</li>
+<li>Compressed-air instrumentation systems.</li>
+</ul>
+
+<h3>Mechanical fitter's troubleshooting example</h3>
+<p>Two identical centrifugal pumps supply a common process line. Pump A
+operates correctly, but Pump B produces little or no pressure.</p>
+<p>Possible investigation areas:</p>
+<ol>
+<li>Confirm the pump is correctly primed and filled as required.</li>
+<li>Check actual rotation against the manufacturer's direction marking.</li>
+<li>Check suction-line condition, filter and isolation valves.</li>
+<li>Investigate air ingress and suction restrictions.</li>
+<li>Check impeller condition and internal clearances.</li>
+<li>Compare pressure readings at suitable measurement points.</li>
+<li>Compare operating conditions with the pump curve.</li>
+<li>Check for a system or discharge-side fault.</li>
+</ol>
+<div class="callout">
+Do not assume a valve is open just because its handle position appears correct.
+Verify actual valve condition and follow the approved operating procedure.
+</div>
 </section>
 
 <section id="assessment">
-<h2>15. Subject Assessment</h2>
-<p>Test your understanding. Select one answer for each question, then submit your
-answers to see your score.</p>
-
+<h2>17. Interactive Assessment</h2>
+<p>Select one answer for each question and submit your answers.</p>
 <form id="quiz">
 
-<div class="quiz-question">
-<p><strong>1. What is the main purpose of a bench vice?</strong></p>
-<label><input type="radio" name="q1" value="a"> To measure diameters</label>
-<label><input type="radio" name="q1" value="b"> To hold a workpiece securely</label>
-<label><input type="radio" name="q1" value="c"> To cut threads</label>
-<label><input type="radio" name="q1" value="d"> To sharpen drills</label>
-</div>
+<div class="quiz"><p><strong>1. What is fluid mechanics?</strong></p>
+<label><input type="radio" name="q1" value="a"> Study of materials only</label>
+<label><input type="radio" name="q1" value="b"> Study of liquids and gases at rest and in motion</label>
+<label><input type="radio" name="q1" value="c"> Study of electrical systems</label></div>
 
-<div class="quiz-question">
-<p><strong>2. Which instrument is commonly used to measure shaft diameter accurately?</strong></p>
-<label><input type="radio" name="q2" value="a"> Hammer</label>
-<label><input type="radio" name="q2" value="b"> Try square</label>
-<label><input type="radio" name="q2" value="c"> Outside micrometer</label>
-<label><input type="radio" name="q2" value="d"> Centre punch</label>
-</div>
+<div class="quiz"><p><strong>2. What is the SI unit of density?</strong></p>
+<label><input type="radio" name="q2" value="a"> kg/m³</label>
+<label><input type="radio" name="q2" value="b"> Pa</label>
+<label><input type="radio" name="q2" value="c"> N</label></div>
 
-<div class="quiz-question">
-<p><strong>3. What is the purpose of a centre punch?</strong></p>
-<label><input type="radio" name="q3" value="a"> To mark a drilling position</label>
-<label><input type="radio" name="q3" value="b"> To measure a shaft</label>
-<label><input type="radio" name="q3" value="c"> To tighten a nut</label>
-<label><input type="radio" name="q3" value="d"> To polish a surface</label>
-</div>
+<div class="quiz"><p><strong>3. What does viscosity describe?</strong></p>
+<label><input type="radio" name="q3" value="a"> Fluid resistance to flow</label>
+<label><input type="radio" name="q3" value="b"> Fluid colour</label>
+<label><input type="radio" name="q3" value="c"> Pipe length</label></div>
 
-<div class="quiz-question">
-<p><strong>4. Which tool is used to cut metal manually?</strong></p>
-<label><input type="radio" name="q4" value="a"> Feeler gauge</label>
-<label><input type="radio" name="q4" value="b"> Hacksaw</label>
-<label><input type="radio" name="q4" value="c"> Vernier caliper</label>
-<label><input type="radio" name="q4" value="d"> Spirit level</label>
-</div>
+<div class="quiz"><p><strong>4. Which equation calculates pressure?</strong></p>
+<label><input type="radio" name="q4" value="a"> P = F/A</label>
+<label><input type="radio" name="q4" value="b"> Q = mcΔT</label>
+<label><input type="radio" name="q4" value="c"> E = mc²</label></div>
 
-<div class="quiz-question">
-<p><strong>5. What does a torque wrench control?</strong></p>
-<label><input type="radio" name="q5" value="a"> Cutting speed</label>
-<label><input type="radio" name="q5" value="b"> Hole diameter</label>
-<label><input type="radio" name="q5" value="c"> Tightening torque</label>
-<label><input type="radio" name="q5" value="d"> Surface roughness</label>
-</div>
+<div class="quiz"><p><strong>5. What happens to liquid pressure as depth increases?</strong></p>
+<label><input type="radio" name="q5" value="a"> It decreases</label>
+<label><input type="radio" name="q5" value="b"> It increases</label>
+<label><input type="radio" name="q5" value="c"> It becomes zero</label></div>
 
-<div class="quiz-question">
-<p><strong>6. What is a feeler gauge used for?</strong></p>
-<label><input type="radio" name="q6" value="a"> Measuring small gaps</label>
-<label><input type="radio" name="q6" value="b"> Cutting steel</label>
-<label><input type="radio" name="q6" value="c"> Drilling holes</label>
-<label><input type="radio" name="q6" value="d"> Tightening bolts</label>
-</div>
+<div class="quiz"><p><strong>6. What does flow rate measure?</strong></p>
+<label><input type="radio" name="q6" value="a"> Volume passing per unit time</label>
+<label><input type="radio" name="q6" value="b"> Pipe wall thickness</label>
+<label><input type="radio" name="q6" value="c"> Bearing temperature</label></div>
 
-<div class="quiz-question">
-<p><strong>7. What operation produces an internal thread?</strong></p>
-<label><input type="radio" name="q7" value="a"> Filing</label>
-<label><input type="radio" name="q7" value="b"> Tapping</label>
-<label><input type="radio" name="q7" value="c"> Grinding</label>
-<label><input type="radio" name="q7" value="d"> Reaming</label>
-</div>
+<div class="quiz"><p><strong>7. What principle is represented by the continuity equation?</strong></p>
+<label><input type="radio" name="q7" value="a"> Conservation of mass</label>
+<label><input type="radio" name="q7" value="b"> Conservation of colour</label>
+<label><input type="radio" name="q7" value="c"> Heat radiation</label></div>
 
-<div class="quiz-question">
-<p><strong>8. Which machine rotates the workpiece during turning?</strong></p>
-<label><input type="radio" name="q8" value="a"> Drill press</label>
-<label><input type="radio" name="q8" value="b"> Milling machine</label>
-<label><input type="radio" name="q8" value="c"> Centre lathe</label>
-<label><input type="radio" name="q8" value="d"> Hydraulic press</label>
-</div>
+<div class="quiz"><p><strong>8. Which equation represents Bernoulli's principle in head form?</strong></p>
+<label><input type="radio" name="q8" value="a"> P = F/A</label>
+<label><input type="radio" name="q8" value="b"> P/(ρg) + v²/(2g) + z = constant</label>
+<label><input type="radio" name="q8" value="c"> Q = mcΔT</label></div>
 
-<div class="quiz-question">
-<p><strong>9. What should you do if a grinding wheel is damaged?</strong></p>
-<label><input type="radio" name="q9" value="a"> Continue carefully</label>
-<label><input type="radio" name="q9" value="b"> Increase the speed</label>
-<label><input type="radio" name="q9" value="c"> Use more pressure</label>
-<label><input type="radio" name="q9" value="d"> Stop using it and report it</label>
-</div>
+<div class="quiz"><p><strong>9. What causes major pipe losses?</strong></p>
+<label><input type="radio" name="q9" value="a"> Pipe friction</label>
+<label><input type="radio" name="q9" value="b"> Paint colour</label>
+<label><input type="radio" name="q9" value="c"> Room lighting</label></div>
 
-<div class="quiz-question">
-<p><strong>10. What is a datum?</strong></p>
-<label><input type="radio" name="q10" value="a"> A reference point, line or surface</label>
-<label><input type="radio" name="q10" value="b"> A cutting tool</label>
-<label><input type="radio" name="q10" value="c"> A type of bearing</label>
-<label><input type="radio" name="q10" value="d"> A grinding wheel</label>
-</div>
+<div class="quiz"><p><strong>10. Which component transfers mechanical energy to fluid in a centrifugal pump?</strong></p>
+<label><input type="radio" name="q10" value="a"> Impeller</label>
+<label><input type="radio" name="q10" value="b"> Bearing cap</label>
+<label><input type="radio" name="q10" value="c"> Foundation bolt</label></div>
 
-<div class="quiz-question">
-<p><strong>11. Which instrument checks shaft runout?</strong></p>
-<label><input type="radio" name="q11" value="a"> Hammer</label>
-<label><input type="radio" name="q11" value="b"> Dial indicator</label>
-<label><input type="radio" name="q11" value="c"> Hacksaw</label>
-<label><input type="radio" name="q11" value="d"> File</label>
-</div>
+<div class="quiz"><p><strong>11. What is cavitation associated with?</strong></p>
+<label><input type="radio" name="q11" value="a"> Formation and collapse of vapour cavities</label>
+<label><input type="radio" name="q11" value="b"> Paint deterioration</label>
+<label><input type="radio" name="q11" value="c"> Excessive bolt torque only</label></div>
 
-<div class="quiz-question">
-<p><strong>12. What is the purpose of deburring?</strong></p>
-<label><input type="radio" name="q12" value="a"> Increasing diameter</label>
-<label><input type="radio" name="q12" value="b"> Creating a thread</label>
-<label><input type="radio" name="q12" value="c"> Removing unwanted sharp edges</label>
-<label><input type="radio" name="q12" value="d"> Measuring depth</label>
-</div>
+<div class="quiz"><p><strong>12. Which principle is used in hydraulic presses?</strong></p>
+<label><input type="radio" name="q12" value="a"> Pascal's principle</label>
+<label><input type="radio" name="q12" value="b"> Boyle's law only</label>
+<label><input type="radio" name="q12" value="c"> Newton's cooling law</label></div>
 
-<div class="quiz-question">
-<p><strong>13. What must be done before maintaining powered machinery?</strong></p>
-<label><input type="radio" name="q13" value="a"> Remove all guards</label>
-<label><input type="radio" name="q13" value="b"> Isolate and verify safe energy control</label>
-<label><input type="radio" name="q13" value="c"> Ask someone to hold the switch</label>
-<label><input type="radio" name="q13" value="d"> Start the machine</label>
-</div>
+<div class="quiz"><p><strong>13. What fluid is commonly used in industrial hydraulic systems?</strong></p>
+<label><input type="radio" name="q13" value="a"> Hydraulic oil</label>
+<label><input type="radio" name="q13" value="b"> Dry sand</label>
+<label><input type="radio" name="q13" value="c"> Steel particles</label></div>
 
-<div class="quiz-question">
-<p><strong>14. Which file is suitable for a round internal surface?</strong></p>
-<label><input type="radio" name="q14" value="a"> Round file</label>
-<label><input type="radio" name="q14" value="b"> Square file</label>
-<label><input type="radio" name="q14" value="c"> Flat file only</label>
-<label><input type="radio" name="q14" value="d"> Triangular file only</label>
-</div>
+<div class="quiz"><p><strong>14. What does a pressure-relief valve do?</strong></p>
+<label><input type="radio" name="q14" value="a"> Limits pressure according to its setting</label>
+<label><input type="radio" name="q14" value="b"> Measures temperature</label>
+<label><input type="radio" name="q14" value="c"> Increases pipe diameter</label></div>
 
-<div class="quiz-question">
-<p><strong>15. Why should measuring instruments be calibrated?</strong></p>
-<label><input type="radio" name="q15" value="a"> To make them heavier</label>
-<label><input type="radio" name="q15" value="b"> To change their appearance</label>
-<label><input type="radio" name="q15" value="c"> To support reliable and traceable measurements</label>
-<label><input type="radio" name="q15" value="d"> To sharpen their measuring faces</label>
-</div>
+<div class="quiz"><p><strong>15. What is the purpose of a pump performance curve?</strong></p>
+<label><input type="radio" name="q15" value="a"> Shows pump performance relationships such as head and flow</label>
+<label><input type="radio" name="q15" value="b"> Shows bearing colour</label>
+<label><input type="radio" name="q15" value="c"> Shows bolt thread pitch only</label></div>
 
 <button type="button" onclick="markQuiz()">SUBMIT ASSESSMENT</button>
 <div class="result" id="result"></div>
@@ -878,16 +872,11 @@ answers to see your score.</p>
 
 <section>
 <h2>Subject 07 Complete</h2>
-<p>You have covered workshop safety, hand tools, measuring instruments,
-marking out, fitting, cutting, drilling, tapping, grinding, workshop machines,
-tool care and industrial applications.</p>
-<div class="good">
-<strong>Artisan development target:</strong> You should be able to select the correct
-tool, explain its purpose, describe the safe operating procedure and inspect the
-quality of the completed work.
-</div>
-<p><a href="subject-06.html">← Previous: Engineering Drawing and Design</a></p>
-<p><a href="subject-08.html">Next: Manufacturing Processes →</a></p>
+<p>You have studied fluid properties, pressure, hydrostatics, fluid flow,
+continuity, Bernoulli's principle, pipe losses, pumps, hydraulic systems,
+pneumatics and industrial applications.</p>
+<p><a href="subject-06.html">← Subject 06: Basic Thermodynamics and Heat Transfer</a></p>
+<p><a href="subject-08.html">Subject 08: Mechanical Principles and Simple Machines →</a></p>
 </section>
 
 </main>
@@ -901,28 +890,20 @@ Learn the machine. Understand the system. Master the engineering.
 <script>
 function markQuiz(){
 const answers={
-q1:"b",q2:"c",q3:"a",q4:"b",q5:"c",
-q6:"a",q7:"b",q8:"c",q9:"d",q10:"a",
-q11:"b",q12:"c",q13:"b",q14:"a",q15:"c"
+q1:"b",q2:"a",q3:"a",q4:"a",q5:"b",
+q6:"a",q7:"a",q8:"b",q9:"a",q10:"a",
+q11:"a",q12:"a",q13:"a",q14:"a",q15:"a"
 };
 let score=0,answered=0;
 for(const q in answers){
 const selected=document.querySelector('input[name="'+q+'"]:checked');
-if(selected){
-answered++;
-if(selected.value===answers[q])score++;
-}
+if(selected){answered++;if(selected.value===answers[q])score++;}
 }
 const percentage=Math.round(score/15*100);
-document.getElementById("result").innerHTML=
-"Result: "+score+" / 15 ("+percentage+"%). "+
-answered+" of 15 questions answered."+
-(percentage>=80?" Excellent understanding!":
-percentage>=60?" Good effort. Revise the incorrect topics.":
-" Keep studying and try again.");
+document.getElementById("result").textContent=
+"Score: "+score+"/15 ("+percentage+"%). Questions answered: "+answered+"/15. "+
+(percentage>=80?"Excellent understanding!":percentage>=60?"Good effort. Revise and try again.":"Study the lesson again and attempt the assessment.");
 }
 </script>
-
 </body>
 </html>
-
