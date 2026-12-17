@@ -1,1 +1,262 @@
 
+/* =================================
+   MECHWISE ENGINEERING PLATFORM
+   GLOBAL DESIGN SYSTEM
+================================= */
+
+:root {
+  --background: #080f1d;
+  --surface: #111e32;
+  --surface-light: #172a42;
+  --primary: #38bdf8;
+  --primary-dark: #0284c7;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --border: #263750;
+  --success: #22c55e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* HEADER */
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--primary);
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.header-subtitle {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* PAGE LAYOUT */
+
+.container {
+  width: 88%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.page-section {
+  padding: 45px 0;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* HERO */
+
+.hero {
+  padding: 65px 6%;
+  background: linear-gradient(120deg, #102541, #080f1d);
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.hero h1 span {
+  color: var(--primary);
+}
+
+.hero p {
+  max-width: 650px;
+  color: #b4c3d5;
+}
+
+/* CARDS */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 23px;
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--primary);
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* LESSON PAGES */
+
+.lesson-header {
+  padding: 40px 6%;
+  background: #10243a;
+  border-bottom: 1px solid var(--border);
+}
+
+.breadcrumb {
+  color: var(--primary);
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.lesson-header h1 {
+  font-size: clamp(26px, 5vw, 38px);
+  margin-bottom: 12px;
+}
+
+.lesson-header p {
+  color: #b4c3d5;
+  max-width: 700px;
+}
+
+.lesson-content {
+  padding: 35px 6%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.lesson-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 22px;
+}
+
+.lesson-block h2 {
+  color: var(--primary);
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.lesson-block p {
+  color: #cbd5e1;
+  margin-bottom: 12px;
+}
+
+.lesson-block ul {
+  padding-left: 22px;
+  color: #cbd5e1;
+}
+
+.lesson-block li {
+  margin-bottom: 9px;
+}
+
+/* NAVIGATION */
+
+.lesson-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--primary-dark);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 7px;
+  border: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #0369a1;
+}
+
+/* FOOTER */
+
+.site-footer {
+  text-align: center;
+  padding: 30px 15px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 40px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+  .site-header {
+    padding: 16px 5%;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .container {
+    width: 90%;
+  }
+
+  .lesson-navigation {
+    flex-direction: column;
+  }
+
+  .lesson-navigation .btn {
+    text-align: center;
+  }
+}
+
