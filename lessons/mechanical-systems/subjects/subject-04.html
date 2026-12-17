@@ -1,1 +1,554 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MECHWISE | Subject 04 - Work, Energy and Power</title>
+<style>
+:root{--bg:#07111f;--panel:#101e30;--blue:#168cff;--cyan:#39c5ff;--text:#eaf3ff;--muted:#a8bad0;--line:#263d56;--green:#43d49b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif;line-height:1.7}
+header{padding:30px 6%;background:linear-gradient(120deg,#0c2340,#07111f);border-bottom:1px solid var(--line)}
+.brand{color:var(--cyan);font-weight:bold;letter-spacing:3px;font-size:14px}
+header h1{font-size:clamp(27px,5vw,42px);margin:12px 0}
+header p{color:var(--muted);max-width:850px}
+nav{background:#0c1929;padding:12px 6%;border-bottom:1px solid var(--line)}
+nav a{color:var(--cyan);text-decoration:none;margin-right:15px;font-size:14px}
+main{max-width:1050px;margin:auto;padding:24px 5% 70px}
+section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;margin:20px 0}
+h2{color:var(--cyan);font-size:23px;border-bottom:1px solid var(--line);padding-bottom:9px}
+h3{color:#8fcaff;margin-top:23px}
+p,li{color:#d2dfed}
+.formula{background:#061321;border-left:4px solid var(--blue);padding:14px;margin:14px 0;border-radius:5px;font-family:monospace;font-size:16px;overflow-wrap:anywhere}
+.example{background:#102b32;border-left:4px solid var(--green);padding:14px;margin:14px 0;border-radius:5px}
+.warning{background:#352717;border-left:4px solid #e5a344;padding:13px;margin:14px 0}
+.diagram{background:#071521;border:1px solid var(--line);border-radius:9px;padding:12px;margin:15px 0;text-align:center}
+svg{max-width:100%;height:auto}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px;text-align:left}
+th{background:#17314d;color:var(--cyan)}
+button{background:var(--blue);color:white;border:0;border-radius:7px;padding:11px 17px;font-weight:bold;cursor:pointer}
+.question{padding:15px 0;border-bottom:1px solid var(--line)}
+.question label{display:block;padding:4px;color:#d2dfed}
+.result{font-weight:bold;color:var(--green);margin-top:15px}
+footer{text-align:center;color:var(--muted);padding:30px;border-top:1px solid var(--line)}
+a{color:var(--cyan)}
+</style>
+</head>
+<body>
+
+<header>
+<div class="brand">MECHWISE ENGINEERING ACADEMY</div>
+<h1>Subject 04: Work, Energy and Power</h1>
+<p>Understanding the physical principles that make industrial machinery operate, lift loads, move materials, rotate shafts and transfer energy.</p>
+<p><strong>Department:</strong> Mechanical Engineering Fundamentals</p>
+<p><strong>Level:</strong> Foundation to intermediate engineering</p>
+</header>
+
+<nav>
+<a href="../../../index.html">Home</a>
+<a href="subject-01.html">Subject 01</a>
+<a href="subject-02.html">Subject 02</a>
+<a href="subject-03.html">Subject 03</a>
+</nav>
+
+<main>
+
+<section>
+<h2>1. Learning objectives</h2>
+<p>By the end of this subject, learners should be able to:</p>
+<ul>
+<li>Explain the meaning of mechanical work.</li>
+<li>Identify different forms of energy.</li>
+<li>Explain energy conversion in industrial machinery.</li>
+<li>Calculate work done by a force.</li>
+<li>Calculate kinetic and potential energy.</li>
+<li>Understand power and its relationship with work and time.</li>
+<li>Calculate mechanical power and rotating shaft power.</li>
+<li>Explain torque and rotational power.</li>
+<li>Calculate mechanical efficiency and energy losses.</li>
+<li>Apply these principles to pumps, conveyors, hoists, crushers, mills and other machinery.</li>
+</ul>
+</section>
+
+<section>
+<h2>2. Introduction to work, energy and power</h2>
+<p>Work, energy and power are fundamental concepts in mechanical engineering. They explain how machines perform useful tasks and how energy is transferred through mechanical systems.</p>
+<h3>Work</h3>
+<p>Work occurs when a force causes an object to move through a distance in the direction of that force.</p>
+<h3>Energy</h3>
+<p>Energy is the capacity to perform work. Machines require energy to operate, whether supplied by electricity, fuel, compressed air, hydraulic pressure or another source.</p>
+<h3>Power</h3>
+<p>Power describes how quickly work is performed or energy is transferred.</p>
+<div class="formula">Work = Force × Distance</div>
+<div class="formula">Energy = Capacity to perform work</div>
+<div class="formula">Power = Work ÷ Time</div>
+</section>
+
+<section>
+<h2>3. Engineering units</h2>
+<table>
+<tr><th>Quantity</th><th>SI unit</th><th>Symbol</th></tr>
+<tr><td>Force</td><td>Newton</td><td>N</td></tr>
+<tr><td>Distance</td><td>Metre</td><td>m</td></tr>
+<tr><td>Work</td><td>Joule</td><td>J</td></tr>
+<tr><td>Energy</td><td>Joule</td><td>J</td></tr>
+<tr><td>Power</td><td>Watt</td><td>W</td></tr>
+<tr><td>Torque</td><td>Newton metre</td><td>Nm</td></tr>
+<tr><td>Time</td><td>Second</td><td>s</td></tr>
+<tr><td>Mass</td><td>Kilogram</td><td>kg</td></tr>
+</table>
+<p>Important conversions:</p>
+<ul>
+<li>1 kW = 1 000 W.</li>
+<li>1 MW = 1 000 000 W.</li>
+<li>1 kJ = 1 000 J.</li>
+<li>1 hour = 3 600 seconds.</li>
+<li>1 minute = 60 seconds.</li>
+<li>1 tonne = 1 000 kg.</li>
+</ul>
+</section>
+
+<section>
+<h2>4. Work done by a force</h2>
+<p>Mechanical work is done when a force produces displacement.</p>
+<div class="formula">W = F × s</div>
+<p>Where:</p>
+<ul>
+<li>W = Work in joules (J).</li>
+<li>F = Force in newtons (N).</li>
+<li>s = Displacement in metres (m).</li>
+</ul>
+<div class="diagram">
+<svg viewBox="0 0 520 190" role="img" aria-label="A force pushing a box horizontally">
+<rect x="160" y="65" width="110" height="75" rx="5" fill="#173e60" stroke="#39c5ff" stroke-width="3"/>
+<circle cx="185" cy="146" r="9" fill="none" stroke="#39c5ff" stroke-width="3"/>
+<circle cx="245" cy="146" r="9" fill="none" stroke="#39c5ff" stroke-width="3"/>
+<path d="M75 100 H145 M132 88 L145 100 L132 112" fill="none" stroke="#43d49b" stroke-width="4"/>
+<text x="83" y="83" fill="#43d49b">Force</text>
+<path d="M160 170 H370 M358 158 L370 170 L358 182" fill="none" stroke="#39c5ff" stroke-width="3"/>
+<text x="270" y="163" fill="#39c5ff">Displacement</text>
+<text x="215" y="105" fill="#eaf3ff" text-anchor="middle">Load</text>
+</svg>
+</div>
+<h3>Worked example 1</h3>
+<div class="example">A fitter applies a force of 200 N to move a component through 3 metres.<br><br>Given:<br>F = 200 N<br>s = 3 m<br><br>Formula:<br>W = F × s<br><br>Calculation:<br>W = 200 × 3<br><strong>Answer = 600 J</strong></div>
+<h3>4.1 Work at an angle</h3>
+<p>If a force is applied at an angle to the direction of movement, only the component of the force in the direction of movement performs work.</p>
+<div class="formula">W = F × s × cos θ</div>
+<p>Where θ is the angle between the force and the displacement.</p>
+<h3>4.2 When is no mechanical work done?</h3>
+<ul>
+<li>When there is no displacement.</li>
+<li>When a force acts perpendicular to the displacement.</li>
+<li>When an object is held stationary, despite the effort required to hold it.</li>
+</ul>
+<p>For example, a fitter may hold a heavy component stationary. The fitter experiences physical effort, but mechanical work on the stationary component is zero because there is no displacement.</p>
+</section>
+
+<section>
+<h2>5. Energy and its forms</h2>
+<p>Energy exists in different forms. Industrial machines convert energy from one form into another.</p>
+<h3>5.1 Kinetic energy</h3>
+<p>Kinetic energy is the energy possessed by an object because of its motion.</p>
+<div class="formula">KE = ½mv²</div>
+<p>Where m is mass in kg and v is velocity in m/s.</p>
+<div class="example">A 100 kg machine component moves at 4 m/s.<br><br>KE = ½ × 100 × 4²<br>KE = 50 × 16<br><strong>KE = 800 J</strong></div>
+<h3>5.2 Potential energy</h3>
+<p>Gravitational potential energy is energy stored because of an object's height above a reference level.</p>
+<div class="formula">PE = mgh</div>
+<p>Where:</p>
+<ul><li>m = Mass in kg.</li><li>g = Gravitational acceleration, approximately 9.81 m/s².</li><li>h = Height in metres.</li></ul>
+<div class="example">A 500 kg component is lifted 2 metres.<br><br>PE = 500 × 9.81 × 2<br><strong>PE = 9 810 J</strong></div>
+<h3>5.3 Elastic potential energy</h3>
+<p>Elastic potential energy is stored when an elastic object is deformed, such as a spring being compressed or stretched.</p>
+<div class="formula">E = ½kx²</div>
+<p>Where k is the spring stiffness in N/m and x is the displacement from its natural position in metres.</p>
+<h3>5.4 Electrical energy</h3>
+<p>Electrical energy powers motors, pumps, fans, compressors and many industrial control systems.</p>
+<h3>5.5 Chemical energy</h3>
+<p>Chemical energy is stored in substances such as fuels and batteries. It can be converted into heat, electrical or mechanical energy.</p>
+<h3>5.6 Thermal energy</h3>
+<p>Thermal energy is associated with temperature and the internal energy of materials. It is important in furnaces, boilers, heat exchangers and smelting processes.</p>
+</section>
+
+<section>
+<h2>6. Energy conversion in machinery</h2>
+<p>Most industrial machines convert energy from one form into another.</p>
+<table>
+<tr><th>Machine</th><th>Energy conversion</th></tr>
+<tr><td>Electric motor</td><td>Electrical to mechanical</td></tr>
+<tr><td>Diesel engine</td><td>Chemical to thermal to mechanical</td></tr>
+<tr><td>Hydraulic pump</td><td>Mechanical to hydraulic</td></tr>
+<tr><td>Air compressor</td><td>Mechanical to pneumatic</td></tr>
+<tr><td>Electric furnace</td><td>Electrical to thermal</td></tr>
+<tr><td>Generator</td><td>Mechanical to electrical</td></tr>
+<tr><td>Fan</td><td>Mechanical to movement of air</td></tr>
+</table>
+<div class="diagram">
+<svg viewBox="0 0 520 170" role="img" aria-label="Energy conversion through an electric motor and pump">
+<rect x="10" y="35" width="130" height="75" rx="8" fill="#142e49" stroke="#39c5ff" stroke-width="2"/>
+<text x="75" y="66" text-anchor="middle" fill="#eaf3ff">Electrical</text>
+<text x="75" y="86" text-anchor="middle" fill="#eaf3ff">Energy</text>
+<path d="M145 73 H185 M173 61 L185 73 L173 85" stroke="#43d49b" stroke-width="3" fill="none"/>
+<rect x="190" y="35" width="130" height="75" rx="8" fill="#142e49" stroke="#39c5ff" stroke-width="2"/>
+<text x="255" y="66" text-anchor="middle" fill="#eaf3ff">Electric</text>
+<text x="255" y="86" text-anchor="middle" fill="#eaf3ff">Motor</text>
+<path d="M325 73 H365 M353 61 L365 73 L353 85" stroke="#43d49b" stroke-width="3" fill="none"/>
+<rect x="370" y="35" width="140" height="75" rx="8" fill="#142e49" stroke="#39c5ff" stroke-width="2"/>
+<text x="440" y="66" text-anchor="middle" fill="#eaf3ff">Pump</text>
+<text x="440" y="86" text-anchor="middle" fill="#eaf3ff">Hydraulic energy</text>
+<text x="260" y="145" fill="#a8bad0" text-anchor="middle">Simplified energy conversion pathway</text>
+</svg>
+</div>
+<p>In a pump installation, electrical energy drives the motor. The motor rotates the pump shaft and impeller. The pump transfers energy to the liquid, allowing it to move through the pipework.</p>
+</section>
+
+<section>
+<h2>7. Conservation of energy</h2>
+<p>The law of conservation of energy states that energy cannot be created or destroyed. It can only be transferred or transformed from one form to another.</p>
+<p>For example, in a falling object, gravitational potential energy decreases while kinetic energy increases. Some energy may also be transferred into heat and sound because of air resistance and friction.</p>
+<div class="example"><strong>Industrial example:</strong> In a conveyor drive, electrical energy is converted into motor shaft power, which is transferred through a gearbox and pulley system to move the belt. Some energy is dissipated through friction, heat, sound and vibration.</div>
+</section>
+
+<section>
+<h2>8. Power</h2>
+<p>Power is the rate at which work is done or energy is transferred.</p>
+<div class="formula">P = W ÷ t</div>
+<p>Where:</p>
+<ul><li>P = Power in watts.</li><li>W = Work in joules.</li><li>t = Time in seconds.</li></ul>
+<div class="example">A machine performs 12 000 J of work in 20 seconds.<br><br>P = 12 000 ÷ 20<br><strong>P = 600 W</strong></div>
+<h3>8.1 Kilowatts</h3>
+<p>Large industrial machines commonly use kilowatts or megawatts.</p>
+<div class="formula">1 kW = 1 000 W</div>
+<div class="example">A motor has a rated output power of 30 000 W.<br>30 000 ÷ 1 000 = <strong>30 kW</strong>.</div>
+<h3>8.2 Power and lifting</h3>
+<p>When a load is lifted vertically at constant speed, useful mechanical power can be calculated from:</p>
+<div class="formula">P = mgv</div>
+<p>Where v is the vertical lifting speed in m/s.</p>
+<div class="example">A 1 000 kg load is lifted vertically at 0.2 m/s.<br><br>P = 1 000 × 9.81 × 0.2<br><strong>P = 1 962 W = 1.962 kW</strong></div>
+<p>This is ideal lifting power. Actual motor input must account for system losses and the equipment design.</p>
+</section>
+
+<section>
+<h2>9. Torque and rotational power</h2>
+<p>Torque is the turning effect of a force around a shaft or axis.</p>
+<div class="formula">T = F × r</div>
+<p>Where T is torque in Nm, F is force in N and r is perpendicular distance in metres.</p>
+<div class="example">A force of 150 N acts perpendicular to a spanner 0.4 m long.<br><br>T = 150 × 0.4<br><strong>T = 60 Nm</strong></div>
+<h3>9.1 Rotational power</h3>
+<p>Rotating machines transfer power through shafts, couplings, gears and pulleys.</p>
+<div class="formula">P = T × ω</div>
+<p>Where ω is angular velocity in radians per second.</p>
+<div class="formula">ω = 2πN ÷ 60</div>
+<p>Where N is rotational speed in RPM.</p>
+<p>A commonly used engineering formula is:</p>
+<div class="formula">P(kW) = (T × N) ÷ 9550</div>
+<p>Where T is torque in Nm and N is RPM.</p>
+<div class="example">A motor shaft produces 100 Nm of torque at 1 450 RPM.<br><br>P = (100 × 1 450) ÷ 9550<br><strong>P ≈ 15.18 kW</strong></div>
+<div class="warning">The rotational power formula calculates mechanical shaft power under the stated conditions. It does not automatically give electrical input power.</div>
+</section>
+
+<section>
+<h2>10. Mechanical efficiency</h2>
+<p>Efficiency compares useful output with the energy or power supplied to a system.</p>
+<div class="formula">Efficiency = (Useful output ÷ Input) × 100%</div>
+<p>Efficiency is commonly represented by the Greek letter η (eta).</p>
+<div class="example">A gearbox receives 20 kW and delivers 18 kW.<br><br>Efficiency = (18 ÷ 20) × 100<br><strong>Efficiency = 90%</strong></div>
+<h3>10.1 Energy losses</h3>
+<p>Real machines lose some input energy through:</p>
+<ul>
+<li>Friction between moving components.</li>
+<li>Bearing losses.</li>
+<li>Gear meshing losses.</li>
+<li>Air resistance and fluid turbulence.</li>
+<li>Heat generation.</li>
+<li>Electrical resistance in motors.</li>
+<li>Vibration and sound.</li>
+</ul>
+<h3>10.2 Combined efficiency</h3>
+<p>For components connected in series, the overall efficiency is the product of their individual efficiencies expressed as decimals.</p>
+<div class="example">A motor is 90% efficient and a gearbox is 95% efficient.<br><br>Overall efficiency = 0.90 × 0.95 × 100%<br><strong>Overall efficiency = 85.5%</strong></div>
+</section>
+
+<section>
+<h2>11. Work and power in pumps</h2>
+<p>A centrifugal pump transfers energy from its rotating impeller to a liquid. The energy supplied helps the liquid overcome elevation differences, friction and system resistance.</p>
+<div class="diagram">
+<svg viewBox="0 0 520 245" role="img" aria-label="Simplified centrifugal pump energy transfer">
+<rect x="30" y="90" width="120" height="90" rx="8" fill="#142e49" stroke="#39c5ff" stroke-width="3"/>
+<text x="90" y="125" text-anchor="middle" fill="#eaf3ff">Electric</text>
+<text x="90" y="146" text-anchor="middle" fill="#eaf3ff">Motor</text>
+<path d="M152 135 H185" stroke="#43d49b" stroke-width="4"/>
+<path d="M175 125 L185 135 L175 145" stroke="#43d49b" fill="none" stroke-width="3"/>
+<path d="M190 100 Q230 65 280 100 Q300 135 280 170 Q230 205 190 170 Z" fill="#163957" stroke="#39c5ff" stroke-width="3"/>
+<circle cx="235" cy="135" r="18" fill="none" stroke="#43d49b" stroke-width="3"/>
+<path d="M235 117 Q260 120 252 145 Q245 155 235 135" fill="#39c5ff"/>
+<text x="235" y="220" text-anchor="middle" fill="#eaf3ff">Pump</text>
+<path d="M280 135 H330 V75 H450" fill="none" stroke="#39c5ff" stroke-width="8"/>
+<path d="M435 63 L450 75 L435 87" fill="none" stroke="#43d49b" stroke-width="3"/>
+<text x="385" y="55" fill="#43d49b" text-anchor="middle">Discharge</text>
+<path d="M190 135 H90 V195" fill="none" stroke="#39c5ff" stroke-width="8"/>
+<text x="90" y="220" fill="#eaf3ff" text-anchor="middle">Suction</text>
+</svg>
+</div>
+<h3>11.1 Hydraulic power</h3>
+<p>For a fluid system, hydraulic power can be calculated using:</p>
+<div class="formula">P = p × Q</div>
+<p>Where p is pressure in Pa and Q is volumetric flow rate in m³/s.</p>
+<p>In practical units:</p>
+<div class="formula">P(kW) = Pressure(bar) × Flow(m³/h) ÷ 36</div>
+<div class="example">A pump delivers 100 m³/h at a pressure of 5 bar.<br><br>P = (5 × 100) ÷ 36<br><strong>Hydraulic power = 13.89 kW</strong></div>
+<p>This is hydraulic output power, not necessarily the motor's electrical input power.</p>
+</section>
+
+<section>
+<h2>12. Work and power in conveyor systems</h2>
+<p>Conveyor systems transport ore, coal, concentrates, slag and other materials in industrial plants.</p>
+<p>The motor supplies mechanical power through a coupling and gearbox to the drive pulley. The pulley transfers force to the conveyor belt, moving the material.</p>
+<h3>12.1 Useful conveyor power</h3>
+<div class="formula">P = F × v</div>
+<p>Where F is the effective pulling force in newtons and v is belt speed in m/s.</p>
+<div class="example">A conveyor requires a pulling force of 8 000 N and operates at 2 m/s.<br><br>P = 8 000 × 2<br><strong>P = 16 000 W = 16 kW</strong></div>
+<p>Actual drive power must allow for friction, starting loads, gradients, belt resistance and other losses.</p>
+</section>
+
+<section>
+<h2>13. Work and power in underground mining equipment</h2>
+<p>Underground machinery depends on controlled energy transfer to perform demanding operations.</p>
+<h3>13.1 Load-haul-dump machines (LHD)</h3>
+<p>An LHD machine uses mechanical and hydraulic systems to lift, crowd and transport broken rock. Hydraulic cylinders perform work by applying force through movement.</p>
+<h3>13.2 Underground rock drills</h3>
+<p>Drilling machines use electrical, pneumatic or hydraulic power to create rotation and impact energy for drilling operations.</p>
+<h3>13.3 Shaft winding systems</h3>
+<p>Winding systems use motors, brakes, ropes and sheaves to move loads and conveyances vertically. Potential energy increases when a load is lifted.</p>
+<h3>13.4 Ventilation fans</h3>
+<p>Ventilation fans convert shaft power into movement of air through underground workings. Fan performance depends on airflow, pressure and system resistance.</p>
+</section>
+
+<section>
+<h2>14. Work and power in mineral processing</h2>
+<h3>14.1 Ball mills</h3>
+<p>Ball mills use rotating drums and grinding media to reduce ore particle size. The motor supplies power to overcome resistance and maintain rotation while grinding takes place.</p>
+<h3>14.2 Crushers</h3>
+<p>Crushers convert motor power into mechanical forces that break rock into smaller particles.</p>
+<h3>14.3 Slurry pumps</h3>
+<p>Slurry pumps transfer mixtures of liquid and solids. They require sufficient hydraulic power to overcome pipeline friction, elevation and process resistance.</p>
+<h3>14.4 Vibrating screens</h3>
+<p>Vibrating screens use rotating or linear motion to separate materials according to particle size. Energy is transferred to the screen structure and material.</p>
+</section>
+
+<section>
+<h2>15. Work and power in smelting operations</h2>
+<p>Smelting plants use large quantities of thermal and mechanical energy.</p>
+<ul>
+<li>Furnace systems convert electrical or chemical energy into heat.</li>
+<li>Blower fans supply air or process gases.</li>
+<li>Charging systems move raw materials into furnaces.</li>
+<li>Tilting mechanisms use hydraulic or mechanical power to move furnace vessels.</li>
+<li>Overhead cranes lift and transport heavy equipment and materials.</li>
+<li>Waste heat boilers recover useful thermal energy from hot gases.</li>
+</ul>
+<p>A mechanical fitter should understand how drives, bearings, gearboxes, pumps and hydraulic cylinders transfer power in these systems.</p>
+</section>
+
+<section>
+<h2>16. Work and power in refinery operations</h2>
+<p>Refinery operations use mechanical equipment to transfer fluids, circulate electrolytes, lift materials and maintain process conditions.</p>
+<ul>
+<li>Electrolyte circulation pumps transfer hydraulic energy to process liquids.</li>
+<li>Heat exchangers transfer thermal energy between fluids.</li>
+<li>Agitators use rotating shafts and impellers to mix liquids.</li>
+<li>Overhead cranes transfer mechanical energy to lift anodes and cathodes.</li>
+<li>Filtration systems use pressure differences to separate solids from liquids.</li>
+<li>Industrial fans move process and ventilation gases.</li>
+</ul>
+</section>
+
+<section>
+<h2>17. Energy losses and maintenance</h2>
+<p>Mechanical problems can increase energy consumption and reduce machine efficiency.</p>
+<table>
+<tr><th>Condition</th><th>Possible effect</th></tr>
+<tr><td>Misalignment</td><td>Increased vibration and bearing/coupling losses</td></tr>
+<tr><td>Incorrect lubrication</td><td>Increased friction and heat</td></tr>
+<tr><td>Worn bearings</td><td>Increased resistance and vibration</td></tr>
+<tr><td>Damaged gears</td><td>Power transmission losses and noise</td></tr>
+<tr><td>Blocked pump suction</td><td>Reduced flow and possible cavitation</td></tr>
+<tr><td>Excessive belt tension</td><td>Increased bearing and belt loading</td></tr>
+<tr><td>Loose foundations</td><td>Vibration and possible damage</td></tr>
+</table>
+<h3>17.1 Practical maintenance example</h3>
+<p>A pump motor begins drawing more electrical power than normal while delivering less flow.</p>
+<p>Possible investigation areas include:</p>
+<ol>
+<li>Check the operating conditions and process demand.</li>
+<li>Inspect the suction and discharge conditions.</li>
+<li>Check for mechanical binding or excessive friction.</li>
+<li>Inspect bearing condition and lubrication.</li>
+<li>Check coupling alignment and foundation condition.</li>
+<li>Compare operating readings with manufacturer data and previous records.</li>
+</ol>
+<div class="warning">Electrical measurements and internal inspections must be performed by authorised personnel under the correct isolation and safety procedures.</div>
+</section>
+
+<section>
+<h2>18. Advanced worked calculations</h2>
+<h3>Example 1: Work lifting a load</h3>
+<p>A crane lifts a 2 000 kg load through 5 metres.</p>
+<div class="formula">W = mgh</div>
+<div class="example">W = 2 000 × 9.81 × 5<br><strong>W = 98 100 J</strong></div>
+<h3>Example 2: Power required to lift a load</h3>
+<p>The same load is lifted in 20 seconds.</p>
+<div class="formula">P = W ÷ t</div>
+<div class="example">P = 98 100 ÷ 20<br><strong>P = 4 905 W = 4.905 kW</strong></div>
+<h3>Example 3: Motor and gearbox output</h3>
+<p>A motor supplies 30 kW to a gearbox with an efficiency of 90%.</p>
+<div class="formula">Output power = Input power × Efficiency</div>
+<div class="example">Output = 30 × 0.90<br><strong>Output = 27 kW</strong></div>
+<h3>Example 4: Energy consumption</h3>
+<p>A 15 kW motor operates for 8 hours at its rated output power.</p>
+<div class="formula">Energy = Power × Time</div>
+<div class="example">Energy = 15 × 8<br><strong>Energy = 120 kWh</strong></div>
+<p>This is the energy delivered at the stated output rating. Actual electrical energy consumption depends on the motor's input power and operating load.</p>
+<h3>Example 5: Rotating shaft</h3>
+<p>A shaft operates at 1 000 RPM and transmits 200 Nm.</p>
+<div class="formula">P(kW) = TN ÷ 9550</div>
+<div class="example">P = (200 × 1 000) ÷ 9550<br><strong>P = 20.94 kW</strong></div>
+</section>
+
+<section>
+<h2>19. Important formulas</h2>
+<table>
+<tr><th>Quantity</th><th>Formula</th></tr>
+<tr><td>Work</td><td>W = Fs</td></tr>
+<tr><td>Work at an angle</td><td>W = Fs cos θ</td></tr>
+<tr><td>Kinetic energy</td><td>KE = ½mv²</td></tr>
+<tr><td>Potential energy</td><td>PE = mgh</td></tr>
+<tr><td>Spring energy</td><td>E = ½kx²</td></tr>
+<tr><td>Power</td><td>P = W/t</td></tr>
+<tr><td>Torque</td><td>T = Fr</td></tr>
+<tr><td>Angular velocity</td><td>ω = 2πN/60</td></tr>
+<tr><td>Rotational power</td><td>P = Tω</td></tr>
+<tr><td>Rotational power (kW)</td><td>P = TN/9550</td></tr>
+<tr><td>Hydraulic power</td><td>P = pQ</td></tr>
+<tr><td>Conveyor power</td><td>P = Fv</td></tr>
+<tr><td>Efficiency</td><td>η = Output/Input × 100%</td></tr>
+<tr><td>Lifting power</td><td>P = mgv</td></tr>
+<tr><td>Energy consumption</td><td>E = Pt</td></tr>
+</table>
+</section>
+
+<section>
+<h2>20. Safety considerations</h2>
+<ul>
+<li>Stored energy can remain in hydraulic accumulators, compressed air systems and elevated loads.</li>
+<li>Rotating shafts, couplings and pulleys can cause serious injuries.</li>
+<li>Gravity creates potential energy in suspended or elevated components.</li>
+<li>Springs may release stored elastic energy unexpectedly.</li>
+<li>Hydraulic pressure must be safely released before work begins.</li>
+<li>Electrical energy must be isolated and verified by authorised personnel.</li>
+<li>Never work underneath a suspended load.</li>
+</ul>
+<p>Always apply site lockout procedures, verify isolation, control stored energy and use approved lifting equipment.</p>
+</section>
+
+<section>
+<h2>21. Knowledge assessment</h2>
+<p>Answer all 15 questions and submit your answers to check your understanding.</p>
+<form id="quiz">
+<div id="questions"></div>
+<button type="submit">Submit assessment</button>
+<button type="button" onclick="resetQuiz()" style="background:#344b64;margin-left:7px">Reset</button>
+</form>
+<div id="result" class="result" aria-live="polite"></div>
+</section>
+
+<section>
+<h2>22. Practical workshop activities</h2>
+<ol>
+<li>Calculate the work required to move a component using a known force and distance.</li>
+<li>Calculate the potential energy of a component lifted to a known height.</li>
+<li>Determine the power of a motor using shaft torque and RPM readings.</li>
+<li>Calculate the output power of a gearbox using its efficiency.</li>
+<li>Calculate the energy consumed by a motor over a known operating period.</li>
+<li>Calculate hydraulic power using pressure and flow readings.</li>
+<li>Identify possible mechanical energy losses during a pump inspection.</li>
+</ol>
+<p class="warning">Use training equipment and approved procedures. Never approach running machinery to measure force, torque or speed unless a safe approved measurement method is in place.</p>
+</section>
+
+<section>
+<h2>23. Subject completion</h2>
+<p>You have studied the principles of work, energy, power, torque and efficiency. These principles are used throughout mechanical engineering, from small workshop tools to large mining and industrial machinery.</p>
+<p><strong>Next subject:</strong> Subject 05 — Engineering Mathematics.</p>
+<p><a href="subject-03.html">← Previous: Forces, Motion and Mechanics</a></p>
+<a href="subject-05.html">Next: Engineering Mathematics →</a>
+</section>
+
+</main>
+
+<footer>
+MECHWISE ENGINEERING ACADEMY<br>
+Engineering knowledge. Practical understanding. Professional growth.
+</footer>
+
+<script>
+const questions=[
+{q:"1. What is mechanical work?",o:["Force without movement","Force causing displacement","Mass multiplied by time","Power multiplied by distance"],a:1},
+{q:"2. What is the SI unit of work?",o:["Newton","Watt","Joule","Pascal"],a:2},
+{q:"3. What is the formula for work?",o:["W=F×s","W=m×a","W=P÷t","W=F÷A"],a:0},
+{q:"4. What is kinetic energy?",o:["Energy due to height","Energy due to motion","Energy due to temperature only","Energy stored in a battery only"],a:1},
+{q:"5. What is the formula for potential energy?",o:["½mv²","F×s","mgh","T×N"],a:2},
+{q:"6. What is the SI unit of power?",o:["Joule","Newton","Watt","Metre"],a:2},
+{q:"7. A machine performs 1 000 J of work in 10 seconds. What is its power?",o:["10 W","100 W","1 000 W","10 000 W"],a:1},
+{q:"8. What is torque?",o:["A turning effect of force","A type of energy","A measure of mass","A measure of temperature"],a:0},
+{q:"9. What is the unit of torque?",o:["Watt","Joule","Newton metre","Pascal"],a:2},
+{q:"10. What is the approximate value of gravitational acceleration on Earth?",o:["5.0 m/s²","9.81 m/s²","15 m/s²","20 m/s²"],a:1},
+{q:"11. A motor receives 20 kW and delivers 18 kW. What is its efficiency?",o:["80%","85%","90%","95%"],a:2},
+{q:"12. What does a hydraulic pump convert?",o:["Hydraulic energy into electrical energy","Mechanical energy into hydraulic energy","Heat into chemical energy","Light into sound"],a:1},
+{q:"13. What is the rotational power formula in kW when torque is in Nm and speed in RPM?",o:["TN/9550","T/N","N/T","T×N×9550"],a:0},
+{q:"14. Which of these can cause mechanical energy losses?",o:["Friction","Heat","Vibration","All of the above"],a:3},
+{q:"15. What is the unit of electrical energy commonly used for electricity consumption?",o:["kWh","Nm","MPa","RPM"],a:0}
+];
+const container=document.getElementById("questions");
+questions.forEach((q,i)=>{
+const div=document.createElement("div");
+div.className="question";
+const title=document.createElement("strong");
+title.textContent=q.q;
+div.appendChild(title);
+q.o.forEach((option,j)=>{
+const label=document.createElement("label");
+const radio=document.createElement("input");
+radio.type="radio";
+radio.name="q"+i;
+radio.value=j;
+label.appendChild(radio);
+label.appendChild(document.createTextNode(" "+String.fromCharCode(65+j)+". "+option));
+div.appendChild(label);
+});
+container.appendChild(div);
+});
+document.getElementById("quiz").addEventListener("submit",function(e){
+e.preventDefault();
+let score=0,answered=0;
+questions.forEach((q,i)=>{
+const selected=document.querySelector('input[name="q'+i+'"]:checked');
+if(selected){answered++;if(Number(selected.value)===q.a)score++;}
+});
+const percent=Math.round(score/questions.length*100);
+document.getElementById("result").textContent=
+"Result: "+score+"/"+questions.length+" ("+percent+"%). Questions answered: "+answered+". "+
+(percent>=80?"Excellent work!":percent>=60?"Good effort. Revise the topics you missed.":"Keep studying and try again.");
+});
+function resetQuiz(){
+document.getElementById("quiz").reset();
+document.getElementById("result").textContent="";
+}
+</script>
+
+</body>
+</html>
+
