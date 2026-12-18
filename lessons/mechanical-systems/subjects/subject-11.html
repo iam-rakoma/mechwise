@@ -1,111 +1,1027 @@
 
+<div id="mechwise-subject-11">
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Subject 11 | Introduction to Industrial Machinery — MECHWISE</title>
 <style>
-:root{--bg:#07111f;--p:#101f32;--p2:#142942;--b:#168cff;--c:#55c8ff;--t:#eaf3ff;--m:#a8bad0;--l:#29415c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.65 Arial}header{padding:28px 6%;background:linear-gradient(120deg,#0c2542,#07111f);border-bottom:1px solid var(--l)}header small{color:var(--c);letter-spacing:2px}h1{font-size:clamp(28px,5vw,43px);line-height:1.15}.muted{color:var(--m)}.layout{display:grid;grid-template-columns:250px 1fr;max-width:1450px;margin:auto}.side{padding:18px;border-right:1px solid var(--l);position:sticky;top:0;height:100vh;overflow:auto}.side a{display:block;padding:7px 9px;color:var(--m);text-decoration:none;font-size:14px}.side a:hover{background:var(--p2);color:white}.side b{display:block;color:var(--c);margin:14px 5px 4px;font-size:12px}main{padding:25px;min-width:0}.card{background:var(--p);border:1px solid var(--l);border-radius:12px;padding:21px;margin-bottom:20px}.card h2{color:var(--c);margin-top:0}.card h3{color:#d9ebff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}.tile{background:var(--p2);padding:15px;border-radius:8px;border:1px solid var(--l)}figure{background:#081725;padding:12px;border-radius:8px;margin:16px 0}figure img{width:100%;max-height:380px;object-fit:contain;background:white}figcaption{font-size:13px;color:var(--m)}.formula{background:#06101c;border-left:4px solid var(--b);padding:12px;margin:12px 0;font-family:Consolas,monospace}.note{background:#102b2b;border-left:4px solid #50d6a0;padding:13px}.warn{background:#302719;border-left:4px solid #ffb84d;padding:13px}.quiz-q{padding:12px 0;border-bottom:1px solid var(--l)}.quiz-q label{display:block;color:var(--m);padding:4px}button{background:var(--b);color:white;border:0;border-radius:7px;padding:12px 18px;cursor:pointer;font-weight:bold}.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:18px 0}.nav a{background:var(--p2);padding:10px 14px;border-radius:7px;text-decoration:none;color:var(--c)}@media(max-width:850px){.layout{display:block}.side{position:relative;height:auto;border:0;border-bottom:1px solid var(--l);display:grid;grid-template-columns:repeat(2,1fr)}.side b{grid-column:1/-1}main{padding:13px}.card{padding:16px}}
+#mechwise-subject-11 {
+  background:#05080d;
+  color:#eef4ff;
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+  padding:18px;
+}
+#mechwise-subject-11 * {box-sizing:border-box}
+#mechwise-subject-11 h1,
+#mechwise-subject-11 h2,
+#mechwise-subject-11 h3 {line-height:1.3}
+#mechwise-subject-11 h1 {color:#39aaff;font-size:30px}
+#mechwise-subject-11 h2 {color:#39aaff;border-bottom:1px solid #174d79;padding-bottom:9px}
+#mechwise-subject-11 h3 {color:#75c4ff}
+#mechwise-subject-11 .hero {
+  background:linear-gradient(135deg,#07172a,#102c48);
+  border:1px solid #168bdf;
+  border-radius:15px;
+  padding:24px;
+  margin-bottom:22px;
+}
+#mechwise-subject-11 .card {
+  background:#0b1420;
+  border:1px solid #1d3853;
+  border-radius:12px;
+  padding:17px;
+  margin:17px 0;
+}
+#mechwise-subject-11 .machine-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:14px;
+}
+#mechwise-subject-11 .machine {
+  background:#0b1420;
+  border:1px solid #244765;
+  border-radius:11px;
+  overflow:hidden;
+}
+#mechwise-subject-11 .machine img {
+  width:100%;
+  height:190px;
+  object-fit:contain;
+  background:#101923;
+  display:block;
+}
+#mechwise-subject-11 .machine-content {padding:13px}
+#mechwise-subject-11 .blue {color:#45b4ff}
+#mechwise-subject-11 .tag {
+  color:#64c1ff;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+#mechwise-subject-11 .note {
+  border-left:4px solid #159cff;
+  background:#102238;
+  padding:12px;
+  margin:15px 0;
+}
+#mechwise-subject-11 .flow {
+  background:#102238;
+  border:1px solid #168bdf;
+  padding:13px;
+  border-radius:8px;
+  margin:10px 0;
+  text-align:center;
+}
+#mechwise-subject-11 .diagram {
+  background:#101c2b;
+  padding:12px;
+  border:1px solid #27618e;
+  border-radius:10px;
+  overflow-x:auto;
+}
+#mechwise-subject-11 .diagram svg {
+  min-width:280px;
+  width:100%;
+  height:auto;
+}
+#mechwise-subject-11 details {
+  background:#0d1927;
+  border:1px solid #234664;
+  padding:12px;
+  border-radius:8px;
+  margin:10px 0;
+}
+#mechwise-subject-11 summary {
+  color:#59baff;
+  font-weight:bold;
+  cursor:pointer;
+}
+#mechwise-subject-11 li {margin:6px 0}
+#mechwise-subject-11 a {color:#55b9ff}
+#mechwise-subject-11 .question {
+  padding:14px;
+  margin:12px 0;
+  background:#0d1927;
+  border-radius:9px;
+}
+#mechwise-subject-11 button {
+  background:#087bd0;
+  color:white;
+  padding:10px 17px;
+  border:0;
+  border-radius:7px;
+  cursor:pointer;
+  margin:5px 3px;
+}
+#mechwise-subject-11 .answer {
+  display:none;
+  color:#8ee3ad;
+  padding:8px;
+}
+#mechwise-subject-11 .section-nav {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:20px 0;
+}
+#mechwise-subject-11 .section-nav a {
+  background:#102b43;
+  padding:8px 12px;
+  border-radius:7px;
+  text-decoration:none;
+  border:1px solid #1b77b8;
+}
+#mechwise-subject-11 .credit {
+  font-size:11px;
+  color:#a2afbd;
+  padding:8px;
+}
 </style>
-</head>
-<body>
-<header><small>MECHWISE • DEPARTMENT 01 • SUBJECT 11</small><h1>Introduction to Industrial Machinery</h1><p>Explore the machines and mechanical systems that make underground mining, mineral processing, smelting and refinery operations possible.</p></header>
-<div class="layout">
-<aside class="side"><b>Lesson contents</b><a href="#outcomes">Learning outcomes</a><a href="#systems">Industrial machine systems</a><a href="#underground">Underground mining</a><a href="#processing">Mineral processing</a><a href="#smelting">Smelting operations</a><a href="#refinery">Refinery operations</a><a href="#auxiliary">Auxiliary equipment</a><a href="#components">Machine components</a><a href="#maintenance">Maintenance and faults</a><a href="#workflow">Fitter workflow</a><a href="#quiz">Assessment</a><b>Navigation</b><a href="subject-10.html">← Drawings and Measurement</a><a href="subject-12.html">Subject 12: Safety and Maintenance →</a><a href="../module-01.html">Department 01 overview</a></aside>
-<main>
-<section class="card" id="outcomes"><h2>1. Learning outcomes</h2><ul><li>Recognise major industrial machines used in underground mining, mineral processing, smelting and refinery operations.</li><li>Explain the basic operating principle and purpose of each machine.</li><li>Identify common mechanical components and power-transmission systems.</li><li>Understand common faults, inspection points and maintenance requirements.</li><li>Relate machine operation to the work of a mechanical fitter.</li></ul></section>
-<section class="card" id="systems"><h2>2. How industrial machinery works as a system</h2><p>Industrial equipment rarely operates alone. A process plant is made up of machines connected by mechanical, electrical, hydraulic, pneumatic, water, air and material-flow systems.</p><div class="grid"><div class="tile"><b>Prime mover</b><p>Electric motor, diesel engine or hydraulic power unit supplies energy.</p></div><div class="tile"><b>Transmission</b><p>Couplings, belts, chains, gearboxes and shafts transfer power.</p></div><div class="tile"><b>Working machine</b><p>Pump, fan, crusher, mill, hoist, conveyor or other equipment performs the task.</p></div><div class="tile"><b>Control and protection</b><p>Sensors, interlocks, brakes, valves, guards and protective systems help control operation.</p></div></div>
-<p>A mechanical fitter needs to understand how the machine works, how it is supported, lubricated, driven, cooled and connected to the process.</p></section>
-<section class="card" id="underground"><h2>3. Underground mining machinery</h2>
-<p>Underground mining equipment works in confined spaces and harsh conditions. It is exposed to dust, vibration, water, impact loading and restricted access. Equipment selection and operation depend on the mine layout and approved procedures.</p>
-<figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Load-haul-dump%20machine.jpg" alt="Underground load haul dump mining machine" onerror="this.style.display='none'"><figcaption>Underground LHD image reference. Browse <a href="https://commons.wikimedia.org/wiki/Category:Load-haul-dump_vehicles" target="_blank" rel="noopener">LHD machine photographs</a>. Confirm the exact model and configuration from the manufacturer's documentation.</figcaption></figure>
-<h3>3.1 Load-haul-dump (LHD) loaders</h3><p>An LHD machine loads broken rock, transports it through underground roadways and dumps it at a designated point. It may be diesel or battery powered, depending on the mine and machine design.</p><ul><li><b>Main systems:</b> engine or electric drive, transmission, axles, articulated steering, braking, hydraulic system, bucket and operator protection structure.</li><li><b>Mechanical fitter focus:</b> articulation pins and bushes, wheel hubs, driveline, brakes, hydraulic cylinders, hoses, pumps, bucket wear and structural inspection.</li><li><b>Fault examples:</b> hydraulic leakage, overheating, excessive driveline noise, brake problems, worn pins and abnormal vibration.</li></ul>
-<p>Examples of underground loader families include Eimco-type machines and models such as LM56/56H and 215 Eimco. Exact designs, parts and procedures differ by manufacturer and model.</p>
-<h3>3.2 Underground drilling machines</h3><p>Drill rigs create holes for approved mining operations. Their systems may include feed mechanisms, rotation, percussion, hydraulic power, flushing water or air, booms, positioning systems and dust suppression.</p><h3>3.3 Rock bolters</h3><p>Rock bolters install support elements to stabilise underground excavations. Important systems include drilling, resin or grout handling, bolt installation, hydraulic positioning and operator protection.</p>
-<h3>3.4 Locomotives and material transport</h3><p>Underground locomotives move material or personnel using approved rail systems. Mechanical systems include traction motors or engines, transmissions, wheels, axles, couplings, brakes and control systems.</p>
-<h3>3.5 Shaft hoists</h3><p>Hoists move conveyances through mine shafts. Main elements may include a hoist motor, gearbox or direct drive, drum or friction sheave, ropes, brakes, conveyance and safety monitoring. Hoisting is safety-critical and requires specialist inspection and statutory controls.</p>
-<h3>3.6 Ventilation and dewatering</h3><p>Ventilation fans move air through underground workings. Dewatering pumps remove water from sumps and underground collection points. Fitters maintain impellers, casings, shafts, bearings, couplings, seals, gearboxes, fan rotors and supporting pipework.</p>
-<figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Underground%20mine%20ventilation%20fan.jpg" alt="Underground mine ventilation fan" onerror="this.style.display='none'"><figcaption>Ventilation fan image reference. See <a href="https://commons.wikimedia.org/wiki/Category:Industrial_fans" target="_blank" rel="noopener">industrial fan photographs</a> for additional examples.</figcaption></figure>
-</section>
-<section class="card" id="processing"><h2>4. Mineral-processing machinery</h2><p>Mineral processing separates valuable minerals from unwanted material. The exact process depends on the ore and plant design.</p>
-<div class="grid">
-<div class="tile"><h3>Crushers</h3><p>Reduce rock size using compression, impact or other crushing action. Inspect liners, bearings, drive systems, lubrication and structural fasteners.</p></div>
-<div class="tile"><h3>Ball mills</h3><p>Rotate a cylindrical shell containing grinding media and ore slurry. The grinding action reduces particle size. Inspect liners, trunnions, bearings, girth gear, pinion, lubrication and drive alignment.</p></div>
-<div class="tile"><h3>Vibrating screens</h3><p>Separate material by size. Inspect screen panels, exciters, springs, bearings, drive belts and structural condition.</p></div>
-<div class="tile"><h3>Feeders</h3><p>Control the rate of material entering a process. Types include belt, vibrating and apron feeders.</p></div>
-<div class="tile"><h3>Flotation cells</h3><p>Separate minerals using air bubbles and surface chemistry. Mechanical systems may include agitators, impellers, shafts, gearboxes and air supply.</p></div>
-<div class="tile"><h3>Thickeners</h3><p>Separate solids from liquid by settling. A rake mechanism moves settled solids toward the discharge.</p></div>
-<div class="tile"><h3>Hydrocyclones</h3><p>Separate particles using centrifugal action in a flowing slurry. Inspect liners, feed connections, overflow and underflow components.</p></div>
-<div class="tile"><h3>Slurry pumps</h3><p>Move abrasive mixtures of liquid and solids. Inspect impellers, liners, casing, shaft, bearings, seals, gland or expeller arrangements.</p></div>
-<div class="tile"><h3>Filters and filter presses</h3><p>Remove liquid from slurry using filter media and pressure or vacuum systems. Inspect plates, cloths, hydraulic closing systems and pumps.</p></div>
-<div class="tile"><h3>Magnetic separators</h3><p>Separate magnetic material using magnetic fields. Mechanical systems may include belts, drums, bearings and drives.</p></div>
+
+<header class="hero">
+  <div class="tag">MECHWISE ENGINEERING ACADEMY</div>
+  <h1>SUBJECT 11</h1>
+  <h2>Introduction to Industrial Machinery and Operations</h2>
+  <p>
+    Learn how industrial plants operate, how raw materials are
+    processed, how machinery works and how mechanical fitters
+    contribute to production, maintenance and plant reliability.
+  </p>
+  <p><strong>Learning level:</strong> Basic to Intermediate</p>
+  <p><strong>Learning method:</strong> Theory, real photographs,
+  machine examples, technical diagrams and assessments.</p>
+</header>
+
+<nav class="section-nav">
+  <a href="#mining">Mining</a>
+  <a href="#processing">Mineral Processing</a>
+  <a href="#smelting">Smelting</a>
+  <a href="#refinery">Refinery</a>
+  <a href="#manufacturing">Manufacturing</a>
+  <a href="#assessment">Assessment</a>
+</nav>
+
+<div class="card">
+<h2>Learning Objectives</h2>
+<p>By the end of this subject, learners should be able to:</p>
+<ul>
+<li>Explain the purpose of five major industrial operations.</li>
+<li>Understand how materials move through industrial plants.</li>
+<li>Identify machinery and explain its functions.</li>
+<li>Understand basic mechanical, hydraulic and pneumatic systems.</li>
+<li>Explain the relationship between equipment and production.</li>
+<li>Identify common equipment failures.</li>
+<li>Understand basic industrial maintenance requirements.</li>
+<li>Recognise the role of mechanical fitters in industrial operations.</li>
+</ul>
 </div>
-<figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ball%20mill.jpg" alt="Industrial ball mill" onerror="this.style.display='none'"><figcaption>Ball mill image reference. See <a href="https://commons.wikimedia.org/wiki/Category:Ball_mills" target="_blank" rel="noopener">ball mill photographs</a>.</figcaption></figure>
-<h3>Ball mill mechanical systems</h3><p>A ball mill drive transfers motor power through a coupling, gearbox and pinion/girth gear arrangement, or another specified drive configuration. Lubrication protects gear teeth and bearings. Liner condition affects protection of the shell and grinding performance.</p><div class="note"><b>Fitter inspection:</b> listen for abnormal noise, check lubrication condition and supply, observe vibration trends, inspect fasteners and guards, and use approved alignment and clearance procedures.</div>
-</section>
-<section class="card" id="smelting"><h2>5. Smelting operations machinery</h2><p>Smelting uses high temperatures to extract or refine metals. The equipment is exposed to heat, dust, corrosive gases, molten material and demanding operating conditions.</p>
-<div class="grid">
-<div class="tile"><h3>Furnaces</h3><p>Contain and heat material during smelting. Mechanical systems may include shell structures, cooling circuits, doors, charging systems and tilting mechanisms.</p></div>
-<div class="tile"><h3>Converters</h3><p>Process molten material through controlled reactions. Mechanical elements may include vessel supports, trunnions, drive mechanisms and cooling systems.</p></div>
-<div class="tile"><h3>Furnace tilting systems</h3><p>Use hydraulic, electric or mechanical drives to change vessel position. Inspect pivots, bearings, gear drives, cylinders, brakes and structural connections.</p></div>
-<div class="tile"><h3>Charging mechanisms</h3><p>Move feed material into furnaces using approved conveyors, skips, hoppers or charging equipment.</p></div>
-<div class="tile"><h3>Blowers and burners</h3><p>Supply combustion air or process gas. Inspect bearings, impellers, couplings, seals and associated piping.</p></div>
-<div class="tile"><h3>Slag handling</h3><p>Moves and handles slag using dedicated equipment and controlled operating procedures.</p></div>
-<div class="tile"><h3>Tapping and launders</h3><p>Provide controlled pathways for molten material. Mechanical systems may include tapping mechanisms, cooling and support structures.</p></div>
-<div class="tile"><h3>Waste-heat boilers</h3><p>Recover energy from hot process gases. Inspect fans, pumps, feedwater systems, valves, supports and pressure equipment under approved procedures.</p></div>
+
+<!-- DEPARTMENT 1 -->
+
+<section id="mining">
+<h2>01. MINING OPERATIONS</h2>
+
+<div class="card">
+<h3>1.1 Introduction to Mining</h3>
+<p>
+Mining is the process of extracting valuable minerals and geological
+materials from the earth. These materials include gold, platinum,
+copper, iron ore, coal and other mineral resources.
+</p>
+<p>
+Mining operations can be divided into two main categories:
+</p>
+<h3>Underground Mining</h3>
+<p>
+Underground mining involves accessing mineral deposits through
+shafts, declines, tunnels and underground excavations.
+</p>
+<h3>Surface Mining</h3>
+<p>
+Surface mining extracts minerals from deposits located close
+to the earth's surface. Open-pit mining is a common example.
+</p>
 </div>
-<figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Industrial%20blast%20furnace.jpg" alt="Industrial furnace structure" onerror="this.style.display='none'"><figcaption>Industrial furnace image reference. Browse <a href="https://commons.wikimedia.org/wiki/Category:Industrial_furnaces" target="_blank" rel="noopener">industrial furnace photographs</a>. Furnace types differ; this image is not a specification for a particular smelter.</figcaption></figure>
-<div class="warn">Furnace and molten-material areas present severe thermal, chemical and process hazards. Mechanical maintenance must follow isolation, permit, cooling, gas testing and site-specific procedures. Never approach or work on equipment based on this lesson alone.</div>
-</section>
-<section class="card" id="refinery"><h2>6. Refinery operations machinery</h2><p>Metal refineries use mechanical, electrical and chemical processes to produce refined metal. The machinery depends on the refining route and plant design.</p>
-<div class="grid">
-<div class="tile"><h3>Electrolytic cells</h3><p>Contain electrolyte and electrodes during electrorefining or electrowinning. Mechanical systems support cell structures, electrode handling and circulation.</p></div>
-<div class="tile"><h3>Anode and cathode handling</h3><p>Uses cranes, lifting beams, transfer systems and stripping machines to handle electrode plates.</p></div>
-<div class="tile"><h3>Cathode stripping machines</h3><p>Separate deposited metal sheets from reusable plates using mechanical handling and controlled tooling.</p></div>
-<div class="tile"><h3>Electrolyte pumps</h3><p>Circulate process solution. Inspect pump materials, impellers, seals, shafts, bearings, couplings and pipe connections for compatibility and condition.</p></div>
-<div class="tile"><h3>Heat exchangers</h3><p>Transfer heat between fluids. Inspect for leakage, fouling, corrosion, vibration and pressure-boundary issues.</p></div>
-<div class="tile"><h3>Filters and dosing systems</h3><p>Remove contaminants and deliver controlled chemical additions. Inspect pumps, agitators, valves, filters and dosing mechanisms.</p></div>
-<div class="tile"><h3>Overhead cranes</h3><p>Move loads around the refinery. Main systems include bridge, trolley, hoist, ropes or chains, brakes, wheels and controls.</p></div>
-<div class="tile"><h3>Agitators</h3><p>Mix liquids or slurries using an impeller, shaft, bearings, seals and drive arrangement.</p></div>
+
+<div class="machine-grid">
+
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mining_Loader%2C_Cullinan.jpg"
+alt="Real mining loader at Cullinan, South Africa" loading="lazy">
+<div class="machine-content">
+<h3>Mining Loader</h3>
+<p>Used to load and move broken rock and ore.</p>
 </div>
-<figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Electrorefining%20copper.jpg" alt="Copper electrorefining process" onerror="this.style.display='none'"><figcaption>Electrorefining image reference. See <a href="https://commons.wikimedia.org/wiki/Category:Electrorefining" target="_blank" rel="noopener">electrorefining photographs</a>.</figcaption></figure>
+</div>
+
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Machinery%2C_Super_Pit%2C_2016.jpg"
+alt="Large open pit mining machinery" loading="lazy">
+<div class="machine-content">
+<h3>Open-Pit Mining Equipment</h3>
+<p>Large excavators and haul trucks remove and transport material.</p>
+</div>
+</div>
+
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Load_haul_dump_machine.jpg"
+alt="Load haul dump mining machine" loading="lazy">
+<div class="machine-content">
+<h3>LHD Machine</h3>
+<p>Load-Haul-Dump equipment loads, transports and dumps ore underground.</p>
+</div>
+</div>
+
+</div>
+
+<div class="card">
+<h3>1.2 The Mining Production Cycle</h3>
+<p>A simplified mining production sequence:</p>
+<div class="flow">1. Geological exploration</div>
+<div class="flow">↓</div>
+<div class="flow">2. Mine development</div>
+<div class="flow">↓</div>
+<div class="flow">3. Drilling and blasting</div>
+<div class="flow">↓</div>
+<div class="flow">4. Loading and hauling</div>
+<div class="flow">↓</div>
+<div class="flow">5. Ore transportation</div>
+<div class="flow">↓</div>
+<div class="flow">6. Mineral processing</div>
+</div>
+
+<div class="card">
+<h3>1.3 Drilling and Blasting</h3>
+<p>
+Drilling creates holes in rock using specialised drilling machines.
+Explosives may be placed in designed blast holes by authorised
+blasting personnel to break the rock into manageable pieces.
+</p>
+<p>
+The broken material is called muck or broken ore, depending
+on the mining context.
+</p>
+
+<h3>1.4 Loading and Hauling</h3>
+<p>
+After the blasted material has been declared safe for entry,
+loading equipment transfers it into haulage vehicles.
+</p>
+<ul>
+<li>LHD machines load and transport broken ore.</li>
+<li>Underground trucks move ore through mine roadways.</li>
+<li>Conveyors transport material continuously.</li>
+<li>Rock breakers reduce oversized material.</li>
+</ul>
+
+<h3>1.5 Mining Mechanical Systems</h3>
+<ul>
+<li>Hydraulic cylinders operate buckets and booms.</li>
+<li>Diesel engines provide mechanical power.</li>
+<li>Gearboxes transmit torque to drive systems.</li>
+<li>Bearings support rotating shafts and wheels.</li>
+<li>Cooling systems control engine temperatures.</li>
+<li>Lubrication reduces friction and wear.</li>
+</ul>
+
+<div class="note">
+<strong>Mechanical fitter application:</strong>
+Inspect hydraulic leaks, bearings, gearboxes, conveyor drives,
+couplings, pumps and lubrication systems.
+</div>
+</div>
+
+<div class="card">
+<h3>1.6 Common Mining Equipment Failures</h3>
+<table style="width:100%;border-collapse:collapse">
+<tr><th align="left">Failure</th><th align="left">Possible cause</th></tr>
+<tr><td>Hydraulic leakage</td><td>Damaged seals or hoses</td></tr>
+<tr><td>Overheating</td><td>Cooling restriction or low coolant</td></tr>
+<tr><td>Excessive vibration</td><td>Misalignment or bearing damage</td></tr>
+<tr><td>Conveyor stoppage</td><td>Drive failure or belt damage</td></tr>
+<tr><td>Gearbox noise</td><td>Gear wear or bearing damage</td></tr>
+</table>
+</div>
 </section>
-<section class="card" id="auxiliary"><h2>7. Auxiliary plant equipment</h2><p>Auxiliary equipment supports the main process and is often essential to plant availability.</p><ul><li><b>Dust extraction and baghouses:</b> fans, ducts, filter bags, pulse-cleaning systems, hoppers and rotary valves.</li><li><b>Compressed-air systems:</b> compressors, receivers, dryers, filters, coolers and distribution pipework.</li><li><b>Cooling-water systems:</b> pumps, strainers, heat exchangers, cooling towers, valves and pipework.</li><li><b>Conveyors:</b> belts, pulleys, idlers, take-up systems, gearboxes, couplings and braking systems.</li><li><b>Boilers:</b> feed pumps, fans, burners, valves, pressure parts and water-treatment equipment.</li></ul>
-<figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Belt%20conveyor.jpg" alt="Industrial belt conveyor" onerror="this.style.display='none'"><figcaption>Industrial conveyor image reference. See <a href="https://commons.wikimedia.org/wiki/Category:Belt_conveyors" target="_blank" rel="noopener">belt conveyor photographs</a>.</figcaption></figure>
+
+<!-- DEPARTMENT 2 -->
+
+<section id="processing">
+<h2>02. MINERAL PROCESSING OPERATIONS</h2>
+
+<div class="card">
+<h3>2.1 Introduction to Mineral Processing</h3>
+<p>
+Mineral processing is the treatment of mined ore to separate
+valuable minerals from unwanted rock and other materials.
+</p>
+<p>
+The objective is to increase the concentration of valuable
+minerals before further treatment or refining.
+</p>
+</div>
+
+<div class="machine-grid">
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ball_mill_with_steel_ball.JPG"
+alt="Actual ball mill grinding equipment" loading="lazy">
+<div class="machine-content">
+<h3>Ball Mill</h3>
+<p>Reduces ore particle size through impact and abrasion.</p>
+</div>
+</div>
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/A_ball_mine_for_crushing_lead_ore.jpg"
+alt="Historical photograph of ore crushing equipment" loading="lazy">
+<div class="machine-content">
+<h3>Ore Grinding Equipment</h3>
+<p>Grinding reduces material into finer particles for separation.</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3>2.2 Crushing Operations</h3>
+<p>
+Crushing is the first major size-reduction process in many
+mineral processing plants.
+</p>
+<p>
+Large rocks are reduced into smaller pieces using mechanical force.
+Common crushing machines include:
+</p>
+<ul>
+<li>Jaw crushers.</li>
+<li>Gyratory crushers.</li>
+<li>Cone crushers.</li>
+<li>Impact crushers.</li>
+</ul>
+<h3>2.3 Screening</h3>
+<p>
+Screening separates particles according to size using a screen
+surface with openings of specified dimensions.
+</p>
+<p>
+Vibrating screens use mechanical vibration to move and classify
+material.
+</p>
+<h3>2.4 Grinding and Milling</h3>
+<p>
+Grinding reduces crushed ore into smaller particles to liberate
+valuable minerals from surrounding waste rock.
+</p>
+<p>
+Ball mills use rotating cylindrical shells containing grinding
+media. The movement of the media produces impact and abrasion.
+</p>
+<h3>2.5 Classification</h3>
+<p>
+Classification separates particles based on characteristics
+such as settling behaviour and particle size.
+Hydrocyclones are commonly used in grinding circuits.
+</p>
+<h3>2.6 Flotation</h3>
+<p>
+Flotation is a separation process that uses differences in
+surface properties. Selected mineral particles attach to air
+bubbles and rise into a froth layer, while other particles
+remain in the slurry.
+</p>
+<h3>2.7 Thickening and Filtration</h3>
+<p>
+Thickeners separate solids from liquid by gravity settling.
+Filters remove additional liquid from the concentrated material.
+</p>
+</div>
+
+<div class="card">
+<h3>2.8 Typical Mineral Processing Flow</h3>
+<div class="flow">ROM ore (Run-of-Mine)</div>
+<div class="flow">↓</div>
+<div class="flow">Primary crushing</div>
+<div class="flow">↓</div>
+<div class="flow">Secondary crushing and screening</div>
+<div class="flow">↓</div>
+<div class="flow">Grinding and classification</div>
+<div class="flow">↓</div>
+<div class="flow">Mineral separation / flotation</div>
+<div class="flow">↓</div>
+<div class="flow">Thickening and filtration</div>
+<div class="flow">↓</div>
+<div class="flow">Concentrate for further treatment</div>
+</div>
+
+<div class="card">
+<h3>2.9 Mechanical Equipment in Processing Plants</h3>
+<ul>
+<li>Slurry pumps transport mixtures of solids and liquid.</li>
+<li>Gearboxes transmit power to mills and conveyors.</li>
+<li>Bearings support rotating machinery.</li>
+<li>Couplings connect rotating shafts.</li>
+<li>Valves control liquid and slurry flow.</li>
+<li>Conveyors transport ore between process stages.</li>
+</ul>
+<div class="note">
+<strong>Mechanical fitter application:</strong>
+Ball mill maintenance, pump overhauls, conveyor idler replacement,
+gearbox inspections, bearing replacements and coupling alignment.
+</div>
+</div>
 </section>
-<section class="card" id="components"><h2>8. Common mechanical components across plant machinery</h2><div class="grid">
-<div class="tile"><b>Shafts</b><p>Transmit torque and support rotating components.</p></div><div class="tile"><b>Bearings</b><p>Support shafts and control friction and movement.</p></div><div class="tile"><b>Couplings</b><p>Connect driving and driven shafts.</p></div><div class="tile"><b>Gearboxes</b><p>Change speed, torque and direction.</p></div><div class="tile"><b>Seals and packings</b><p>Control leakage and exclude contamination.</p></div><div class="tile"><b>Impellers and rotors</b><p>Transfer energy to fluids or gases, or perform mechanical work.</p></div><div class="tile"><b>Valves</b><p>Control, isolate or regulate flow.</p></div><div class="tile"><b>Hydraulic cylinders</b><p>Convert hydraulic pressure into linear force and motion.</p></div></div>
-<p>These components must be selected and maintained according to load, speed, temperature, material compatibility, lubrication, environment and manufacturer specifications.</p></section>
-<section class="card" id="maintenance"><h2>9. Common faults and maintenance principles</h2><table><tr><th>Symptom</th><th>Possible causes to investigate</th><th>Typical inspection focus</th></tr><tr><td>Abnormal vibration</td><td>Misalignment, imbalance, looseness, bearing damage, resonance</td><td>Vibration trend, alignment, fasteners and bearing condition</td></tr><tr><td>Bearing overheating</td><td>Incorrect lubrication, contamination, overload, fit or alignment issue</td><td>Lubricant, temperature trend, load and installation records</td></tr><tr><td>Pump low flow</td><td>Blocked suction, air ingress, wrong rotation, wear or process changes</td><td>System condition, pressure, flow and pump performance data</td></tr><tr><td>Gearbox noise</td><td>Gear wear, lubrication problem, bearing fault, misalignment</td><td>Oil condition, vibration, temperature and gear inspection</td></tr><tr><td>Conveyor tracking problem</td><td>Misaligned pulleys/idlers, material build-up, belt damage</td><td>Tracking, cleanliness, tension and structural alignment</td></tr><tr><td>Fan low performance</td><td>Blocked inlet, damaged impeller, speed or system resistance change</td><td>Airflow, pressure, impeller and drive condition</td></tr></table>
-<p>Fault-finding should begin with the process symptom and operating history. Do not replace components without evidence. Follow approved isolation and testing procedures.</p></section>
-<section class="card" id="workflow"><h2>10. The mechanical fitter's role</h2><ol><li><b>Understand the equipment:</b> identify machine type, function, tag number, manual and drawings.</li><li><b>Plan the job:</b> confirm scope, tools, parts, lifting equipment, labour and permits.</li><li><b>Make safe:</b> isolate every energy source, lock out, release stored energy and verify zero energy.</li><li><b>Inspect:</b> record condition, measurements, clearances, alignment and failure evidence.</li><li><b>Repair or replace:</b> use approved procedures, correct parts and specified fits and torque values.</li><li><b>Reassemble:</b> check lubrication, alignment, fasteners, guards and connections.</li><li><b>Test:</b> conduct approved checks and controlled trial operation with the responsible team.</li><li><b>Document:</b> record work performed, parts, readings, outstanding defects and handover information.</li></ol>
-<div class="note">A fitter's work affects the reliability of the entire process. A pump failure can interrupt water or slurry supply; a conveyor fault can stop material movement; a fan failure can affect ventilation; and a furnace auxiliary-system failure can affect process safety.</div></section>
-<section class="card" id="quiz"><h2>11. Knowledge assessment</h2><p class="muted">Choose one answer per question.</p><form><div id="qs"></div><button type="button" onclick="mark()">Mark my answers</button><p id="result" aria-live="polite"></p></form></section>
-<div class="nav"><a href="subject-10.html">← Engineering Drawings and Measurement</a><a href="subject-12.html">Next: Safety and Maintenance Principles →</a></div>
-</main></div>
+
+<!-- DEPARTMENT 3 -->
+
+<section id="smelting">
+<h2>03. SMELTING OPERATIONS</h2>
+
+<div class="card">
+<h3>3.1 Introduction to Smelting</h3>
+<p>
+Smelting is a high-temperature metallurgical process used to
+extract or separate metals from mineral concentrates.
+It involves heat and chemical reactions that produce
+metal-rich and slag phases.
+</p>
+<p>
+Different metals require different smelting processes.
+Copper, nickel, iron and other metals have their own
+processing routes.
+</p>
+</div>
+
+<div class="machine-grid">
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/TSLFurnaceHeatup.jpg"
+alt="Real industrial TSL copper smelting furnace" loading="lazy">
+<div class="machine-content">
+<h3>TSL Furnace</h3>
+<p>Top Submerged Lance furnace used in certain metallurgical processes.</p>
+</div>
+</div>
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Isa_copper_smelter_2002.jpg"
+alt="Mount Isa copper smelting plant" loading="lazy">
+<div class="machine-content">
+<h3>Copper Smelter</h3>
+<p>Industrial facility used for copper concentrate processing.</p>
+</div>
+</div>
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/CopperLadleTransferingBlister.jpg"
+alt="Copper ladle transferring molten copper" loading="lazy">
+<div class="machine-content">
+<h3>Molten Metal Ladle</h3>
+<p>Transfers molten metal between metallurgical process stages.</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3>3.2 Furnace Operating Principles</h3>
+<p>
+A smelting furnace supplies controlled thermal energy to
+the feed material. Chemical reactions occur at elevated
+temperatures, allowing valuable metals to separate from
+unwanted components.
+</p>
+<p>Important operating factors include:</p>
+<ul>
+<li>Temperature.</li>
+<li>Feed composition.</li>
+<li>Oxygen supply and process atmosphere.</li>
+<li>Fuel or electrical energy.</li>
+<li>Residence time.</li>
+<li>Slag chemistry.</li>
+</ul>
+
+<h3>3.3 What is Slag?</h3>
+<p>
+Slag is a non-metallic material formed during smelting.
+It can contain unwanted oxides and other compounds.
+Fluxes are added to help produce the required slag properties.
+</p>
+
+<h3>3.4 Furnace Tapping</h3>
+<p>
+Tapping is the controlled removal of molten material from a
+furnace through a designated tapping opening.
+Depending on the furnace design, metal and slag may be
+removed through separate outlets or in different stages.
+</p>
+
+<h3>3.5 Furnace Cooling Systems</h3>
+<p>
+Some furnaces use water-cooled panels, jackets or other
+cooling arrangements to protect furnace structures.
+Cooling circuits require reliable pumps, pipelines,
+valves and monitoring systems.
+</p>
+</div>
+
+<div class="card">
+<h3>3.6 Mechanical Equipment in Smelting Plants</h3>
+<ul>
+<li>Furnace charging and feeding systems.</li>
+<li>Conveyors and material handling systems.</li>
+<li>Cooling water pumps.</li>
+<li>Blower fans and air supply systems.</li>
+<li>Gearboxes and drive assemblies.</li>
+<li>Hydraulic tapping equipment.</li>
+<li>Dust extraction fans and ducting.</li>
+<li>Crane and ladle handling systems.</li>
+</ul>
+<div class="note">
+<strong>Mechanical fitter application:</strong>
+Maintain cooling water pumps, blowers, hydraulic systems,
+conveyors, gearbox drives and material handling machinery.
+Hot furnace areas require specialised permits, isolation
+and site-specific safety procedures.
+</div>
+</div>
+</section>
+
+<!-- DEPARTMENT 4 -->
+
+<section id="refinery">
+<h2>04. REFINERY OPERATIONS</h2>
+
+<div class="card">
+<h3>4.1 Introduction to Refining</h3>
+<p>
+Refining is the process of increasing the purity of a material
+by removing unwanted substances.
+The method depends on the metal or product being refined.
+</p>
+<p>
+In a copper production route, smelting produces an intermediate
+copper-rich product. Further refining produces high-purity copper.
+</p>
+</div>
+
+<div class="machine-grid">
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/IsaKidd_copper_refinery.png"
+alt="Real copper refinery tankhouse" loading="lazy">
+<div class="machine-content">
+<h3>Electrorefining Tankhouse</h3>
+<p>Industrial copper refining using an electrolytic process.</p>
+</div>
+</div>
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Room_where_copper_is_electrolyzed_at_the_Gecamines_Luilu_refinery_near_Kolwezi.jpg"
+alt="Copper electrolysis refinery" loading="lazy">
+<div class="machine-content">
+<h3>Electrolysis Cells</h3>
+<p>Electrochemical equipment used in metal purification.</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3>4.2 Electrorefining Principles</h3>
+<p>
+Electrorefining uses electrical energy and an electrolyte
+to transfer metal from an impure anode to a cathode.
+</p>
+<p>In copper electrorefining:</p>
+<ul>
+<li>The impure copper anode dissolves during electrolysis.</li>
+<li>Copper ions enter the electrolyte.</li>
+<li>Copper is deposited on the cathode.</li>
+<li>Some impurities remain in solution or form anode slime.</li>
+</ul>
+
+<h3>4.3 Basic Electrorefining Arrangement</h3>
+<div class="diagram">
+<svg viewBox="0 0 500 260" xmlns="http://www.w3.org/2000/svg">
+<rect x="55" y="70" width="390" height="145" rx="8" fill="#12304a" stroke="#49b5ff" stroke-width="2"/>
+<rect x="85" y="95" width="25" height="95" fill="#c77c42"/>
+<rect x="190" y="95" width="20" height="95" fill="#d6dce4"/>
+<rect x="290" y="95" width="20" height="95" fill="#c77c42"/>
+<rect x="390" y="95" width="20" height="95" fill="#d6dce4"/>
+<text x="98" y="235" fill="white" text-anchor="middle" font-size="12">Anode</text>
+<text x="200" y="235" fill="white" text-anchor="middle" font-size="12">Cathode</text>
+<text x="300" y="235" fill="white" text-anchor="middle" font-size="12">Anode</text>
+<text x="400" y="235" fill="white" text-anchor="middle" font-size="12">Cathode</text>
+<text x="250" y="45" fill="#55baff" text-anchor="middle" font-size="16">Electrolyte tank</text>
+<text x="250" y="135" fill="white" text-anchor="middle" font-size="12">Electrolyte</text>
+</svg>
+<p class="credit">Simplified educational arrangement. Not an engineering construction drawing.</p>
+</div>
+
+<h3>4.4 Refinery Fluid Systems</h3>
+<p>
+Industrial refineries use pumps to circulate process liquids,
+cooling water and other fluids. Pipelines connect equipment,
+while valves control flow and isolate sections.
+</p>
+
+<h3>4.5 Heat Exchangers</h3>
+<p>
+Heat exchangers transfer thermal energy between two fluids
+without necessarily mixing them. They are used for heating,
+cooling and temperature control.
+</p>
+
+<h3>4.6 Filtration</h3>
+<p>
+Filtration separates solid particles from a liquid using
+a porous medium. Different filters are selected according
+to particle size, flow rate and process requirements.
+</p>
+</div>
+
+<div class="card">
+<h3>4.7 Mechanical Equipment in Refineries</h3>
+<ul>
+<li>Centrifugal and positive displacement pumps.</li>
+<li>Heat exchangers.</li>
+<li>Industrial pipelines and valves.</li>
+<li>Filtration equipment.</li>
+<li>Agitators and mixers.</li>
+<li>Cooling towers and cooling pumps.</li>
+<li>Gearboxes and electric motors.</li>
+</ul>
+<div class="note">
+<strong>Mechanical fitter application:</strong>
+Pump alignment, seal replacement, bearing inspection,
+pipeline maintenance, valve replacement and heat exchanger
+mechanical maintenance.
+</div>
+</div>
+</section>
+
+<!-- DEPARTMENT 5 -->
+
+<section id="manufacturing">
+<h2>05. INDUSTRIAL MANUFACTURING OPERATIONS</h2>
+
+<div class="card">
+<h3>5.1 Introduction to Manufacturing</h3>
+<p>
+Industrial manufacturing transforms raw materials or
+semi-finished products into finished goods using machinery,
+tools, energy and organised production processes.
+</p>
+<p>
+Manufacturing may involve cutting, machining, forming,
+welding, assembly and surface treatment.
+</p>
+</div>
+
+<div class="machine-grid">
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hydraulic_press.jpg"
+alt="Real industrial hydraulic compression press" loading="lazy">
+<div class="machine-content">
+<h3>Hydraulic Press</h3>
+<p>Uses hydraulic pressure to generate a large compressive force.</p>
+</div>
+</div>
+<div class="machine">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Closing_operation_on_hydraulic_press_-_DPLA_-_e1643491beaf7256eedf7f44f74c851d.jpg"
+alt="Historical real industrial hydraulic press operation" loading="lazy">
+<div class="machine-content">
+<h3>Press Operation</h3>
+<p>Press machinery can form or shape materials under controlled force.</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3>5.2 Machining Operations</h3>
+<p>
+Machining removes unwanted material from a workpiece to
+produce a required shape, size and surface finish.
+</p>
+<ul>
+<li>Turning: A rotating workpiece is cut by a cutting tool.</li>
+<li>Milling: A rotating cutter removes material from a workpiece.</li>
+<li>Drilling: Produces round holes.</li>
+<li>Grinding: Uses abrasive action to improve dimensions and finish.</li>
+</ul>
+
+<h3>5.3 Hydraulic Systems</h3>
+<p>
+Hydraulic systems transmit power using pressurised liquid.
+A pump supplies fluid flow, while valves control direction,
+pressure and flow rate. Cylinders or hydraulic motors
+convert fluid power into mechanical movement.
+</p>
+<h3>5.4 Pneumatic Systems</h3>
+<p>
+Pneumatic systems use compressed air to produce mechanical
+movement. They commonly use compressors, air receivers,
+filters, regulators, lubricators, control valves and actuators.
+</p>
+<h3>5.5 Production and Automation</h3>
+<p>
+Automation uses control systems, sensors and actuators to
+perform production tasks with reduced manual intervention.
+Industrial machines may use PLCs to control sequences,
+interlocks and machine functions.
+</p>
+</div>
+
+<div class="card">
+<h3>5.6 Manufacturing Mechanical Systems</h3>
+<ul>
+<li>Electric motors and drives.</li>
+<li>Gearboxes and speed reducers.</li>
+<li>Hydraulic cylinders and pumps.</li>
+<li>Pneumatic actuators.</li>
+<li>Bearings and shaft assemblies.</li>
+<li>Couplings and belt drives.</li>
+<li>Lubrication and cooling systems.</li>
+</ul>
+<div class="note">
+<strong>Mechanical fitter application:</strong>
+Maintain machinery, inspect rotating assemblies, replace
+bearings, align shafts, inspect hydraulic systems and
+support production equipment reliability.
+</div>
+</div>
+</section>
+
+<!-- COMMON THEORY -->
+
+<section>
+<h2>06. COMMON INDUSTRIAL MECHANICAL SYSTEMS</h2>
+
+<div class="card">
+<h3>6.1 Power Transmission</h3>
+<p>
+Power transmission is the transfer of mechanical power
+from a prime mover, such as an electric motor, to driven
+equipment.
+</p>
+<p>Common components include:</p>
+<ul>
+<li>Shafts.</li>
+<li>Bearings.</li>
+<li>Flexible and rigid couplings.</li>
+<li>Gearboxes.</li>
+<li>V-belts and pulleys.</li>
+<li>Chain and sprocket drives.</li>
+</ul>
+<h3>6.2 Pumps</h3>
+<p>
+Pumps transfer liquids by converting mechanical energy
+into hydraulic energy.
+Centrifugal pumps use an impeller to impart energy to
+the liquid. Positive displacement pumps move a defined
+volume of fluid per operating cycle.
+</p>
+<h3>6.3 Bearings</h3>
+<p>
+Bearings support rotating or moving components while
+reducing friction. Common examples include ball bearings,
+roller bearings, tapered roller bearings and plain bearings.
+</p>
+<h3>6.4 Lubrication</h3>
+<p>
+Lubrication forms a film between moving surfaces to reduce
+friction, wear and heat generation. Correct lubricant type,
+viscosity, cleanliness and quantity are important.
+</p>
+<h3>6.5 Alignment</h3>
+<p>
+Shaft alignment ensures that connected rotating shafts
+are positioned within specified tolerances. Poor alignment
+can increase vibration, bearing loads, seal wear and coupling
+damage.
+</p>
+</div>
+</section>
+
+<!-- MAINTENANCE -->
+
+<section>
+<h2>07. INDUSTRIAL MAINTENANCE AND RELIABILITY</h2>
+
+<div class="card">
+<h3>7.1 Preventive Maintenance</h3>
+<p>
+Preventive maintenance is planned maintenance performed
+at predetermined intervals to reduce the likelihood of failure.
+</p>
+<h3>7.2 Predictive Maintenance</h3>
+<p>
+Predictive maintenance uses equipment condition data to
+identify developing problems before failure occurs.
+</p>
+<p>Examples include:</p>
+<ul>
+<li>Vibration analysis.</li>
+<li>Infrared thermography.</li>
+<li>Oil analysis.</li>
+<li>Ultrasonic inspection.</li>
+<li>Temperature monitoring.</li>
+</ul>
+<h3>7.3 Corrective Maintenance</h3>
+<p>
+Corrective maintenance restores equipment after a defect
+or failure has been identified.
+</p>
+<h3>7.4 Breakdown Maintenance</h3>
+<p>
+Breakdown maintenance is performed after equipment has
+failed and is no longer able to perform its intended function.
+</p>
+<h3>7.5 Mechanical Fault-Finding</h3>
+<p>Common warning signs include:</p>
+<ul>
+<li>Abnormal vibration.</li>
+<li>Unusual noise.</li>
+<li>Excessive temperature.</li>
+<li>Lubricant leakage.</li>
+<li>Reduced flow or pressure.</li>
+<li>Excessive power consumption.</li>
+<li>Repeated component failures.</li>
+</ul>
+<div class="note">
+Always follow site safety rules, risk assessments, isolation
+and lockout procedures before inspecting or working on machinery.
+</div>
+</div>
+</section>
+
+<!-- ASSESSMENT -->
+
+<section id="assessment">
+<h2>08. SUBJECT 11 KNOWLEDGE ASSESSMENT</h2>
+<p>Choose an answer and reveal the correct answer to test your knowledge.</p>
+
+<div class="question">
+<strong>Question 1:</strong> What is the primary purpose of mining?
+<p>A. Manufacturing machinery</p>
+<p>B. Extracting minerals from the earth</p>
+<p>C. Refining finished products</p>
+<p>D. Producing electricity</p>
+<button onclick="showAnswer(0)">Reveal Answer</button>
+<div class="answer" id="ans0">Correct answer: B — Extracting minerals from the earth.</div>
+</div>
+
+<div class="question">
+<strong>Question 2:</strong> What is the primary function of a ball mill?
+<p>A. Pumping water</p>
+<p>B. Grinding ore</p>
+<p>C. Compressing air</p>
+<p>D. Filtering oil</p>
+<button onclick="showAnswer(1)">Reveal Answer</button>
+<div class="answer" id="ans1">Correct answer: B — Grinding ore through impact and abrasion.</div>
+</div>
+
+<div class="question">
+<strong>Question 3:</strong> What is slag?
+<p>A. Cooling water</p>
+<p>B. A type of bearing</p>
+<p>C. Non-metallic material formed during smelting</p>
+<p>D. A hydraulic fluid</p>
+<button onclick="showAnswer(2)">Reveal Answer</button>
+<div class="answer" id="ans2">Correct answer: C — Non-metallic material formed during smelting.</div>
+</div>
+
+<div class="question">
+<strong>Question 4:</strong> What happens at the cathode during copper electrorefining?
+<p>A. Copper is deposited</p>
+<p>B. The electrolyte evaporates</p>
+<p>C. Slag is formed</p>
+<p>D. Ore is crushed</p>
+<button onclick="showAnswer(3)">Reveal Answer</button>
+<div class="answer" id="ans3">Correct answer: A — Copper is deposited at the cathode.</div>
+</div>
+
+<div class="question">
+<strong>Question 5:</strong> Which component supports a rotating shaft?
+<p>A. Valve</p>
+<p>B. Bearing</p>
+<p>C. Filter</p>
+<p>D. Cylinder</p>
+<button onclick="showAnswer(4)">Reveal Answer</button>
+<div class="answer" id="ans4">Correct answer: B — Bearing.</div>
+</div>
+
+<div class="question">
+<strong>Question 6:</strong> What is the function of a heat exchanger?
+<p>A. Increase shaft speed</p>
+<p>B. Transfer thermal energy between fluids</p>
+<p>C. Crush rock</p>
+<p>D. Support a conveyor belt</p>
+<button onclick="showAnswer(5)">Reveal Answer</button>
+<div class="answer" id="ans5">Correct answer: B — Transfer thermal energy between fluids.</div>
+</div>
+
+<div class="question">
+<strong>Question 7:</strong> Which system uses compressed air?
+<p>A. Hydraulic system</p>
+<p>B. Pneumatic system</p>
+<p>C. Lubrication system</p>
+<p>D. Cooling tower</p>
+<button onclick="showAnswer(6)">Reveal Answer</button>
+<div class="answer" id="ans6">Correct answer: B — Pneumatic system.</div>
+</div>
+
+<div class="question">
+<strong>Question 8:</strong> What is shaft alignment intended to achieve?
+<p>A. Increase leakage</p>
+<p>B. Reduce lubrication</p>
+<p>C. Correct positioning of connected rotating shafts</p>
+<p>D. Increase bearing temperature</p>
+<button onclick="showAnswer(7)">Reveal Answer</button>
+<div class="answer" id="ans7">Correct answer: C — Correct positioning of connected rotating shafts.</div>
+</div>
+
+<div class="question">
+<strong>Question 9:</strong> What does a thickener primarily do?
+<p>A. Separates solids from liquid by settling</p>
+<p>B. Increases motor speed</p>
+<p>C. Cuts metal</p>
+<p>D. Generates compressed air</p>
+<button onclick="showAnswer(8)">Reveal Answer</button>
+<div class="answer" id="ans8">Correct answer: A — Separates solids from liquid by settling.</div>
+</div>
+
+<div class="question">
+<strong>Question 10:</strong> Which maintenance method uses vibration measurements?
+<p>A. Breakdown maintenance</p>
+<p>B. Predictive maintenance</p>
+<p>C. Reactive lubrication</p>
+<p>D. Production maintenance</p>
+<button onclick="showAnswer(9)">Reveal Answer</button>
+<div class="answer" id="ans9">Correct answer: B — Predictive maintenance.</div>
+</div>
+</section>
+
+<section>
+<h2>09. PRACTICAL LEARNING ACTIVITIES</h2>
+<div class="card">
+<h3>Activity 1: Equipment Identification</h3>
+<p>Identify ten machines used in mining and mineral processing.</p>
+<h3>Activity 2: Plant Process Understanding</h3>
+<p>Explain how ore moves from extraction to mineral processing.</p>
+<h3>Activity 3: Mechanical Systems</h3>
+<p>Explain the functions of a pump, gearbox, bearing and coupling.</p>
+<h3>Activity 4: Fault Identification</h3>
+<p>Describe five possible causes of abnormal vibration in industrial equipment.</p>
+<h3>Activity 5: Operations Comparison</h3>
+<p>Explain the differences between mining, mineral processing,
+smelting and refining.</p>
+</div>
+</section>
+
+<section>
+<h2>10. SUBJECT SUMMARY</h2>
+<div class="card">
+<p>
+Industrial operations depend on interconnected machines,
+mechanical systems, process controls and maintenance
+programmes. Mechanical fitters play an important role in
+keeping this equipment safe, reliable and available for production.
+</p>
+<p>
+Understanding how the five industrial operations work
+provides the foundation for studying individual machines
+in greater technical detail.
+</p>
+<strong class="blue">END OF SUBJECT 11</strong>
+</div>
+</section>
+
+<div class="card">
+<h3>Photograph sources and attribution</h3>
+<p class="credit">
+Mining loader: Ossewa, Wikimedia Commons, CC BY 4.0.
+<a href="https://commons.wikimedia.org/wiki/File:Mining_Loader,_Cullinan.jpg" target="_blank">Source</a>.
+</p>
+<p class="credit">
+Ball mill: GOKLuLe, Wikimedia Commons, CC BY-SA.
+<a href="https://commons.wikimedia.org/wiki/File:Ball_mill_with_steel_ball.JPG" target="_blank">Source</a>.
+</p>
+<p class="credit">
+TSL furnace: PennyBrowns23651, Wikimedia Commons, CC BY-SA.
+<a href="https://commons.wikimedia.org/wiki/File:TSLFurnaceHeatup.jpg" target="_blank">Source</a>.
+</p>
+<p class="credit">
+Copper smelter: Wikimedia Commons.
+<a href="https://commons.wikimedia.org/wiki/File:Mount_Isa_copper_smelter_2002.jpg" target="_blank">Source</a>.
+</p>
+<p class="credit">
+Copper refinery: Xstrata Technology, Wikimedia Commons.
+<a href="https://commons.wikimedia.org/wiki/File:IsaKidd_copper_refinery.png" target="_blank">Source</a>.
+</p>
+<p class="credit">
+Hydraulic press: Wikimedia Commons, public-domain image.
+<a href="https://commons.wikimedia.org/wiki/File:Hydraulic_press.jpg" target="_blank">Source</a>.
+</p>
+</div>
+
 <script>
-const data=[
-["What does an underground LHD do?",["Load, haul and dump broken rock","Refine metal electrolytically","Generate compressed air only"],0],
-["Which system commonly operates LHD steering and bucket cylinders?",["Hydraulic system","Steam system","Gravity only"],0],
-["What is the purpose of a rock bolter?",["Install ground-support elements","Crush ore","Pump electrolyte"],0],
-["What is a mine ventilation fan used for?",["Move air through underground workings","Grind ore","Lift furnace slag"],0],
-["What is a ball mill's main purpose?",["Reduce particle size by grinding","Separate metal by electrolysis","Move personnel"],0],
-["What component protects a ball mill shell from grinding impact?",["Liners","Thermocouple","Cathode"],0],
-["What does a flotation cell help separate?",["Minerals using bubbles and surface chemistry","Shaft speeds","Bearing temperatures"],0],
-["What does a thickener do?",["Separate solids from liquid by settling","Increase gearbox speed","Cut metal plates"],0],
-["What is a slurry pump designed to move?",["Liquid containing suspended solids","Dry compressed air only","Electrical current"],0],
-["What is a furnace tilting system used for?",["Change the vessel position in a controlled way","Measure shaft diameter","Cool a bearing"],0],
-["What is a launder used for in smelting?",["A channel for molten material","A gearbox oil filter","A ventilation duct"],0],
-["What is a waste-heat boiler intended to do?",["Recover heat from hot process gases","Remove bearing clearance","Drive a conveyor belt directly"],0],
-["What is the role of electrolyte circulation pumps?",["Move process electrolyte","Lift underground ore","Operate a drill bit"],0],
-["What does a cathode stripping machine do?",["Remove deposited metal from a reusable plate","Crush ore","Clean a boiler tube externally"],0],
-["Which equipment removes dust from process gas?",["Baghouse dust collector","Ball mill","Hydraulic jack"],0],
-["What is a coupling used for?",["Connect driving and driven shafts","Measure temperature","Filter slurry"],0],
-["What should be done before mechanical maintenance?",["Isolate, lock out and verify zero energy","Only stop the machine","Remove guards while running"],0],
-["What is a useful first step when investigating vibration?",["Review trends and inspect likely causes safely","Immediately replace every bearing","Increase speed"],0]
-];
-const box=document.getElementById("qs");data.forEach((q,i)=>{let d=document.createElement("div");d.className="quiz-q";d.innerHTML="<b>"+(i+1)+". "+q[0]+"</b>"+q[1].map((v,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+v+"</label>").join("");box.appendChild(d)});
-function mark(){let n=0;data.forEach((q,i)=>{let a=document.querySelector('input[name="q'+i+'"]:checked');if(a&&+a.value===q[2])n++});document.getElementById("result").textContent="Score: "+n+"/"+data.length+". "+(n>=15?"Excellent.":n>=12?"Good work — revise missed areas.":"Review the machinery sections and try again.");}
+function showAnswer(number) {
+  const answer = document.getElementById("ans" + number);
+  if (answer) {
+    answer.style.display =
+      answer.style.display === "block" ? "none" : "block";
+  }
+}
 </script>
-</body></html>
+
+</div>
