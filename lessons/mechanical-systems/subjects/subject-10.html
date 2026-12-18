@@ -1,1 +1,461 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MECHWISE | Subject 10</title>
+<style>
+:root{
+--bg:#05080d;--panel:#101824;--blue:#168cff;
+--glow:#39aaff;--white:#eef6ff;--muted:#a9bdd1;
+--border:#263c53;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--white);
+font-family:Arial,sans-serif;line-height:1.7}
+header{padding:40px 6%;background:linear-gradient(120deg,#071321,#10365b);
+border-bottom:2px solid var(--blue)}
+header h1{font-size:clamp(28px,5vw,43px);line-height:1.2}
+header p{color:#c7ddf3}
+.tag{color:#52b4ff;letter-spacing:3px;font-weight:bold}
+nav{display:flex;gap:18px;overflow-x:auto;position:sticky;top:0;
+background:#080e17;padding:13px 5%;z-index:5;border-bottom:1px solid var(--border)}
+nav a{color:#75bcff;text-decoration:none;white-space:nowrap;font-size:13px}
+main{max-width:1150px;margin:auto;padding:20px 5% 70px}
+section{background:var(--panel);border:1px solid var(--border);
+border-radius:12px;padding:24px;margin:25px 0}
+h2{color:#56b5ff;border-bottom:1px solid var(--border);padding-bottom:10px}
+h3{color:#83caff}
+p,li{color:#d0dce9}
+.note{background:#102c47;border-left:4px solid var(--blue);padding:15px;margin:18px 0}
+.warning{background:#302619;border-left:4px solid #e5a63c;padding:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{background:#09121e;border:1px solid #294762;border-radius:9px;padding:17px}
+.card h3{margin-top:0}
+.viewer{background:#080d14;border:1px solid #287ec2;border-radius:10px;
+overflow:hidden;margin:18px 0}
+.viewer iframe{width:100%;height:650px;border:0;background:#fff}
+.viewer-title{padding:13px;background:#102b46;color:#72c3ff;font-weight:bold}
+.viewer-actions{padding:12px}
+a.action{display:inline-block;background:#087ddd;color:white;padding:10px 15px;
+border-radius:6px;text-decoration:none;margin:5px}
+img{max-width:100%;height:auto}
+.caption{font-size:13px;color:#9fb4ca;text-align:center}
+table{width:100%;border-collapse:collapse;margin:15px 0}
+td,th{border:1px solid #354c64;padding:10px;text-align:left}
+th{background:#123c61}
+.formula{padding:15px;text-align:center;background:#071d32;
+border:1px solid #1775bb;color:#75c5ff;font-weight:bold;font-size:19px}
+button{background:#087ddd;color:white;border:0;padding:11px 16px;
+border-radius:6px;cursor:pointer;margin:5px}
+.answer{display:none;color:#63c3ff;padding:10px}
+footer{text-align:center;padding:30px;color:#8ba9c4}
+@media(max-width:600px){
+section{padding:16px}.viewer iframe{height:470px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="tag">MECHWISE | DEPARTMENT 01</div>
+<h1>Engineering Drawings & Precision Measurement</h1>
+<p>Learn to read real engineering drawings, inspect mechanical components,
+understand internal machine construction and explore machinery in interactive 3D.</p>
+<p>Level: Beginner to Advanced</p>
+<p>Industry: Mechanical Engineering | Mining | Smelting | Refinery</p>
+</header>
+
+<nav>
+<a href="#intro">Introduction</a>
+<a href="#drawings">Real Drawings</a>
+<a href="#threeD">3D Laboratory</a>
+<a href="#pump">Pump Assembly</a>
+<a href="#projection">Projection</a>
+<a href="#measurement">Measurement</a>
+<a href="#tolerance">Tolerances</a>
+<a href="#industrial">Industrial Applications</a>
+<a href="#assessment">Assessment</a>
+</nav>
+
+<main>
+
+<section id="intro">
+<h2>01. Introduction to Engineering Drawings</h2>
+<p>Engineering drawings are technical documents that communicate the
+shape, dimensions, materials, construction and manufacturing requirements
+of mechanical components.</p>
+
+<div class="grid">
+<div class="card"><h3>Detail drawings</h3><p>Show individual component manufacturing details.</p></div>
+<div class="card"><h3>Assembly drawings</h3><p>Show how mechanical components fit together.</p></div>
+<div class="card"><h3>Exploded drawings</h3><p>Show separated components and assembly arrangements.</p></div>
+<div class="card"><h3>Sectional drawings</h3><p>Reveal internal component construction.</p></div>
+<div class="card"><h3>Fabrication drawings</h3><p>Provide manufacturing and fabrication details.</p></div>
+<div class="card"><h3>Installation drawings</h3><p>Show equipment positioning and installation.</p></div>
+</div>
+
+<h3>Why mechanical fitters need engineering drawings</h3>
+<ul>
+<li>Overhauling pumps and gearboxes.</li>
+<li>Manufacturing replacement shafts.</li>
+<li>Identifying bearing arrangements.</li>
+<li>Checking fits and clearances.</li>
+<li>Identifying missing or damaged components.</li>
+<li>Understanding machine assembly sequences.</li>
+</ul>
+</section>
+
+<section id="drawings">
+<h2>02. Real Manufacturer Engineering Drawings</h2>
+<p>Study actual manufacturer technical documentation rather than relying
+only on simplified classroom sketches.</p>
+
+<h3>Drawing A: EBARA centrifugal pump</h3>
+<p>Study the actual manufacturer's sectional view, including the impeller,
+shaft, casing, mechanical seal and motor arrangement.</p>
+
+<div class="viewer">
+<div class="viewer-title">EBARA — Manufacturer sectional drawing</div>
+<iframe loading="lazy"
+src="https://www.ebara.es/wp-content/uploads/2015/03/JESX-JEX%20_%20JES-JE/DataBook%20jes_50.pdf#page=8"
+title="EBARA pump technical drawing"></iframe>
+<div class="viewer-actions">
+<a class="action" target="_blank" rel="noopener"
+href="https://www.ebara.es/wp-content/uploads/2015/03/JESX-JEX%20_%20JES-JE/DataBook%20jes_50.pdf">
+Open original technical document</a>
+</div>
+</div>
+
+<h3>Drawing B: Nordan Marine centrifugal pump</h3>
+<p>Inspect the full sectional assembly, numbered component references
+and spare-parts/material list.</p>
+<div class="viewer">
+<div class="viewer-title">NORDAN MARINE — Sectional assembly</div>
+<iframe loading="lazy"
+src="https://www.nordanmarine.com/fileadmin/Billeder/Download/Sectional_Drawing_centrifugal_pump_type_CG_Nordan_Marine.pdf#page=1"
+title="Nordan Marine sectional drawing"></iframe>
+<div class="viewer-actions">
+<a class="action" target="_blank" rel="noopener"
+href="https://www.nordanmarine.com/fileadmin/Billeder/Download/Sectional_Drawing_centrifugal_pump_type_CG_Nordan_Marine.pdf">
+Open original drawing</a>
+</div>
+</div>
+
+<h3>Drawing C: Industrial centrifugal pump</h3>
+<p>Compare the internal construction of another manufacturer's pump.
+Identify the shaft, bearings, seals, impeller and casing.</p>
+<div class="viewer">
+<div class="viewer-title">Industrial pump — Sectional drawing</div>
+<iframe loading="lazy"
+src="https://www.idrochemical.com/wp-content/NCM_ENG_m.pdf#page=23"
+title="Industrial pump sectional drawing"></iframe>
+<div class="viewer-actions">
+<a class="action" target="_blank" rel="noopener"
+href="https://www.idrochemical.com/wp-content/NCM_ENG_m.pdf">
+Open original document</a>
+</div>
+</div>
+
+<div class="note">
+Engineering drawings are model-specific. Never transfer dimensions,
+tolerances or component specifications from one pump to another without
+checking the approved drawing.
+</div>
+</section>
+
+<section id="threeD">
+<h2>03. Interactive 3D Engineering Laboratory</h2>
+<p>Explore actual mechanical models in a browser-based 3D learning environment.
+Use rotation, zoom, exploded views, sectioning and X-ray inspection where
+supported by the selected model.</p>
+
+<div class="viewer">
+<div class="viewer-title">ENGINE-X — Interactive 3D Machine Atlas</div>
+<iframe loading="lazy"
+src="https://engx3d.com/atlas"
+title="Interactive mechanical engineering 3D atlas"
+allow="fullscreen; autoplay; xr-spatial-tracking"
+></iframe>
+<div class="viewer-actions">
+<a class="action" target="_blank" rel="noopener"
+href="https://engx3d.com/atlas">Launch full 3D laboratory</a>
+</div>
+</div>
+
+<h3>Machines available for exploration</h3>
+<div class="grid">
+<div class="card">
+<h3>Centrifugal pump</h3>
+<p>Explore the casing, impeller, shaft and internal construction.</p>
+</div>
+<div class="card">
+<h3>Helical gearbox</h3>
+<p>Inspect gears, shafts and transmission arrangements.</p>
+</div>
+<div class="card">
+<h3>V-belt drive</h3>
+<p>Study pulleys, belts and drive arrangements.</p>
+</div>
+<div class="card">
+<h3>Planetary gearbox</h3>
+<p>Understand the sun gear, planet gears and ring gear.</p>
+</div>
+<div class="card">
+<h3>Air compressor</h3>
+<p>Explore mechanical components and operating principles.</p>
+</div>
+<div class="card">
+<h3>Gate valve</h3>
+<p>Understand the internal valve body and gate mechanism.</p>
+</div>
+</div>
+
+<h3>3D laboratory practical activities</h3>
+<ol>
+<li>Rotate a centrifugal pump through a complete revolution.</li>
+<li>Locate the impeller and shaft.</li>
+<li>Use exploded view to identify separate components.</li>
+<li>Inspect the bearing arrangement.</li>
+<li>Use section view to inspect internal passages.</li>
+<li>Identify the sealing arrangement.</li>
+<li>Study how the individual components assemble.</li>
+</ol>
+
+<div class="warning">
+The external 3D atlas is a learning resource, not a MECHWISE-owned model.
+Its availability and controls depend on the external website and browser.
+If the embedded viewer does not load, use the launch button.
+</div>
+</section>
+
+<section id="pump">
+<h2>04. Detailed Centrifugal Pump Construction</h2>
+<p>Learn the relationship between external components and internal
+mechanisms using the manufacturer's sectional drawings and 3D laboratory.</p>
+
+<h3>Component identification</h3>
+<table>
+<tr><th>Component</th><th>Function</th><th>Inspection requirement</th></tr>
+<tr><td>Pump casing</td><td>Contains the pumped liquid.</td><td>Cracks, erosion and corrosion.</td></tr>
+<tr><td>Impeller</td><td>Transfers energy to liquid.</td><td>Wear, erosion and damage.</td></tr>
+<tr><td>Shaft</td><td>Transmits rotational power.</td><td>Runout, wear and damage.</td></tr>
+<tr><td>Bearing</td><td>Supports rotating shaft.</td><td>Clearance, noise and wear.</td></tr>
+<tr><td>Bearing housing</td><td>Supports bearing assembly.</td><td>Fit, cracks and alignment.</td></tr>
+<tr><td>Mechanical seal</td><td>Limits leakage along shaft.</td><td>Seal-face condition and leakage.</td></tr>
+<tr><td>Shaft sleeve</td><td>Protects shaft at sealing area.</td><td>Wear and surface condition.</td></tr>
+<tr><td>Coupling</td><td>Connects driver and pump.</td><td>Alignment and wear.</td></tr>
+</table>
+
+<h3>Exploded assembly learning</h3>
+<p>Using the 3D atlas, separate the pump assembly into its main
+components and observe their positions before reassembly.</p>
+
+<ol>
+<li>Identify the casing and cover.</li>
+<li>Locate the impeller.</li>
+<li>Identify the shaft and shaft sleeve.</li>
+<li>Locate the sealing arrangement.</li>
+<li>Identify bearing components.</li>
+<li>Locate the coupling and drive end.</li>
+</ol>
+
+<div class="note">
+<strong>Workshop application:</strong> During a pump overhaul, an exploded
+drawing helps identify the correct component order and the relationship
+between parts. Always follow the specific manufacturer's overhaul manual.
+</div>
+</section>
+
+<section id="projection">
+<h2>05. Orthographic and Isometric Projection</h2>
+<p>Orthographic projection represents a three-dimensional component using
+separate two-dimensional views.</p>
+
+<h3>Principal views</h3>
+<ul>
+<li>Front view.</li>
+<li>Top view.</li>
+<li>Right-side view.</li>
+</ul>
+
+<h3>First-angle projection</h3>
+<p>Top view below the front view; right-side view to the left of the front view.</p>
+
+<h3>Third-angle projection</h3>
+<p>Top view above the front view; right-side view to the right of the front view.</p>
+
+<h3>Isometric drawings</h3>
+<p>Isometric drawings represent three dimensions in one view, making them
+useful for understanding mechanical shapes and assembly arrangements.</p>
+
+<div class="note">
+Always identify the projection method using the drawing's projection
+symbol. Never assume the projection method.
+</div>
+</section>
+
+<section id="measurement">
+<h2>06. Precision Measurement Instruments</h2>
+
+<h3>Vernier caliper</h3>
+<p>Measures external dimensions, internal dimensions and depths.</p>
+<div class="formula">Reading = Main scale + Vernier scale</div>
+<p>Example: 24 mm + (6 × 0.02 mm) = 24.12 mm.</p>
+
+<h3>Outside micrometer</h3>
+<p>Used for accurate measurement of external diameters and thicknesses.</p>
+<div class="formula">Reading = Sleeve reading + Thimble reading</div>
+<p>Example: 12.50 mm + 0.28 mm = 12.78 mm.</p>
+
+<h3>Dial indicator</h3>
+<p>Used for measuring small movements, shaft runout and alignment deviations.</p>
+
+<h3>Bore gauge</h3>
+<p>Used to inspect internal diameters and bore variations.</p>
+
+<h3>Feeler gauge</h3>
+<p>Used for measuring small clearances between surfaces.</p>
+
+<h3>Other measuring instruments</h3>
+<ul>
+<li>Steel rule.</li>
+<li>Digital caliper.</li>
+<li>Depth micrometer.</li>
+<li>Thread pitch gauge.</li>
+<li>Height gauge.</li>
+<li>Surface plate.</li>
+<li>Dial test indicator.</li>
+<li>Outside micrometer.</li>
+</ul>
+
+<h3>Practical measuring exercise</h3>
+<p>Measure a shaft at three different positions and record the readings.
+Compare the results with the engineering drawing.</p>
+</section>
+
+<section id="tolerance">
+<h2>07. Tolerances, Fits and Clearances</h2>
+
+<p>Tolerances specify the acceptable variation in component dimensions.</p>
+<div class="formula">Ø50 ± 0.02 mm</div>
+<ul>
+<li>Maximum size: 50.02 mm.</li>
+<li>Minimum size: 49.98 mm.</li>
+<li>Nominal size: 50.00 mm.</li>
+</ul>
+
+<h3>Types of fits</h3>
+<div class="grid">
+<div class="card"><h3>Clearance fit</h3><p>Always provides clearance between mating components.</p></div>
+<div class="card"><h3>Transition fit</h3><p>May produce clearance or interference depending on actual dimensions.</p></div>
+<div class="card"><h3>Interference fit</h3><p>Produces a tight assembly between mating components.</p></div>
+</div>
+
+<div class="formula">Clearance = Hole diameter − Shaft diameter</div>
+<p>Example: 50.05 − 49.98 = 0.07 mm clearance.</p>
+</section>
+
+<section id="industrial">
+<h2>08. Industrial Drawing Applications</h2>
+
+<div class="grid">
+<div class="card"><h3>Mining machinery</h3><p>Rock drills, conveyor systems, crushers, pumps and gearboxes.</p></div>
+<div class="card"><h3>Smelting equipment</h3><p>Blowers, furnace mechanisms, feed systems and material handling equipment.</p></div>
+<div class="card"><h3>Refinery equipment</h3><p>Process pumps, valves, heat exchangers and rotating machinery.</p></div>
+<div class="card"><h3>Workshop machinery</h3><p>Lathes, milling machines, presses and shearing machines.</p></div>
+</div>
+
+<h3>Engineering drawing inspection procedure</h3>
+<ol>
+<li>Identify the component and drawing number.</li>
+<li>Check the revision and approval status.</li>
+<li>Identify the projection method.</li>
+<li>Read all relevant dimensions.</li>
+<li>Identify tolerances and surface finish requirements.</li>
+<li>Select the correct measuring instruments.</li>
+<li>Measure the component at appropriate positions.</li>
+<li>Record results and compare against specifications.</li>
+</ol>
+</section>
+
+<section id="assessment">
+<h2>09. Subject Assessment</h2>
+
+<div id="questions"></div>
+<button onclick="grade()">Submit assessment</button>
+<h3 id="score"></h3>
+
+</section>
+
+<section>
+<h2>10. Subject Completion</h2>
+<ul>
+<li>Understand engineering drawings.</li>
+<li>Interpret manufacturer sectional drawings.</li>
+<li>Understand orthographic projection.</li>
+<li>Understand sectional and exploded views.</li>
+<li>Explore mechanical assemblies in 3D.</li>
+<li>Identify precision measurement instruments.</li>
+<li>Understand fits and tolerances.</li>
+<li>Apply engineering drawings in industrial maintenance.</li>
+</ul>
+</section>
+
+<footer>
+<h3>MECHWISE</h3>
+<p>Engineering Knowledge. Practical Skills. Industrial Excellence.</p>
+<p>Department 01 | Subject 10</p>
+</footer>
+
+<script>
+const questions=[
+["What is the purpose of an engineering drawing?",
+["Advertising","Technical communication","Decoration","Painting"],1],
+["Which view represents an object from above?",
+["Front","Side","Top","Section"],2],
+["Which instrument measures external diameter precisely?",
+["Hammer","Micrometer","Spanner","Divider"],1],
+["Which instrument checks shaft runout?",
+["Steel rule","Dial indicator","Feeler gauge","Thread gauge"],1],
+["What does a sectional drawing reveal?",
+["Colour","Internal construction","Weight","Speed"],1],
+["What does Ø represent?",
+["Radius","Diameter","Length","Angle"],1],
+["What does tolerance specify?",
+["Permitted dimensional variation","Component colour","Machine weight","Speed"],0],
+["Which fit produces tight interference?",
+["Clearance","Transition","Interference","Sliding"],2],
+["What does an exploded drawing show?",
+["Separate assembly components","Machine colour","Operating temperature","Only dimensions"],0],
+["What does M20 × 2.5 indicate?",
+["Shaft length","Metric thread diameter and pitch","Bearing number","Hole depth"],1]
+];
+
+const container=document.getElementById("questions");
+questions.forEach((q,i)=>{
+const div=document.createElement("div");
+div.className="card";
+div.innerHTML="<h3>"+(i+1)+". "+q[0]+"</h3>";
+q[1].forEach((option,j)=>{
+div.innerHTML+=`<label style="display:block;padding:5px">
+<input type="radio" name="q${i}" value="${j}"> ${option}</label>`;
+});
+container.appendChild(div);
+});
+
+function grade(){
+let score=0;
+questions.forEach((q,i)=>{
+const selected=document.querySelector(`input[name="q${i}"]:checked`);
+if(selected && Number(selected.value)===q[2])score++;
+});
+document.getElementById("score").textContent=
+"Your score: "+score+" / "+questions.length;
+}
+</script>
+
+</body>
+</html>
+
